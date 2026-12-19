@@ -334,6 +334,52 @@
   #ready.on{display:flex;}
   .rn{font-size:120px;font-weight:900;color:var(--mint);font-family:"Courier New",monospace;}
   .rl{font-size:13px;letter-spacing:.24em;color:var(--muted);}
+  /* ==================== SOLO MODE ==================== */
+  #s-home,#s-result,#s-play{padding:0 34px;}
+  #s-home h1,#s-result h1{margin:26px 0 0;font-size:46px;letter-spacing:-.01em;}
+  #s-home h1 span,#s-result h1 span{color:var(--mint);}
+  #s-home .sub,#s-result .sub{margin-top:10px;font-size:12px;letter-spacing:.18em;color:var(--muted);}
+  .wards{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:26px;}
+  .wcard{position:relative;height:200px;border-radius:14px;border:1px solid var(--line);
+    background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.015));
+    padding:18px 16px;cursor:pointer;display:flex;flex-direction:column;gap:7px;
+    transition:transform .16s ease,border-color .16s ease;color:var(--text);text-align:left;font-family:inherit;}
+  .wcard:hover{transform:translateY(-3px);border-color:rgba(61,219,167,.5);}
+  .wcard .wn{font-size:10px;letter-spacing:.2em;color:var(--muted);}
+  .wcard .wt{font-size:18px;font-weight:800;line-height:1.2;}
+  .wcard .ws{font-size:19px;letter-spacing:4px;color:var(--amber);height:24px;}
+  .wcard .wm{margin-top:auto;font-size:11px;color:var(--dim);letter-spacing:.05em;line-height:1.6;}
+  .wcard.lock{opacity:.4;cursor:not-allowed;}
+  .wcard.lock:hover{transform:none;border-color:var(--line);}
+  .wcard.lock:after{content:"LOCKED";position:absolute;right:14px;top:16px;font-size:9px;letter-spacing:.18em;color:var(--dim);}
+  .s-rules{margin-top:28px;display:grid;grid-template-columns:repeat(2,max-content);gap:10px 46px;
+    font-size:13px;line-height:1.6;color:#7f9691;}
+  .s-rules b{color:var(--mint);font-weight:700;}
+  .s-foot{position:absolute;left:34px;right:34px;bottom:24px;display:flex;align-items:center;gap:14px;}
+
+  .pill.red{border-color:rgba(255,90,69,.42);color:var(--red);letter-spacing:2px;font-size:13px;}
+  .pill.red.dead{opacity:.45;}
+
+  /* solo drag: 点选就好，不用摆位置 */
+  .stray{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-content:center;
+    max-width:540px;margin-top:24px;padding:16px;border-radius:14px;
+    background:rgba(255,255,255,.025);border:1px solid rgba(232,241,239,.08);}
+  .stray .tile{position:static;transform:none!important;}
+  .stray .tile:hover{transform:translateY(-3px)!important;}
+
+  /* solo result */
+  .sr-stars{font-size:64px;letter-spacing:10px;color:var(--amber);margin:22px 0 6px;
+    text-shadow:0 0 26px rgba(255,193,94,.35);}
+  .sr-meta{display:flex;gap:14px;flex-wrap:wrap;margin-top:6px;}
+  .sr-meta .m{border:1px solid var(--line);border-radius:10px;padding:10px 16px;font-size:12px;
+    letter-spacing:.08em;color:var(--muted);}
+  .sr-meta .m b{color:var(--text);font-size:16px;margin-left:8px;letter-spacing:0;}
+  .sr-wrong{margin-top:20px;max-height:250px;overflow:auto;padding-right:6px;}
+  .sr-wrong .rv{font-size:13px;line-height:1.7;color:#a8bfba;border-top:1px dashed rgba(232,241,239,.12);
+    padding:9px 0;}
+  .sr-wrong .rv b{color:var(--amber);}
+  .sr-wrong .rv i{display:block;color:#6d8481;font-style:normal;font-size:11px;margin-top:2px;}
+
 </style>
 </head>
 <body>
@@ -386,6 +432,7 @@
       <button class="btn main" id="startBtn" disabled>Start shift</button>
       <div class="hint" id="homeHint">Pick a seat, then flip one card</div>
       <div class="grow"></div>
+      <button class="btn ghost" id="soloBtn">Solo shift →</button>
       <button class="btn ghost" id="resetBtn">Hold to clear session</button>
       <button class="btn ghost" id="boardBtn" style="display:none">Final board →</button>
     </div>
@@ -398,6 +445,7 @@
       <div class="brand">NIGHT <i>SHIFT</i></div>
       <div class="tag" id="p-tag">WARD 01 · CARDINALS</div>
       <div class="grow"></div>
+      <div class="pill red" id="p-hearts" title="lives">❤❤❤</div>
       <div class="pill mint"><b id="p-seat">Seat 1</b></div>
       <div class="pill">order <b id="p-idx">1 / 6</b></div>
       <button class="icon-btn" id="muteBtn2" title="sound">🔊</button>
@@ -541,6 +589,101 @@
     <div class="rn" id="readyNum">3</div>
   </div>
 
+
+  <!-- ==================== SOLO: ward select ==================== -->
+  <section class="screen" id="s-home">
+    <div class="top">
+      <div class="brand">NIGHT <i>SHIFT</i></div>
+      <div class="tag">SOLO · ONE PLAYER</div>
+      <div class="grow"></div>
+      <div class="pill mint"><b id="s-stars">0</b>/15 stars</div>
+      <button class="icon-btn" id="s-mute" title="sound">🔊</button>
+    </div>
+
+    <h1>Solo <span>shift.</span></h1>
+    <div class="sub">FIVE WARDS · THREE LIVES EACH · EARN EVERY STAR</div>
+    <div class="wards" id="s-grid"></div>
+    <div class="s-rules">
+      <span><b>3 lives</b> per ward — a wrong order or a timeout costs one.</span>
+      <span><b>3 in a row</b> earns a life back.</span>
+      <span><b>1 star</b> unlocks the next ward.</span>
+      <span><b>Replay</b> keeps the same orders, in a new order.</span>
+    </div>
+
+    <div class="s-foot">
+      <button class="btn ghost" id="s-back">← Team mode</button>
+      <div class="grow"></div>
+      <button class="btn ghost" id="s-wipe">Hold to clear solo record</button>
+    </div>
+  </section>
+
+  <!-- ==================== SOLO: play ==================== -->
+  <section class="screen" id="s-play">
+    <div class="top">
+      <div class="brand">NIGHT <i>SHIFT</i></div>
+      <div class="tag" id="sp-tag">WARD 01 · CARDINALS</div>
+      <div class="grow"></div>
+      <div class="pill red" id="sp-hearts">❤❤❤</div>
+      <div class="pill">order <b id="sp-idx">1 / 8</b></div>
+      <button class="icon-btn" id="sp-mute" title="sound">🔊</button>
+    </div>
+
+    <div class="play-main">
+      <div class="rx">
+        <div class="rx-rule"></div>
+        <div class="rx-head"><span>PRESCRIPTION</span><b id="sp-no">No. 01</b></div>
+        <h2>ORDER</h2>
+        <div class="stem" id="sp-stem"></div>
+        <div class="rx-btns">
+          <button class="rx-btn" id="sp-listen">🔊 Listen again</button>
+        </div>
+        <div class="rx-note" id="sp-note"></div>
+        <div class="doc"><img id="sp-doc" src="__DOCTOR__" alt=""></div>
+        <div class="stamp" id="sp-stamp">WARD 01 · 19:12</div>
+      </div>
+
+      <div class="work" id="sp-work">
+        <div class="work-head">
+          <span id="sp-wtitle">DOSE</span>
+          <div class="dots" id="sp-dots"></div>
+        </div>
+        <div id="sp-body" style="flex:1;display:flex"></div>
+        <div class="feedback" id="sp-fb"></div>
+      </div>
+    </div>
+
+    <div class="play-foot">
+      <div class="clock" id="sp-clock">20</div>
+      <div class="bar"><i id="sp-bar"></i></div>
+      <div class="chip" id="sp-loss">−1 ❤</div>
+    </div>
+  </section>
+
+  <!-- ==================== SOLO: result ==================== -->
+  <section class="screen" id="s-result">
+    <div class="top">
+      <div class="brand">NIGHT <i>SHIFT</i></div>
+      <div class="tag" id="sr-tag">WARD 01 · CARDINALS</div>
+      <div class="grow"></div>
+      <div class="pill mint"><b id="sr-starsPill">0</b>/15 stars</div>
+      <button class="icon-btn" id="sr-mute" title="sound">🔊</button>
+    </div>
+
+    <h1 id="sr-title">Ward <span>cleared.</span></h1>
+    <div class="sub" id="sr-sub">SORTED BY MISTAKES · FASTER IS BETTER</div>
+    <div class="sr-stars" id="sr-stars">☆☆☆</div>
+    <div class="sr-meta" id="sr-meta"></div>
+    <div class="sr-wrong" id="sr-wrong"></div>
+
+    <div class="s-foot">
+      <button class="btn main" id="sr-next">Next ward →</button>
+      <button class="btn ghost" id="sr-retry">Replay this ward</button>
+      <button class="btn ghost" id="sr-grid">Ward select</button>
+      <div class="grow"></div>
+      <div class="hint" id="sr-hint"></div>
+    </div>
+  </section>
+
 </div>
 </div>
 
@@ -556,7 +699,7 @@ const state = {
   mode: 'draw',
   muted: false,
   seat: null,
-  seats: [1,2,3,4,5].map(n => ({n, ward:null, done:false, left:0, wrong:0, wrongList:[], played:[], timeout:false})),
+  seats: [1,2,3,4,5].map(n => ({n, ward:null, done:false, left:0, wrong:0, wrongList:[], played:[], hearts:3, timeout:false})),
   cards: [null,null,null,null,null],   // card slot -> wardId
 };
 let run = null, tick = null, lock = false;
@@ -866,7 +1009,8 @@ $('resetBtn').addEventListener('pointerdown', ()=>{
   $('resetBtn').textContent = 'Keep holding…';
   holdT = setTimeout(()=>{
     state.seats.forEach(s=>{ s.ward=null; s.done=false; s.left=0; s.wrong=0;
-      s.wrongList=[]; s.played=[]; s.timeout=false; });
+      s.wrongList=[]; s.played=[]; s.hearts=3; s.timeout=false; });
+    paintHearts(null);
     state.cards=[null,null,null,null,null]; state.seat=null;
     $('resetBtn').textContent='Hold to clear session';
     renderHome(); toast('Session cleared');
@@ -932,6 +1076,7 @@ function startRun(){
 
   run = {seat, ward, qs, idx:0, left:budget, budget, wrong:0, streak:0, bonus:0, wrongList:[], log:[]};
   seat.played = [...new Set([...seat.played, ...qs.map(q=>q.id)])];
+  seat.hearts = 3; paintHearts(seat);
 
   $('p-tag').textContent = 'WARD ' + ward.id.slice(1) + ' · ' + ward.name;
   $('p-seat').textContent = 'Seat ' + seat.n;
@@ -1148,6 +1293,13 @@ function renderChoose(q){
   });
 }
 
+function paintHearts(seat){
+  const el = $('p-hearts'); if(!el) return;
+  const n = Math.max(0, seat ? (seat.hearts == null ? 3 : seat.hearts) : 3);
+  el.textContent = '❤'.repeat(n) + '♡'.repeat(3 - n);
+  el.classList.toggle('dead', n === 0);
+}
+
 /* ---------------- judge ---------------- */
 function judge(ok, alreadyPainted){
   if(lock) return;
@@ -1160,8 +1312,9 @@ function judge(ok, alreadyPainted){
     run.log.push(true);
     fb.className = 'feedback good on';
     let extra = '';
-    if(run.streak % 3 === 0 && run.bonus < 6){
-      run.bonus += 3; run.left += 3; extra = '<small>+3s · three in a row</small>';
+    if(run.streak % 3 === 0){
+      if(run.bonus < 6){ run.bonus += 3; run.left += 3; extra = '<small>+3s · three in a row</small>'; }
+      if(run.seat.hearts < 3){ run.seat.hearts++; paintHearts(run.seat); extra += '<small>+1 ❤ · three in a row</small>'; }
       blip(880,.1,'sine');
     }
     fb.innerHTML = 'Correct' + extra;
@@ -1184,13 +1337,18 @@ function judge(ok, alreadyPainted){
     $('docImg').classList.add('shake');
     setTimeout(()=>$('docImg').classList.remove('shake'), 360);
     blip(220,.16,'sawtooth');
-
-    const right = q.type === 'DRAG' ? q.answer : q.answer;
+    run.seat.hearts = Math.max(0, (run.seat.hearts == null ? 3 : run.seat.hearts) - 1);
+    paintHearts(run.seat);
+    const right = q.answer;
     fb.className = 'feedback bad on';
     fb.innerHTML = `Not quite<small>${right}</small>`;
     if(q.type === 'DRAG'){
       // 高亮正确词
       $('slots').innerHTML = q.answer.split('').map(ch=>`<div class="slot filled">${ch}</div>`).join('');
+    }
+    if(run.seat.hearts <= 0){                 // 三条命用完：本座位清零，直接进急诊
+      setTimeout(()=> timeUp(), 1500);
+      return;
     }
     setTimeout(nextQ, 1500);
   }
@@ -1413,6 +1571,450 @@ if(location.search.indexOf('demo') >= 0){
   if(want){ const i = run.qs.findIndex(x=>x.type===want);
     if(i>0){ const t = run.qs[0]; run.qs[0] = run.qs[i]; run.qs[i] = t; } }
 }
+</script>
+<script>
+
+/* ============================================================
+   SOLO SHIFT  —— 单人版（独立状态机，不影响团队版）
+   ============================================================ */
+const SOLO = {
+  wards: [
+    { id:'W1', n:8,  t:{CHOOSE:16, TYPE:24, DRAG:40}, replay:99 },
+    { id:'W2', n:8,  t:{CHOOSE:15, TYPE:22, DRAG:38}, replay:3  },
+    { id:'W3', n:10, t:{CHOOSE:14, TYPE:20, DRAG:36}, replay:2  },
+    { id:'W4', n:10, t:{CHOOSE:13, TYPE:19, DRAG:34}, replay:1  },
+    { id:'W5', n:12, t:{CHOOSE:12, TYPE:17, DRAG:32}, replay:0  }
+  ]
+};
+const SKEY = 'nightshift.solo.v1';
+
+const S = { wi:-1, qs:[], ans:[], cur:null, i:0, left:0, total:1, timer:null, t0:0,
+            hearts:3, replay:0, wrong:[], elites:0 };
+
+let sStars = {}, sBest = {}, sSets = {}, sAud = new Audio(), sToastT = null;
+
+/* ---------- helpers ---------- */
+function sShuf(a){
+  const b = a.slice();
+  for(let i=b.length-1;i>0;i--){ const j = Math.floor(Math.random()*(i+1)); [b[i],b[j]]=[b[j],b[i]]; }
+  return b;
+}
+function sLoad(){
+  try{
+    const raw = localStorage.getItem(SKEY); if(!raw) return;
+    const o = JSON.parse(raw);
+    if(o && o.stars && typeof o.stars === 'object') sStars = o.stars;
+    if(o && o.best  && typeof o.best  === 'object') sBest  = o.best;
+  }catch(e){}
+}
+function sSave(){ try{ localStorage.setItem(SKEY, JSON.stringify({stars:sStars, best:sBest})); }catch(e){} }
+function sIcons(){ ['s-mute','sp-mute','sr-mute'].forEach(id=>{ const el = $(id); if(el) el.textContent = state.muted ? '🔇' : '🔊'; }); }
+function sMute(){
+  state.muted = !state.muted;
+  if(state.muted){ try{ sAud.pause(); }catch(e){} try{ aud.pause(); }catch(e){} }
+  sIcons();
+}
+function sToast(msg){
+  const t = $('toast'); if(!t) return;
+  t.textContent = msg; t.classList.add('on');
+  clearTimeout(sToastT); sToastT = setTimeout(()=> t.classList.remove('on'), 1700);
+}
+function sStopAudio(){
+  try{ sAud.pause(); sAud.currentTime = 0; }catch(e){}
+  try{ if($('sp-listen')) $('sp-listen').classList.remove('playing'); }catch(e){}
+}
+function sClips(id, manual){
+  if(!id || state.muted) return;
+  if(manual){
+    if(S.replay <= 0) return;
+    if(S.replay < 50){ S.replay--; sListenBtn(); blip(520,.04,'triangle'); }
+  }
+  const src = CLIPS[id]; if(!src) return;
+  try{ sAud.pause(); }catch(e){}
+  sAud = new Audio(src);
+  const btn = $('sp-listen');
+  if(btn) btn.classList.add('playing');
+  const done = ()=>{ if(btn) btn.classList.remove('playing'); };
+  sAud.onended = done; sAud.onerror = done;
+  sAud.play().catch(done);
+}
+function sHearts(){
+  const n = Math.max(0, S.hearts);
+  $('sp-hearts').textContent = '❤'.repeat(n) + '♡'.repeat(3-n);
+}
+function sListenBtn(){
+  const el = $('sp-listen'); if(!el) return;
+  if(S.replay <= 0){ el.disabled = true; el.textContent = '🔇 no replay left'; }
+  else { el.disabled = false; el.textContent = S.replay > 50 ? '🔊 Listen again' : '🔊 Replay · ' + S.replay; }
+}
+
+/* ---------- ward select ---------- */
+function sUnlocked(i){ return i === 0 || (sStars[SOLO.wards[i-1].id] || 0) >= 1; }
+function renderSoloGrid(){
+  const g = $('s-grid'); if(!g) return;
+  const total = SOLO.wards.reduce((n,w)=> n + (sStars[w.id] || 0), 0);
+  $('s-stars').textContent = total;
+  g.innerHTML = SOLO.wards.map((w,i)=>{
+    const ward = DATA.wards.find(x=>x.id === w.id) || { name:w.id };
+    const st = sStars[w.id] || 0, best = sBest[w.id] || 0, lock = !sUnlocked(i);
+    const meta = lock ? 'clear the ward before'
+      : (best ? 'best ' + fmt(best) : w.n + ' orders · no time yet');
+    return `<div class="wcard${lock ? ' lock' : ''}" data-w="${i}">
+      <div class="wn">WARD 0${i+1}</div>
+      <div class="wt">${ward.name}</div>
+      <div class="ws">${'★'.repeat(st)}${'☆'.repeat(3-st)}</div>
+      <div class="wm">${meta}</div>
+    </div>`;
+  }).join('');
+  sIcons();
+}
+
+/* ---------- run ---------- */
+function sStart(i, reuse){
+  if(!sUnlocked(i)){ sToast('Clear Ward 0' + i + ' before this one.'); return; }
+  const cfg = SOLO.wards[i];
+  const ward = DATA.wards.find(x=>x.id === cfg.id);
+  if(!ward){ sToast('Ward data missing.'); return; }
+
+  if(!reuse || !sSets[cfg.id] || !sSets[cfg.id].length){
+    sSets[cfg.id] = sShuf(ward.q).slice(0, cfg.n).map(q=>q.id);   // 本次打开期间锁定同一批题
+  }
+  const map = {}; ward.q.forEach(q=> map[q.id] = q);
+  S.wi = i;
+  S.qs = sShuf(sSets[cfg.id]).map(id=> map[id]).filter(Boolean);  // 每局重排顺序
+  S.ans = []; S.wrong = []; S.i = 0; S.hearts = 3; S.elites = 0;
+
+  try{ aud.pause(); }catch(e){}
+  clearInterval(tick);            // 万一是从团队版切过来
+  $('sp-tag').textContent = 'WARD 0' + (i+1) + ' · ' + ward.name;
+  $('sp-doc').src = DOC_OPEN || $('sp-doc').src;
+  sHearts();
+  show('s-play');
+  sAsk();
+}
+
+function sAsk(){
+  const q = S.qs[S.i];
+  if(!q) return sFinish();
+  S.cur = q; S.typed = ''; S.slots = null; S.opts = null; S.judged = false;
+
+  const cfg = SOLO.wards[S.wi];
+  S.total = cfg.t[q.type] || 16;
+  S.left = S.total; S.sp = S.total;
+  S.replay = cfg.replay;
+
+  $('sp-idx').textContent = (S.i+1) + ' / ' + S.qs.length;
+  $('sp-no').textContent = 'No. ' + q.id.slice(3);
+  $('sp-stem').innerHTML = stemHTML(q.stem, '');
+  $('sp-fb').className = 'feedback';
+  $('sp-fb').innerHTML = '';
+  $('sp-clock').classList.remove('warn');
+  $('sp-stamp').textContent = 'WARD 0' + (S.wi+1) + ' · 19:' + String(Math.min(59, 12 + S.i*5)).padStart(2,'0');
+  sListenBtn();
+  sDots();
+
+  if(q.type === 'TYPE'){
+    $('sp-wtitle').textContent = 'DOSE';
+    $('sp-note').innerHTML = 'Type the number, then press ⏎.<br>Each order runs on its own clock.';
+    sKeypad();
+  } else if(q.type === 'DRAG'){
+    $('sp-wtitle').textContent = 'SPELL THE DOSE';
+    $('sp-note').innerHTML = 'Tap the letters in order.<br>Tap a filled box to take it back.';
+    sDrag(q);
+  } else {
+    $('sp-wtitle').textContent = 'CHOOSE ONE';
+    $('sp-note').innerHTML = 'Pick the one that fits the order.';
+    sChoose(q);
+  }
+
+  sStopAudio();
+  if(q.audio) setTimeout(()=>{ if(S.cur === q) sClips(q.id, false); }, 240);
+  sClock();
+  clearInterval(S.timer);
+  S.t0 = Date.now();
+  S.timer = setInterval(sTick, 100);
+}
+
+function sDots(){
+  const inner = S.ans.map(a=> `<div class="dot ${a.ok ? 'ok' : 'bad'}"></div>`).join('')
+    + `<div class="dot now"></div>`
+    + Array(Math.max(0, S.qs.length - S.ans.length - 1)).fill('<div class="dot"></div>').join('');
+  $('sp-dots').innerHTML = inner;
+}
+function sClock(){
+  $('sp-clock').textContent = Math.ceil(Math.max(0, S.left));
+  $('sp-clock').classList.toggle('warn', S.left <= 3.01);
+  $('sp-bar').style.width = Math.max(0, Math.min(100, S.left / S.total * 100)) + '%';
+}
+function sTick(){
+  if(S.judged) return;
+  S.left -= 0.1;
+  if(S.left <= 0){ S.left = 0; sClock(); sJudge(false, 'time up'); return; }
+  sClock();
+}
+
+/* ---------- 三种题型 ---------- */
+function sKeypad(){
+  $('sp-body').innerHTML = `
+    <div class="dose-row">
+      <div class="dose-left">
+        <div class="cap">TYPE THE DOSE</div>
+        <div class="dose empty" id="spDose">—</div>
+        <div class="cap" style="letter-spacing:.1em;color:#5f7573">then press ⏎</div>
+      </div>
+      <div class="keys" id="spKeys">
+        ${[1,2,3,4,5,6,7,8,9].map(n=>`<button class="key" data-k="${n}">${n}</button>`).join('')}
+        <button class="key fn" data-k="back">⌫</button>
+        <button class="key" data-k="0">0</button>
+        <button class="key fn" data-k="go">⏎</button>
+      </div>
+    </div>`;
+  sPaintDose();
+  $('spKeys').addEventListener('click', e=>{
+    const b = e.target.closest('[data-k]');
+    if(!b || S.judged) return;
+    const k = b.dataset.k;
+    if(k === 'back') S.typed = S.typed.slice(0,-1);
+    else if(k === 'go') return sSubmitType();
+    else if(S.typed.length < 6) S.typed += k;
+    sPaintDose();
+  });
+}
+function sPaintDose(){
+  const el = $('spDose'); if(!el) return;
+  el.textContent = S.typed || '—';
+  el.classList.toggle('empty', !S.typed);
+  if(S.cur) $('sp-stem').innerHTML = stemHTML(S.cur.stem, S.typed);
+}
+function sSubmitType(){
+  if(S.judged || !S.typed) return;
+  const v = String(S.typed).replace(/^0+(?=\d)/, '');
+  sJudge(v === String(S.cur.answer));
+}
+
+function sDrag(q){
+  const letters = String(q.options || '').split('·').map(s=>s.trim()).filter(Boolean);
+  const tiles = sShuf(letters.map((ch,i)=>({ ch, id:i })));
+  S.slots = new Array(String(q.answer).length).fill(null);
+  S.tiles = tiles;
+
+  $('sp-body').innerHTML = `
+    <div class="build">
+      <div class="slots" id="spSlots"></div>
+      <div class="stray" id="spTray"></div>
+    </div>`;
+
+  $('spTray').innerHTML = tiles.map(t=>`<button class="tile" data-ti="${t.id}">${t.ch}</button>`).join('');
+  sPaintSlots();
+
+  $('spTray').addEventListener('click', e=>{
+    const b = e.target.closest('.tile'); if(!b || S.judged) return;
+    const slot = S.slots.indexOf(null);
+    if(slot < 0) return;
+    S.slots[slot] = +b.dataset.ti;
+    b.classList.add('used');
+    blip(600,.05,'triangle');
+    sPaintSlots();
+    if(S.slots.every(x=>x !== null)) setTimeout(sJudgeDrag, 160);
+  });
+  $('spSlots').addEventListener('click', e=>{
+    const d = e.target.closest('.slot'); if(!d || S.judged) return;
+    const i = +d.dataset.i;
+    if(S.slots[i] === null) return;
+    const ti = S.slots[i];
+    S.slots[i] = null;
+    const tile = document.querySelector(`#spTray .tile[data-ti="${ti}"]`);
+    if(tile) tile.classList.remove('used');
+    sPaintSlots();
+  });
+}
+function sPaintSlots(){
+  const ch = i => S.slots[i] === null ? '' : S.tiles.find(t=>t.id === S.slots[i]).ch;
+  $('spSlots').innerHTML = S.slots.map((_,i)=>
+    `<div class="slot ${ch(i) ? 'filled' : ''}" data-i="${i}">${ch(i)}</div>`).join('');
+  if(S.cur) $('sp-stem').innerHTML = stemHTML(S.cur.stem, S.slots.map((_,i)=>ch(i)).join(''));
+}
+function sJudgeDrag(){
+  if(S.judged || S.slots.some(x=>x === null)) return;
+  const built = S.slots.map(ti=> S.tiles.find(t=>t.id === ti).ch).join('');
+  const ans = String(S.cur.answer);
+  sJudge(built === ans || built.toLowerCase() === ans.toLowerCase());
+}
+
+function sChoose(q){
+  const opts = sShuf([q.answer, ...String(q.options || '').split('/').map(s=>s.trim()).filter(s=>s && s !== q.answer)]);
+  S.opts = opts;
+  $('sp-body').innerHTML = `<div class="opts" id="spOpts">
+    ${opts.map((o,i)=>`<button class="opt" data-o="${i}"><div class="n">${i+1}</div><div class="txt">${o}</div></button>`).join('')}
+  </div>`;
+  $('spOpts').addEventListener('click', e=>{
+    const b = e.target.closest('.opt'); if(!b || S.judged) return;
+    const ok = S.opts[+b.dataset.o] === q.answer;
+    b.classList.add(ok ? 'ok' : 'no');
+    if(!ok){
+      const right = [...$('spOpts').children].find(x=> x.querySelector('.txt').textContent === q.answer);
+      if(right) right.classList.add('ok');
+    }
+    sJudge(ok);
+  });
+}
+
+/* ---------- judge ---------- */
+function sJudge(ok, note){
+  if(S.judged) return;
+  S.judged = true;
+  clearInterval(S.timer); S.timer = null;
+  sStopAudio();
+
+  const sec = (Date.now() - (S.t0 || Date.now())) / 1000;
+  S.ans.push({ ok, sec, q:S.cur });
+  const fb = $('sp-fb');
+
+  if(ok){
+    S.elites++;
+    blip(720,.08,'sine');
+    if(S.elites % 3 === 0 && S.hearts < 3){
+      S.hearts++; sHearts();
+      fb.className = 'feedback good on';
+      fb.innerHTML = 'Correct<small>+1 ❤ · three in a row</small>';
+    } else {
+      fb.className = 'feedback good on';
+      fb.innerHTML = 'Correct';
+    }
+    setTimeout(sNext, 720);
+  } else {
+    S.elites = 0;
+    S.hearts--;
+    sHearts();
+    S.wrong.push(S.cur);
+    blip(190,.18,'sawtooth');
+    $('sp-work').classList.add('shake');
+    setTimeout(()=> $('sp-work').classList.remove('shake'), 340);
+    fb.className = 'feedback bad on';
+    fb.innerHTML = 'Not quite<small>' + S.cur.answer + '</small>' + (note ? '<small>' + note + '</small>' : '');
+    if(S.hearts <= 0){ setTimeout(sFlatline, 1000); return; }
+    setTimeout(sNext, 1500);
+  }
+}
+function sNext(){
+  if(S.i + 1 >= S.qs.length){ S.i++; return sFinish(); }
+  S.i++;
+  sAsk();
+}
+
+/* ---------- 失败：急诊动画 → 结算 ---------- */
+function sFlatline(){
+  clearInterval(S.timer); S.timer = null;
+  sStopAudio();
+  $('tCapSub').textContent = 'SOLO · WARD 0' + (S.wi+1) + ' · ' + S.ans.length + ' OF ' + S.qs.length + ' ORDERS · SHIFT CLOSED';
+  $('timeup').classList.add('on');
+  playER();
+  erLater(8600, ()=>{
+    erReset();
+    $('timeup').classList.remove('on');
+    sFinish(true);
+  });
+}
+
+/* ---------- 结算 ---------- */
+function sGrade(){
+  const wrong = S.ans.filter(a=> !a.ok).length;
+  const used = S.ans.reduce((n,a)=> n + a.sec, 0);
+  const cfg = SOLO.wards[S.wi];
+  const par = S.qs.reduce((n,q)=> n + (cfg.t[q.type] || 16), 0) * 0.6;
+  let st = 0;
+  if(wrong === 0) st = used <= par ? 3 : 2;
+  else if(wrong === 1) st = used <= par ? 2 : 1;
+  else if(wrong === 2) st = 1;
+  return { wrong, used, par, st };
+}
+function sFinish(failed){
+  clearInterval(S.timer); S.timer = null;
+  const wid = SOLO.wards[S.wi].id;
+  const cfg = SOLO.wards[S.wi];
+  const g = failed ? { wrong:S.wrong.length, used:S.ans.reduce((n,a)=>n+a.sec,0), par:0, st:0 } : sGrade();
+  const used = Math.round(g.used);
+
+  if(g.st > (sStars[wid] || 0)) sStars[wid] = g.st;
+  if(g.st > 0 && (!sBest[wid] || used < sBest[wid])) sBest[wid] = used;
+  sSave();
+  renderSoloGrid();
+
+  const wardName = (DATA.wards.find(w=>w.id === wid) || {}).name || wid;
+  $('sr-tag').textContent = 'WARD 0' + (S.wi+1) + ' · ' + wardName;
+  $('sr-title').innerHTML = failed ? 'Ward <span>closed.</span>' : (g.st >= 2 ? 'Ward <span>cleared.</span>' : 'Ward <span>survived.</span>');
+  $('sr-sub').textContent = failed
+    ? 'NO LIVES LEFT · REPLAY IT TO UNLOCK THE STAR'
+    : 'SORTED BY MISTAKES · FASTER IS BETTER';
+  $('sr-stars').textContent = '★'.repeat(g.st) + '☆'.repeat(3 - g.st);
+  $('sr-starsPill').textContent = SOLO.wards.reduce((n,w)=> n + (sStars[w.id] || 0), 0);
+
+  $('sr-meta').innerHTML = `
+    <div class="m">ORDERS<b>${S.ans.length} / ${S.qs.length}</b></div>
+    <div class="m">MISTAKES<b>${g.wrong}</b></div>
+    <div class="m">TIME<b>${fmt(used)}</b></div>
+    <div class="m">PAR (60%)<b>${failed ? '—' : fmt(Math.round(g.par))}</b></div>`;
+
+  const wrongs = S.ans.filter(a=> !a.ok).map(a=> a.q);
+  $('sr-wrong').innerHTML = wrongs.length
+    ? wrongs.map(q=> rvHTML(q)).join('')
+    : '<div class="rv">No mistakes. Flawless shift.</div>';
+
+  const nextIdx = S.wi + 1;
+  const canNext = nextIdx < SOLO.wards.length && sUnlocked(nextIdx);
+  $('sr-next').textContent = canNext ? 'Next ward →' : 'Ward select →';
+  $('sr-hint').textContent = canNext ? 'Next: ' + (DATA.wards.find(w=>w.id === SOLO.wards[nextIdx].id) || {}).name
+                                     : (nextIdx >= SOLO.wards.length ? 'All five wards done.' : 'Clear this ward with at least one star first.');
+  show('s-result');
+  blip(g.st >= 2 ? 780 : 420, .12, 'sine');
+  sIcons();
+}
+
+/* ---------- wiring ---------- */
+$('soloBtn').addEventListener('click', ()=>{ sStopAudio(); try{ aud.pause(); }catch(e){} renderSoloGrid(); show('s-home'); });
+$('s-back').addEventListener('click', ()=>{ sStopAudio(); try{ aud.pause(); }catch(e){} renderHome(); show('home'); });
+$('s-grid').addEventListener('click', e=>{
+  const c = e.target.closest('.wcard'); if(!c) return;
+  const i = +c.dataset.w;
+  if(c.classList.contains('lock')){ sToast('Clear Ward 0' + i + ' before this one.'); return; }
+  sStart(i, false);
+});
+['s-mute','sp-mute','sr-mute'].forEach(id=>{ const el = $(id); if(el) el.addEventListener('click', sMute); });
+$('sp-listen').addEventListener('click', ()=>{ if(S.cur && S.cur.audio) sClips(S.cur.id, true); });
+
+$('sr-retry').addEventListener('click', ()=> sStart(S.wi, true));   // 同一批题，只重排顺序
+$('sr-grid').addEventListener('click', ()=> { sStopAudio(); renderSoloGrid(); show('s-home'); });
+$('sr-next').addEventListener('click', ()=>{
+  const nextIdx = S.wi + 1;
+  if(nextIdx < SOLO.wards.length && sUnlocked(nextIdx)) sStart(nextIdx, false);
+  else { sStopAudio(); renderSoloGrid(); show('s-home'); }
+});
+
+let sWipeAt = 0;
+$('s-wipe').addEventListener('pointerdown', ()=>{ sWipeAt = Date.now(); });
+$('s-wipe').addEventListener('pointerup', ()=>{
+  if(Date.now() - sWipeAt < 900){ sToast('Hold the button for one second to clear.'); return; }
+  sStars = {}; sBest = {}; sSave(); renderSoloGrid(); sToast('Solo record cleared.');
+});
+
+document.addEventListener('keydown', e=>{
+  if(!$('s-play').classList.contains('on') || S.judged) return;
+  if(!S.cur) return;
+  if(S.cur.type === 'TYPE'){
+    if(/^[0-9]$/.test(e.key)){ if(S.typed.length < 6) S.typed += e.key; sPaintDose(); }
+    else if(e.key === 'Backspace'){ S.typed = S.typed.slice(0,-1); sPaintDose(); }
+    else if(e.key === 'Enter'){ sSubmitType(); }
+  }
+  if(S.cur.type === 'CHOOSE' && /^[1-4]$/.test(e.key)){
+    const b = document.querySelector(`#spOpts [data-o="${+e.key-1}"]`);
+    if(b) b.click();
+  }
+});
+
+sLoad();
+renderSoloGrid();
+sIcons();
+
 </script>
 </body>
 </html>
