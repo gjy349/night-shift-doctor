@@ -357,6 +357,7 @@
   .s-rules b{color:var(--mint);font-weight:700;}
   .s-foot{position:absolute;left:34px;right:34px;bottom:24px;display:flex;align-items:center;gap:14px;}
 
+  .rx-btn.nudge{background:#7a2c1c;color:#ffd6c9;animation:rxpulse 1s ease-out infinite;}
   .pill.red{border-color:rgba(255,90,69,.42);color:var(--red);letter-spacing:2px;font-size:13px;}
   .pill.red.dead{opacity:.45;}
 
@@ -625,6 +626,7 @@
       <div class="grow"></div>
       <div class="pill red" id="sp-hearts">❤❤❤</div>
       <div class="pill">order <b id="sp-idx">1 / 8</b></div>
+      <button class="icon-btn" id="sp-x" title="give up this ward">✕</button>
       <button class="icon-btn" id="sp-mute" title="sound">🔊</button>
     </div>
 
@@ -712,14 +714,25 @@ const show = id => { document.querySelectorAll('.screen').forEach(s=>s.classList
 let aud = new Audio(), mouthTimer = null, sayTimer = null;
 function playClip(id){
   if(!id || state.muted) return;
-  aud.pause(); aud = new Audio(CLIPS[id]); aud.play().catch(()=>{});
+  aud.pause(); aud = new Audio(CLIPS[id]);
+  aud.play().catch(()=> audioNudge());
   flap(true);
   clearTimeout(sayTimer);
   const d = (DUR[id]||2)*1000;
   sayTimer = setTimeout(()=>flap(false), d);
   const lb = $('listenBtn');
-  if(lb){ lb.classList.add('playing'); clearTimeout(lb._pt);
+  if(lb){ lb.classList.remove('nudge'); lb.textContent = '🔊 Listen again';
+    lb.classList.add('playing'); clearTimeout(lb._pt);
     lb._pt = setTimeout(()=>lb.classList.remove('playing'), d + 120); }
+}
+function audioNudge(){
+  const solo = $('s-play') && $('s-play').classList.contains('on');
+  const btn = solo ? $('sp-listen') : $('listenBtn');
+  if(!btn) return;
+  btn.disabled = false;
+  btn.textContent = '🔊 Tap to play';
+  btn.classList.remove('playing');
+  btn.classList.add('nudge');
 }
 function flap(on){
   clearInterval(mouthTimer);
@@ -1160,8 +1173,9 @@ function renderQ(){
 }
 
 function stemHTML(txt, typed){
-  const t = txt.replace(/＿+/, m=> `<span class="blank">${typed||''}</span>`);
-  return t;
+  const t = String(txt);
+  if(/^（[^）]*）$/.test(t)) return `<span class="blank">${typed||''}</span>`;   // 整句是给你的旁注，学生端只显示空格
+  return t.replace(/＿+/, m=> `<span class="blank">${typed||''}</span>`);
 }
 function timeStamp(){
   const m = 12 + (run ? run.idx*7 : 0);
@@ -1627,7 +1641,9 @@ function sClips(id, manual){
   if(!id || state.muted) return;
   if(manual){
     if(S.replay <= 0) return;
-    if(S.replay < 50){ S.replay--; sListenBtn(); blip(520,.04,'triangle'); }
+    if(S.replay < 50) S.replay--;
+    sListenBtn();                       // 顺手清掉 Tap to play 的提示态
+    blip(520,.04,'triangle');
   }
   const src = CLIPS[id]; if(!src) return;
   try{ sAud.pause(); }catch(e){}
@@ -1636,7 +1652,7 @@ function sClips(id, manual){
   if(btn) btn.classList.add('playing');
   const done = ()=>{ if(btn) btn.classList.remove('playing'); };
   sAud.onended = done; sAud.onerror = done;
-  sAud.play().catch(done);
+  sAud.play().catch(()=>{ done(); audioNudge(); });
 }
 function sHearts(){
   const n = Math.max(0, S.hearts);
@@ -1644,6 +1660,9 @@ function sHearts(){
 }
 function sListenBtn(){
   const el = $('sp-listen'); if(!el) return;
+  if(!S.cur || !S.cur.audio){ el.style.display = 'none'; return; }   // 不用听的题不给按钮，避免歧义
+  el.style.display = 'inline-flex';
+  el.classList.remove('nudge');
   if(S.replay <= 0){ el.disabled = true; el.textContent = '🔇 no replay left'; }
   else { el.disabled = false; el.textContent = S.replay > 50 ? '🔊 Listen again' : '🔊 Replay · ' + S.replay; }
 }
@@ -1726,6 +1745,7 @@ function sAsk(){
     $('sp-note').innerHTML = 'Pick the one that fits the order.';
     sChoose(q);
   }
+  if(cfg.replay === 0) $('sp-note').innerHTML += '<br>One play only — listen carefully.';
 
   sStopAudio();
   if(q.audio) setTimeout(()=>{ if(S.cur === q) sClips(q.id, false); }, 240);
@@ -1953,7 +1973,7 @@ function sFinish(failed){
     <div class="m">ORDERS<b>${S.ans.length} / ${S.qs.length}</b></div>
     <div class="m">MISTAKES<b>${g.wrong}</b></div>
     <div class="m">TIME<b>${fmt(used)}</b></div>
-    <div class="m">PAR (60%)<b>${failed ? '—' : fmt(Math.round(g.par))}</b></div>`;
+    <div class="m">TARGET<b>${failed ? '—' : fmt(Math.round(g.par))}</b></div>`;
 
   const wrongs = S.ans.filter(a=> !a.ok).map(a=> a.q);
   $('sr-wrong').innerHTML = wrongs.length
@@ -1980,7 +2000,25 @@ $('s-grid').addEventListener('click', e=>{
   sStart(i, false);
 });
 ['s-mute','sp-mute','sr-mute'].forEach(id=>{ const el = $(id); if(el) el.addEventListener('click', sMute); });
-$('sp-listen').addEventListener('click', ()=>{ if(S.cur && S.cur.audio) sClips(S.cur.id, true); });
+$('sp-listen').addEventListener('click', ()=>{
+  if(!S.cur || !S.cur.audio) return;
+  if(S.replay > 0){ sClips(S.cur.id, true); return; }
+  const el = $('sp-listen');
+  if(el.classList.contains('nudge')){            // 自动播放被浏览器拦下，补一次手动播放
+    sClips(S.cur.id, false);
+    el.classList.remove('nudge');
+    el.disabled = true;
+    el.textContent = '🔇 no replay left';
+  }
+});
+$('sp-x').addEventListener('click', ()=>{          // 中途退出：本关作废
+  clearInterval(S.timer); S.timer = null;
+  S.judged = true;
+  sStopAudio();
+  sToast('Ward voided — no star this run.');
+  renderSoloGrid();
+  show('s-home');
+});
 
 $('sr-retry').addEventListener('click', ()=> sStart(S.wi, true));   // 同一批题，只重排顺序
 $('sr-grid').addEventListener('click', ()=> { sStopAudio(); renderSoloGrid(); show('s-home'); });
