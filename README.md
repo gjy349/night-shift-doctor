@@ -25,6 +25,7 @@
 | `assets/` | 三张人物图：医生（闭嘴/说话）、病人 | 一般不用动 |
 | `build_game.py` | 一键打包：题库 + 音频 + 图 → night-shift.html | 改完上面任一项就跑它 |
 | `gen_audio.py` | 用 edge-tts 批量重录听力音频 | 只有换题才用得上 |
+| `bank3.json` | 题库快照（60 题，JSON，可读可查） | 用来核对/检索题目，改题仍以 `build_bank3.py` 为准 |
 
 ## 改完怎么重新生成
 
@@ -42,7 +43,22 @@ python3 build_game.py
 题型三种：`TYPE`（听写数字）、`DRAG`（拖字母拼词）、`CHOOSE`（三选一）。
 不改题干就不需要重录音频。
 
-（打包时会自动生成一个 `bank3.json`，那只是中间产物，看完可以随手删掉，不影响使用。）
+## 换题 / 重配音（两条命令）
+
+改题只改一个地方：`build_bank3.py` 里的 `R`（60 条 9 元组）。
+`bank3.json` 只是它跑出来的快照，供你直接查题、核对，不用手工改。
+
+```
+python3 build_bank3.py     # 1) 校验题库、刷新 bank3.json（会打印每关题数）
+python3 gen_audio.py       # 2) 只补录「缺的 / 小于 2KB 的」mp3，已有的不重录；同时刷新 durations.json
+python3 build_game.py      # 3) 重新打包出 night-shift.html
+```
+
+- 整套流程跑完，`night-shift.html` 是新的成品，音频和图都还在里面，仍然是单文件。
+- `gen_audio.py` 用的是 `en-GB-SoniaNeural`（英音女声，语速 −8%），和现有 33 段完全同一条声线。
+- 只想改题干文字、不新增题：改完第 1 步和第 3 步就行，第 2 步会自动跳过已有 mp3。
+- 验证有没有搞坏：`python3 build_game.py` 正常会打印 `clips 33 total 102.36 s` 和 `q per ward [12, 12, 12, 12, 12]`；只改文案时这个数字不会变。
+- 万一成品被改坏：`git checkout v2.3 -- night-shift.html` 拿回当前这一版。
 
 
 ## 单人版（SOLO SHIFT） v2
