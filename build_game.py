@@ -19,6 +19,27 @@ for row in R:
 
 DATA = {"wards":[wards[k] for k in ["W1","W2","W3","W4","W5"]]}
 
+# extra lesson packs from packs/*.json (cartridge system)
+PACKS = [
+    {
+        "id": "numbers-dates",
+        "title": "Numbers & Dates",
+        "subtitle": "GRADE 7 · 60 ORDERS · 33 AUDIO CLIPS",
+        "badge": "AUDIO",
+        "wards": DATA["wards"],
+    }
+]
+pdir = os.path.join(BASE, "packs")
+if os.path.isdir(pdir):
+    for fn in sorted(os.listdir(pdir)):
+        if not fn.endswith(".json"): continue
+        try:
+            pk = json.load(open(os.path.join(pdir, fn), encoding="utf-8"))
+            if isinstance(pk, dict) and pk.get("id") and isinstance(pk.get("wards"), list):
+                PACKS.append(pk)
+        except Exception as e:
+            print("PACK WARN", fn, e)
+
 # audio
 clips = {}
 adir = os.path.join(BASE,"audio")
@@ -42,6 +63,7 @@ pat      = b64img(os.path.join(BASE,"assets","patient_cut.png"))
 
 tpl = open(os.path.join(BASE,"night-shift.template.html"),encoding="utf-8").read()
 html = (tpl.replace("__DATA__", json.dumps(DATA, ensure_ascii=False))
+           .replace("__PACKS__", json.dumps(PACKS, ensure_ascii=False))
            .replace("__CLIPS__", json.dumps(clips))
            .replace("__DUR__", json.dumps(dur))
            .replace("__DOCTOR_SAY__", doc_say)
@@ -51,6 +73,7 @@ out = os.path.join(BASE,"night-shift.html")
 open(out,"w",encoding="utf-8").write(html)
 
 n_listen = len(clips)
+print("packs", len(PACKS), [p["id"] for p in PACKS])
 print("clips", n_listen, "total", sum(dur.values()), "s")
 print("q per ward", [len(w["q"]) for w in DATA["wards"]])
 print("size", round(os.path.getsize(out)/1024), "KB ->", out)

@@ -5,3 +5,6 @@
 .DS_Store
 tests/.cdp*
 shots/
+node_modules/
+.ga-tmp/
+*-demo.html
