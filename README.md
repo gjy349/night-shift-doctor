@@ -92,6 +92,18 @@ python3 build_game.py      # 3) 重新打包出 night-shift.html
 - 单人版第五关只听一次，说明里会加 `One play only — listen carefully.`；结算里的时间门槛写作 `TARGET`。
 - 单人答题页右上角 `✕` = 放弃本关（本关作废、不计成绩、退回关卡盘）。
 
+## 交接 / 换人接手
+
+要看「怎么交给别的 AI 或同事」：读 **交接说明.md**（流水线、不可改的设计、技术坑、自测命令、未决事项都在里面）。
+
+改完要自测：
+
+```
+node tests/solo_test.mjs          # 单人版 39 项
+node tests/audio_ui_test.mjs      # 音频与按钮 12 项
+WS=866,522 node tests/team_shot.mjs   # ClassIn 真实尺寸截图，落在 shots/
+```
+
 ## 版本管理（Git）
 
 这个文件夹已经是一个 Git 仓库，`v1-上课可用` 就是第一个可用版本。
