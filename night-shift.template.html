@@ -456,8 +456,8 @@
 
   /* pack selector drawer */
   .pack-sheet{z-index:55;}
-  .pack-list{display:flex;flex-direction:column;gap:10px;margin-top:8px;}
-  .pack-card{display:flex;align-items:center;gap:16px;padding:15px 18px;border-radius:12px;
+  .pack-list{display:flex;flex-direction:column;gap:8px;margin-top:8px;max-height:430px;overflow-y:auto;padding-right:4px;}
+  .pack-card{display:flex;align-items:center;gap:14px;padding:12px 16px;border-radius:12px;
     border:1px solid var(--line);background:rgba(255,255,255,.03);cursor:pointer;text-align:left;
     color:var(--text);font-family:inherit;transition:border-color .15s,background .15s;}
   .pack-card:hover{border-color:rgba(61,219,167,.5);background:rgba(61,219,167,.06);}
@@ -778,12 +778,14 @@
   .bottle-slot:hover:not(:disabled){transform:translateY(-4px);}
   .bottle-slot:active:not(:disabled){transform:translateY(0) scale(.98);}
   .bottle-svg{width:100%;height:100%;display:block;overflow:visible;filter:drop-shadow(0 5px 7px rgba(0,0,0,.38));}
-  .bottle-lbl-ov{position:absolute;left:15%;right:15%;top:43%;bottom:24%;display:flex;flex-direction:column;
-    align-items:center;justify-content:center;padding:2px 3px;pointer-events:none;text-align:center;}
+  .bottle-lbl-ov{position:absolute;left:13%;right:13%;top:41%;bottom:22%;display:flex;flex-direction:column;
+    align-items:center;justify-content:center;padding:2px 2px;pointer-events:none;text-align:center;}
   .b-rx-tiny{font-size:8px;font-weight:900;letter-spacing:.06em;color:#9b3d33;line-height:1;margin-bottom:2px;}
   .bottle-slot.teal .b-rx-tiny{color:#16766c;}
   .b-word{font-size:15px;font-weight:900;color:#14262b;line-height:1.1;word-break:break-word;max-width:100%;}
-  .b-word.long{font-size:12px;}
+  .b-word.long{font-size:12px;line-height:1.08;}
+  .b-word.xlong{font-size:10px;line-height:1.05;}
+  .bottle-slot.xlong .b-rx-tiny{font-size:7px;margin-bottom:1px;}
   .bottle-slot.selected{transform:translateY(-9px) rotate(-3deg) scale(1.06);filter:drop-shadow(0 0 12px rgba(255,209,92,.95));}
   .bottle-slot.selected .label-rect{fill:#fff7d6 !important;stroke:#f0ab24 !important;stroke-width:2.6 !important;}
   .bottle-slot.matched{opacity:.36;transform:scale(.93);cursor:default;filter:grayscale(.22);}
@@ -2768,10 +2770,12 @@ function renderPairStation(q, bodyId, stemId, isBlocked, onJudge){
       const isM = st.matched.has(it.id);
       const isS = st.selSide === side && st.selId === it.id;
       const code = isTeal ? `DOSE-${String.fromCharCode(65+idx)}` : `RX-0${idx+1}`;
-      const cls = `bottle-slot ${isTeal?'teal':'amber'}${isS?' selected':''}${isM?' matched':''}`;
+      const isXLong = it.text.length >= 13;
+      const isLong = !isXLong && it.text.length >= 8;
+      const cls = `bottle-slot ${isTeal?'teal':'amber'}${isXLong?' xlong':''}${isS?' selected':''}${isM?' matched':''}`;
       return `<button class="${cls}" data-ps="${side}" data-pid="${it.id}" ${isM?'disabled':''}>
         ${buildBottleSVG(isTeal)}
-        <div class="bottle-lbl-ov"><span class="b-rx-tiny">${code}</span><span class="b-word${it.text.length>=8?' long':''}">${it.text}</span></div>
+        <div class="bottle-lbl-ov"><span class="b-rx-tiny">${code}</span><span class="b-word${isXLong?' xlong':(isLong?' long':'')}">${it.text}</span></div>
         <span class="m-chk">✓</span>
       </button>`;
     };

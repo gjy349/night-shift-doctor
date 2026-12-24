@@ -1,0 +1,439 @@
+{
+  "id": "g7-1a",
+  "title": "G7 · 1A Nouns, Articles & 's",
+  "subtitle": "初一第1节上半 · 专题 1 / 2 / 7 · 30 题 (每卡 5A+1B)",
+  "badge": "L1 · PART A",
+  "wards": [
+    {
+      "id": "W1",
+      "name": "PLURAL SHELF",
+      "q": [
+        {
+          "id": "G71A-01",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "名词复数变化 (1)",
+          "stem": "Match each noun bottle with its plural form.",
+          "topLabel": "SINGULAR",
+          "botLabel": "PLURAL",
+          "pairs": [
+            ["leaf", "leaves"],
+            ["mouse", "mice"],
+            ["sheep", "sheep"],
+            ["potato", "potatoes"]
+          ],
+          "answer": "leaf→leaves · mouse→mice · sheep→sheep · potato→potatoes",
+          "audio": null,
+          "memo": "leaf 改 f 为 v 加 es；mouse 变 mice；sheep 单复同形；potato 有生命加 es"
+        },
+        {
+          "id": "G71A-02",
+          "type": "SPOT",
+          "tier": "A",
+          "skill": "不可数名词量词结构",
+          "topic": "Uncountable",
+          "stem": "Find the 1 wrong word on the chart, then fix it.",
+          "words": ["Please", "give", "me", "three", "pieces", "of", "papers."],
+          "wrongIdx": 6,
+          "choices": ["paper.", "a paper.", "paperes."],
+          "answer": "paper.",
+          "audio": null,
+          "memo": "量词 pieces 变复数，不可数名词 paper 绝不加 s"
+        },
+        {
+          "id": "G71A-03",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "不可数名词与主谓一致",
+          "stem": "Too much ＿＿＿ makes me tired tonight.",
+          "shown": "homework",
+          "isCorrect": true,
+          "answer": "homework",
+          "options": "homeworks / a homework",
+          "audio": null,
+          "memo": "homework 不可数，用 much 修饰且谓语用单数 makes，直接盖 PASS"
+        },
+        {
+          "id": "G71A-04",
+          "type": "CHOOSE",
+          "tier": "A",
+          "skill": "how many vs how much",
+          "stem": "How many ＿＿＿ and how much ＿＿＿ do we need for the picnic?",
+          "answer": "oranges; juice",
+          "options": "orange; juices / oranges; juices",
+          "audio": null,
+          "memo": "how many 后接可数复数 oranges；how much 后接不可数名词 juice"
+        },
+        {
+          "id": "G71A-05",
+          "type": "DRAG",
+          "tier": "A",
+          "skill": "f/fe 变 v 加 es 拼写",
+          "stem": "Autumn comes, and the ＿＿＿＿＿＿ turn yellow. (leaf)",
+          "answer": "leaves",
+          "options": "l · e · a · v · e · s · f · i",
+          "audio": null,
+          "memo": "以 f / fe 结尾的名词改 f 为 v 再加 es → leaves"
+        },
+        {
+          "id": "G71A-06",
+          "type": "CHOOSE",
+          "tier": "B",
+          "skill": "[B] woman 作定语复数 + 单复同形",
+          "stem": "There are two ＿＿＿ and a few ＿＿＿ on that farm.",
+          "answer": "women workers; sheep",
+          "options": "woman workers; sheep / women workers; sheeps",
+          "audio": null,
+          "memo": "【B 压轴】man / woman 作定语时前后两个名词都要变复数 → women workers；sheep 单复同形"
+        }
+      ]
+    },
+    {
+      "id": "W2",
+      "name": "QUANTIFIER LAB",
+      "q": [
+        {
+          "id": "G71A-07",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "名词复数变化 (2)",
+          "stem": "Match each noun bottle with its plural form.",
+          "topLabel": "SINGULAR",
+          "botLabel": "PLURAL",
+          "pairs": [
+            ["woman", "women"],
+            ["radio", "radios"],
+            ["story", "stories"],
+            ["box", "boxes"]
+          ],
+          "answer": "woman→women · radio→radios · story→stories · box→boxes",
+          "audio": null,
+          "memo": "woman 变 women；radio 无生命加 s；辅音+y 变 i 加 es；x 结尾加 es"
+        },
+        {
+          "id": "G71A-08",
+          "type": "SPOT",
+          "tier": "A",
+          "skill": "sheep 单复同形",
+          "topic": "Plural Nouns",
+          "stem": "Find the 1 wrong word on the chart, then fix it.",
+          "words": ["Two", "sheeps", "are", "eating", "grass", "on", "the", "hill."],
+          "wrongIdx": 1,
+          "choices": ["sheep", "sheepes", "a sheep"],
+          "answer": "sheep",
+          "audio": null,
+          "memo": "sheep（绵羊）单复同形，前面有 two 也不加 s"
+        },
+        {
+          "id": "G71A-09",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "量词 kilos of + 不可数名词",
+          "stem": "I want to buy two ＿＿＿ for dinner.",
+          "shown": "kilos of meat",
+          "isCorrect": true,
+          "answer": "kilos of meat",
+          "options": "kilo of meats / kilos of meats",
+          "audio": null,
+          "memo": "量词 kilo 变复数 kilos，不可数名词 meat 不变，写对了盖 PASS"
+        },
+        {
+          "id": "G71A-10",
+          "type": "ORDER",
+          "tier": "A",
+          "skill": "a little + 不可数名词",
+          "stem": "Put the words in the right sentence order.",
+          "answer": "There is a little milk in the bottle.",
+          "options": "There | is | a little milk | in | the bottle.",
+          "audio": null,
+          "memo": "milk 不可数，用 a little 修饰且 there be 用单数 is"
+        },
+        {
+          "id": "G71A-11",
+          "type": "DRAG",
+          "tier": "A",
+          "skill": "不规则复数 teeth 拼写",
+          "stem": "Remember to brush your ＿＿＿＿＿ twice a day. (tooth)",
+          "answer": "teeth",
+          "options": "t · e · e · t · h · o · s",
+          "audio": null,
+          "memo": "不规则复数：tooth → teeth，foot → feet"
+        },
+        {
+          "id": "G71A-12",
+          "type": "SPOT",
+          "tier": "B",
+          "skill": "[B] 量词短语作主语看量词单复数",
+          "topic": "Subject-Verb",
+          "stem": "Find the 1 wrong word on the chart, then fix it.",
+          "words": ["Three", "pairs", "of", "trousers", "is", "on", "the", "bed."],
+          "wrongIdx": 4,
+          "choices": ["are", "am", "be"],
+          "answer": "are",
+          "audio": null,
+          "memo": "【B 压轴】核心主语是复数 Three pairs（三条），谓语动词用复数 are"
+        }
+      ]
+    },
+    {
+      "id": "W3",
+      "name": "ARTICLE CLINIC",
+      "q": [
+        {
+          "id": "G71A-13",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "a / an 音素辨析",
+          "stem": "Match each article bottle with the right phrase.",
+          "topLabel": "ARTICLE",
+          "botLabel": "PHRASE",
+          "pairs": [
+            ["a", "university"],
+            ["an", "hour's walk"],
+            ["the", "sixth floor"],
+            ["no article", "by bus"]
+          ],
+          "answer": "a university · an hour's walk · the sixth floor · by bus",
+          "audio": null,
+          "memo": "a / an 看首音素（university 读 /ju:/ 用 a，hour 不发音 h 用 an）；序数词前用 the；by+交通工具零冠词"
+        },
+        {
+          "id": "G71A-14",
+          "type": "SPOT",
+          "tier": "A",
+          "skill": "a university 首音素陷阱",
+          "topic": "Articles",
+          "stem": "Find the 1 wrong word on the chart, then fix it.",
+          "words": ["My", "cousin", "studies", "at", "an", "university", "in", "Beijing."],
+          "wrongIdx": 4,
+          "choices": ["a", "the", "one"],
+          "answer": "a",
+          "audio": null,
+          "memo": "university 以辅音音素 /j/ 开头，必须用 a 不用 an"
+        },
+        {
+          "id": "G71A-15",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "字母读音前用 a / an",
+          "stem": "There is ＿＿＿ and a \"u\" in the word \"hour\".",
+          "shown": "an \"h\"",
+          "isCorrect": true,
+          "answer": "an \"h\"",
+          "options": "a \"h\" / the \"h\"",
+          "audio": null,
+          "memo": "字母 h 读 /eɪtʃ/ 元音开头用 an，完全正确盖 PASS"
+        },
+        {
+          "id": "G71A-16",
+          "type": "CHOOSE",
+          "tier": "A",
+          "skill": "首次泛指与二次特指",
+          "stem": "I bought ＿＿＿ umbrella yesterday. ＿＿＿ umbrella is blue.",
+          "answer": "an; The",
+          "options": "a; The / an; An",
+          "audio": null,
+          "memo": "首次提到 umbrella（元音开头）用 an，再次提到表示特指用 The"
+        },
+        {
+          "id": "G71A-17",
+          "type": "ORDER",
+          "tier": "A",
+          "skill": "最高级前加 the",
+          "stem": "Put the words in the right sentence order.",
+          "answer": "He is the most honest boy in our class.",
+          "options": "He | is | the most honest | boy | in our class.",
+          "audio": null,
+          "memo": "形容词最高级前必须加定冠词 the"
+        },
+        {
+          "id": "G71A-18",
+          "type": "CHOOSE",
+          "tier": "B",
+          "skill": "[B] 数字音素 + 球类/三餐零冠词",
+          "stem": "＿＿＿ 8-year-old boy likes playing ＿＿＿ chess after ＿＿＿ dinner.",
+          "answer": "An; —; —",
+          "options": "A; —; — / An; the; —",
+          "audio": null,
+          "memo": "【B 压轴】8（eight）元音开头用 An；棋类 chess 与三餐 dinner 前一律零冠词"
+        }
+      ]
+    },
+    {
+      "id": "W4",
+      "name": "ZERO ARTICLE",
+      "q": [
+        {
+          "id": "G71A-19",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "冠词固定搭配辨析",
+          "stem": "Match each starter bottle with the right noun.",
+          "topLabel": "STARTER",
+          "botLabel": "NOUN",
+          "pairs": [
+            ["play the", "violin"],
+            ["play", "basketball"],
+            ["by", "subway"],
+            ["have", "lunch"]
+          ],
+          "answer": "play the violin · play basketball · by subway · have lunch",
+          "audio": null,
+          "memo": "西洋乐器加 the；球类、三餐、by+交通工具一律不加冠词"
+        },
+        {
+          "id": "G71A-20",
+          "type": "SPOT",
+          "tier": "A",
+          "skill": "西洋乐器前加 the",
+          "topic": "Articles",
+          "stem": "Find the 1 wrong word on the chart, then fix it.",
+          "words": ["Jack", "plays", "a", "violin", "in", "the", "school", "band."],
+          "wrongIdx": 2,
+          "choices": ["the", "an", "one"],
+          "answer": "the",
+          "audio": null,
+          "memo": "西洋乐器（violin / piano / guitar）前必须加定冠词 the"
+        },
+        {
+          "id": "G71A-21",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "by + 交通工具零冠词",
+          "stem": "We usually go to the museum ＿＿＿.",
+          "shown": "by the bus",
+          "isCorrect": false,
+          "answer": "by bus",
+          "options": "by bus / by a bus / in bus",
+          "audio": null,
+          "memo": "by + 交通工具中间不加任何冠词 → by bus"
+        },
+        {
+          "id": "G71A-22",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "序数词前加 the",
+          "stem": "The Smiths live on ＿＿＿ floor of this building.",
+          "shown": "the fifth",
+          "isCorrect": true,
+          "answer": "the fifth",
+          "options": "fifth / a fifth",
+          "audio": null,
+          "memo": "序数词前无物主代词时必须加 the → the fifth floor，直接盖 PASS"
+        },
+        {
+          "id": "G71A-23",
+          "type": "ORDER",
+          "tier": "A",
+          "skill": "乐器与 can 语序",
+          "stem": "Put the words in the right sentence order.",
+          "answer": "My sister can play the guitar very well.",
+          "options": "My sister | can play | the guitar | very well.",
+          "audio": null,
+          "memo": "can 后接动词原形 play，乐器 guitar 前加 the"
+        },
+        {
+          "id": "G71A-24",
+          "type": "SPOT",
+          "tier": "B",
+          "skill": "[B] 11（eleven）元音音素 + European 辅音音素",
+          "topic": "Sound Trap",
+          "stem": "Find the 1 wrong word on the chart, then fix it.",
+          "words": ["He", "is", "a", "11-year-old", "boy", "from", "a", "European", "city."],
+          "wrongIdx": 2,
+          "choices": ["an", "the", "one"],
+          "answer": "an",
+          "audio": null,
+          "memo": "【B 压轴】11 读 eleven（元音开头）用 an；European 读 /j/（辅音开头）用 a"
+        }
+      ]
+    },
+    {
+      "id": "W5",
+      "name": "OWNER DESK",
+      "q": [
+        {
+          "id": "G71A-25",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "名词所有格四类形式",
+          "stem": "Match each meaning bottle with the right 's form.",
+          "topLabel": "MEANING",
+          "botLabel": "POSSESSIVE",
+          "pairs": [
+            ["10 mins walk", "ten minutes' walk"],
+            ["kids' holiday", "Children's Day"],
+            ["1 shared room", "Lucy and Lily's"],
+            ["2 rooms", "Lucy's and Lily's"]
+          ],
+          "answer": "ten minutes' walk · Children's Day · Lucy and Lily's · Lucy's and Lily's",
+          "audio": null,
+          "memo": "s 结尾复数只加 '；不规则复数加 's；共同拥有最后加，各自拥有分别加"
+        },
+        {
+          "id": "G71A-26",
+          "type": "SPOT",
+          "tier": "A",
+          "skill": "并列名词各自拥有",
+          "topic": "Possessive 's",
+          "stem": "Find the 1 wrong word on the chart, then fix it.",
+          "words": ["Look!", "They", "are", "Ben", "and", "Sam's", "desks."],
+          "wrongIdx": 3,
+          "choices": ["Ben's", "Bens'", "Bens"],
+          "answer": "Ben's",
+          "audio": null,
+          "memo": "后面是复数 desks（两张桌子），说明各自拥有，两人名字后都要加 's"
+        },
+        {
+          "id": "G71A-27",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "复数所有格 teachers'",
+          "stem": "Miss Wang is in the ＿＿＿ office right now.",
+          "shown": "teachers'",
+          "isCorrect": true,
+          "answer": "teachers'",
+          "options": "teacher's / teachers's",
+          "audio": null,
+          "memo": "教师办公室属于多位老师，s 结尾复数所有格直接加 '，盖 PASS"
+        },
+        {
+          "id": "G71A-28",
+          "type": "CHOOSE",
+          "tier": "A",
+          "skill": "双重所有格",
+          "stem": "Look at that picture. It is a photo of ＿＿＿.",
+          "answer": "my uncle's",
+          "options": "my uncle / my uncles",
+          "audio": null,
+          "memo": "双重所有格 a photo of my uncle's 表示「我叔叔珍藏的照片之一」"
+        },
+        {
+          "id": "G71A-29",
+          "type": "ORDER",
+          "tier": "A",
+          "skill": "时间距离所有格句型",
+          "stem": "Put the words in the right sentence order.",
+          "answer": "It is fifteen minutes' walk from here to school.",
+          "options": "It is | fifteen minutes' | walk | from here | to school.",
+          "audio": null,
+          "memo": "表示步行距离：fifteen minutes' walk"
+        },
+        {
+          "id": "G71A-30",
+          "type": "SPOT",
+          "tier": "B",
+          "skill": "[B] 双重所有格漏 's",
+          "topic": "Double 's",
+          "stem": "Find the 1 wrong word on the chart, then fix it.",
+          "words": ["A", "close", "friend", "of", "my", "father", "is", "coming", "tonight."],
+          "wrongIdx": 5,
+          "choices": ["father's", "fathers", "fathers'"],
+          "answer": "father's",
+          "audio": null,
+          "memo": "【B 压轴】双重所有格「a friend of + 名词所有格」→ a close friend of my father's"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,427 @@
+{
+  "id": "g7-2a",
+  "title": "G7 · 2A There Be, Preps & Can",
+  "subtitle": "初一第2节上半 · 专题 8 / 9 / 10 / 11 · 30 题 (每卡 5A+1B)",
+  "badge": "L2 · PART A",
+  "wards": [
+    {
+      "id": "W1",
+      "name": "THERE BE ER",
+      "q": [
+        {
+          "id": "G72A-01",
+          "type": "SPOT",
+          "tier": "A",
+          "skill": "there be 就近原则",
+          "topic": "There Be",
+          "stem": "Find the 1 wrong word on the chart, then fix it.",
+          "words": ["There", "are", "a", "ruler", "and", "two", "pens", "here."],
+          "wrongIdx": 1,
+          "choices": ["is", "have", "has"],
+          "answer": "is",
+          "audio": null,
+          "memo": "There be 遵循就近原则，最近的名词是单数 a ruler，用 is"
+        },
+        {
+          "id": "G72A-02",
+          "type": "SPOT",
+          "tier": "A",
+          "skill": "there be 不与 have 混用",
+          "topic": "There Be",
+          "stem": "Find the 1 wrong word on the chart, then fix it.",
+          "words": ["There", "has", "a", "new", "bookstore", "near", "our", "school."],
+          "wrongIdx": 1,
+          "choices": ["is", "are", "have"],
+          "answer": "is",
+          "audio": null,
+          "memo": "表示「某地有某物」只能用 there is / are，绝不写 there have / has"
+        },
+        {
+          "id": "G72A-03",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "客气请求疑问句用 some",
+          "stem": "Would you like ＿＿＿ orange juice?",
+          "shown": "some",
+          "isCorrect": true,
+          "answer": "some",
+          "options": "any / a",
+          "audio": null,
+          "memo": "表示客气请求或邀请并希望得到肯定回答时，疑问句用 some，盖 PASS"
+        },
+        {
+          "id": "G72A-04",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "Are there 否定简略回答",
+          "stem": "—Are there any gyms in your school? —No, ＿＿＿.",
+          "shown": "there isn't",
+          "isCorrect": false,
+          "answer": "there aren't",
+          "options": "there aren't / they aren't / there don't",
+          "audio": null,
+          "memo": "Are there 提问，否定简略回答必须用 No, there aren't."
+        },
+        {
+          "id": "G72A-05",
+          "type": "ORDER",
+          "tier": "A",
+          "skill": "there be 否定句 + any",
+          "stem": "Put the words in the right sentence order.",
+          "answer": "There isn't any bread in the bag.",
+          "options": "There | isn't | any bread | in the bag.",
+          "audio": null,
+          "memo": "bread 不可数用 isn't，否定句用 any"
+        },
+        {
+          "id": "G72A-06",
+          "type": "CHOOSE",
+          "tier": "B",
+          "skill": "[B] 疑问句 there be 就近原则",
+          "stem": "＿＿＿ any apple juice or bananas left in the fridge?",
+          "answer": "Is there",
+          "options": "Are there / Have there",
+          "audio": null,
+          "memo": "【B 压轴】就近原则看第一个名词 apple juice（不可数），所以用 Is there"
+        }
+      ]
+    },
+    {
+      "id": "W2",
+      "name": "MAP & SPACE",
+      "q": [
+        {
+          "id": "G72A-07",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "方位与移动介词核心辨析",
+          "stem": "Match each preposition with its exact meaning.",
+          "topLabel": "PREP",
+          "botLabel": "SCENE",
+          "pairs": [
+            ["in front of", "outside house"],
+            ["in the front of", "inside bus"],
+            ["across", "over a bridge"],
+            ["through", "inside forest"]
+          ],
+          "answer": "in front of→outside · in the front of→inside · across→surface · through→inside",
+          "audio": null,
+          "memo": "in front of 外部前面 vs in the front of 内部前部；across 表面穿过 vs through 内部穿过"
+        },
+        {
+          "id": "G72A-08",
+          "type": "SPOT",
+          "tier": "A",
+          "skill": "in front of vs in the front of",
+          "topic": "Prepositions",
+          "stem": "Find the 1 wrong part on the chart, then fix it.",
+          "words": ["The", "driver", "sits", "in front of", "the", "bus."],
+          "wrongIdx": 3,
+          "choices": ["in the front of", "across from", "next to"],
+          "answer": "in the front of",
+          "audio": null,
+          "memo": "司机坐在公交车「内部的前部」，必须加 the → in the front of"
+        },
+        {
+          "id": "G72A-09",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "through 内部空间穿过",
+          "stem": "Sunlight comes ＿＿＿ the window into my bedroom.",
+          "shown": "through",
+          "isCorrect": true,
+          "answer": "through",
+          "options": "across / along",
+          "audio": null,
+          "memo": "光线从窗户内部空间穿过用 through，写对了盖 PASS"
+        },
+        {
+          "id": "G72A-10",
+          "type": "CHOOSE",
+          "tier": "A",
+          "skill": "between ... and ...",
+          "stem": "The post office is ＿＿＿ the bank and the hospital.",
+          "answer": "between",
+          "options": "across from / in the middle",
+          "audio": null,
+          "memo": "表示「在两者之间」用 between ... and ..."
+        },
+        {
+          "id": "G72A-11",
+          "type": "ORDER",
+          "tier": "A",
+          "skill": "walk along 沿着",
+          "stem": "Put the words in the right sentence order.",
+          "answer": "Walk along this street for two blocks.",
+          "options": "Walk | along | this street | for two blocks.",
+          "audio": null,
+          "memo": "along 表示「沿着（街道/河边）」"
+        },
+        {
+          "id": "G72A-12",
+          "type": "CHOOSE",
+          "tier": "B",
+          "skill": "[B] across 与 through 双空连考",
+          "stem": "Go ＿＿＿ the bridge, then walk ＿＿＿ the dark tunnel to reach the park.",
+          "answer": "across; through",
+          "options": "through; across / along; across",
+          "audio": null,
+          "memo": "【B 压轴】过桥（表面）用 across，穿隧道（内部空间）用 through"
+        }
+      ]
+    },
+    {
+      "id": "W3",
+      "name": "LOGIC LINK",
+      "q": [
+        {
+          "id": "G72A-13",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "四大连词逻辑配对",
+          "stem": "Match each logic clue with the right linking word.",
+          "topLabel": "LOGIC",
+          "botLabel": "WORD",
+          "pairs": [
+            ["same idea", "and"],
+            ["opposite", "but"],
+            ["reason", "because"],
+            ["result", "so"]
+          ],
+          "answer": "same→and · opposite→but · reason→because · result→so",
+          "audio": null,
+          "memo": "同向用 and，转折用 but，原因用 because，结果用 so"
+        },
+        {
+          "id": "G72A-14",
+          "type": "SPOT",
+          "tier": "A",
+          "skill": "因果方向辨析 so vs because",
+          "topic": "Conjunctions",
+          "stem": "Find the 1 wrong word on the chart, then fix it.",
+          "words": ["It", "is", "raining", "hard,", "because", "we", "stay", "at", "home."],
+          "wrongIdx": 4,
+          "choices": ["so", "but", "or"],
+          "answer": "so",
+          "audio": null,
+          "memo": "前面是原因、后面是结果，引出结果用 so"
+        },
+        {
+          "id": "G72A-15",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "转折连词 but",
+          "stem": "I want to buy that jacket, ＿＿＿ it is too expensive.",
+          "shown": "and",
+          "isCorrect": false,
+          "answer": "but",
+          "options": "but / because / so",
+          "audio": null,
+          "memo": "前后意思相反转折（想买 vs 太贵），必须用 but"
+        },
+        {
+          "id": "G72A-16",
+          "type": "CHOOSE",
+          "tier": "A",
+          "skill": "Why 提问用 Because 回答",
+          "stem": "—Why do you love history? —＿＿＿ I enjoy old stories.",
+          "answer": "Because",
+          "options": "So / But",
+          "audio": null,
+          "memo": "回答 Why 提问固定用 Because"
+        },
+        {
+          "id": "G72A-17",
+          "type": "ORDER",
+          "tier": "A",
+          "skill": "because 原因从句语序",
+          "stem": "Put the words in the right sentence order.",
+          "answer": "I like science because it is very interesting.",
+          "options": "I | like science | because | it is | very interesting.",
+          "audio": null,
+          "memo": "because 后接完整句子说明原因"
+        },
+        {
+          "id": "G72A-18",
+          "type": "CHECK",
+          "tier": "B",
+          "skill": "[B] because 与 so 绝不连用",
+          "stem": "＿＿＿ he missed the early bus.",
+          "shown": "Because he got up late, so",
+          "isCorrect": false,
+          "answer": "He got up late, so",
+          "options": "He got up late, so / Because he got up late, but / So he got up late, because",
+          "audio": null,
+          "memo": "【B 压轴】英文中 because 与 so 二选一，绝不能同时出现"
+        }
+      ]
+    },
+    {
+      "id": "W4",
+      "name": "CAN WARD",
+      "q": [
+        {
+          "id": "G72A-19",
+          "type": "SPOT",
+          "tier": "A",
+          "skill": "情态动词 can 后接原形",
+          "topic": "Modal Can",
+          "stem": "Find the 1 wrong word on the chart, then fix it.",
+          "words": ["Can", "your", "best", "friend", "plays", "chess", "with", "us?"],
+          "wrongIdx": 4,
+          "choices": ["play", "playing", "to play"],
+          "answer": "play",
+          "audio": null,
+          "memo": "情态动词 can 后永远接动词原形 play"
+        },
+        {
+          "id": "G72A-20",
+          "type": "SPOT",
+          "tier": "A",
+          "skill": "否定句中 and 变 or",
+          "topic": "And → Or",
+          "stem": "Find the 1 wrong word on the chart, then fix it.",
+          "words": ["My", "little", "sister", "can't", "swim", "and", "skate", "yet."],
+          "wrongIdx": 5,
+          "choices": ["or", "but", "so"],
+          "answer": "or",
+          "audio": null,
+          "memo": "否定句中的并列连词 and 必须变成 or → can't swim or skate"
+        },
+        {
+          "id": "G72A-21",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "Can I 否定回答 can't",
+          "stem": "—Can I bring snacks into the library? —No, you ＿＿＿.",
+          "shown": "can't",
+          "isCorrect": true,
+          "answer": "can't",
+          "options": "don't / aren't",
+          "audio": null,
+          "memo": "对 Can I 提问表示不允许时回答 No, you can't. 盖 PASS"
+        },
+        {
+          "id": "G72A-22",
+          "type": "CHOOSE",
+          "tier": "A",
+          "skill": "can / can't + 转折 but",
+          "stem": "Leo ＿＿＿ speak French, ＿＿＿ he can write a little.",
+          "answer": "can't; but",
+          "options": "can't; and / can; but",
+          "audio": null,
+          "memo": "前面不会说、后面会写一点，形成转折 → can't; but"
+        },
+        {
+          "id": "G72A-23",
+          "type": "ORDER",
+          "tier": "A",
+          "skill": "can + 乐器 + 转折造句",
+          "stem": "Put the words in the right sentence order.",
+          "answer": "My brother can play the violin, but I can't.",
+          "options": "My brother | can play | the violin, | but | I can't.",
+          "audio": null,
+          "memo": "can 后接原形 play，乐器加 the，转折用 but"
+        },
+        {
+          "id": "G72A-24",
+          "type": "CHOOSE",
+          "tier": "B",
+          "skill": "[B] Can 否定回应 + 复数主语 be",
+          "stem": "—Can you help me carry the box? —Sorry, I ＿＿＿. My hands ＿＿＿ full.",
+          "answer": "can't; are",
+          "options": "don't; are / can't; is",
+          "audio": null,
+          "memo": "【B 压轴】Can you 提问用 can't 拒绝（不用 don't）；My hands 是复数用 are"
+        }
+      ]
+    },
+    {
+      "id": "W5",
+      "name": "STRUCTURE MIX",
+      "q": [
+        {
+          "id": "G72A-25",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "方位短语含义速配",
+          "stem": "Match each place phrase with its meaning.",
+          "topLabel": "PHRASE",
+          "botLabel": "MEANING",
+          "pairs": [
+            ["across from", "facing it"],
+            ["next to", "beside it"],
+            ["in the middle of", "at the center"],
+            ["behind", "at the back"]
+          ],
+          "answer": "across from→facing · next to→beside · in the middle of→center · behind→back",
+          "audio": null,
+          "memo": "熟记四大高频方位短语：across from / next to / in the middle of / behind"
+        },
+        {
+          "id": "G72A-26",
+          "type": "SPOT",
+          "tier": "A",
+          "skill": "there be 复数就近",
+          "topic": "There Be",
+          "stem": "Find the 1 wrong word on the chart, then fix it.",
+          "words": ["There", "is", "some", "chairs", "and", "a", "table", "inside."],
+          "wrongIdx": 1,
+          "choices": ["are", "has", "have"],
+          "answer": "are",
+          "audio": null,
+          "memo": "最近的名词是复数 some chairs，there be 用 are"
+        },
+        {
+          "id": "G72A-27",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "can 后不加 to",
+          "stem": "She can ＿＿＿ very gracefully on the stage.",
+          "shown": "to dance",
+          "isCorrect": false,
+          "answer": "dance",
+          "options": "dance / dancing / dances",
+          "audio": null,
+          "memo": "情态动词 can 后直接接原形 dance，绝不加 to"
+        },
+        {
+          "id": "G72A-28",
+          "type": "CHOOSE",
+          "tier": "A",
+          "skill": "across from 语境判断",
+          "stem": "My house is ＿＿＿ the school, so I just cross the road to get there.",
+          "answer": "across from",
+          "options": "in the front of / between",
+          "audio": null,
+          "memo": "过马路就到，说明家在学校对面 → across from"
+        },
+        {
+          "id": "G72A-29",
+          "type": "ORDER",
+          "tier": "A",
+          "skill": "there be 复数造句",
+          "stem": "Put the words in the right sentence order.",
+          "answer": "There are three desks and a chair in the room.",
+          "options": "There are | three desks | and | a chair | in the room.",
+          "audio": null,
+          "memo": "紧邻的名词是复数 three desks，所以用 There are"
+        },
+        {
+          "id": "G72A-30",
+          "type": "SPOT",
+          "tier": "B",
+          "skill": "[B] there be 否定句 and 变 or",
+          "topic": "Negative Or",
+          "stem": "Find the 1 wrong word on the chart, then fix it.",
+          "words": ["There", "isn't", "any", "milk", "and", "eggs", "for", "breakfast."],
+          "wrongIdx": 4,
+          "choices": ["or", "but", "so"],
+          "answer": "or",
+          "audio": null,
+          "memo": "【B 压轴】there isn't 否定句中的并列同样要把 and 变成 or"
+        }
+      ]
+    }
+  ]
+}
