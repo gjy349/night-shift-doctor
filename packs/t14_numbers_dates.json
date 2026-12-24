@@ -1,0 +1,430 @@
+{
+  "id": "g7-t14",
+  "group": "topic",
+  "mechanic": "CHECK",
+  "title": "T14 · 数词、日期与分数",
+  "subtitle": "初一专题 14 · 审方盖章专场 · 30 题 (每卡 5A+1B)",
+  "badge": "🩺 CHECK",
+  "wards": [
+    {
+      "id": "W1",
+      "name": "HUNDRED & THOUSAND",
+      "q": [
+        {
+          "id": "T14-01",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "具体数字 + hundred 不加 s",
+          "stem": "There are about five ＿＿＿ students in our middle school.",
+          "shown": "hundred",
+          "isCorrect": true,
+          "answer": "hundred",
+          "options": "hundreds / hundreds of",
+          "audio": null,
+          "memo": "口诀「有数无 s 无 of」：five hundred 不加 s 也不加 of，盖 PASS"
+        },
+        {
+          "id": "T14-02",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "概数 thousands of 必加 s 和 of",
+          "stem": "Every autumn, ＿＿＿ visitors come to see the red maple leaves here.",
+          "shown": "thousand of",
+          "isCorrect": false,
+          "answer": "thousands of",
+          "options": "thousands of / thousands / two thousands",
+          "audio": null,
+          "memo": "口诀「无数有 s 有 of」：表示成千上万必须写成 thousands of"
+        },
+        {
+          "id": "T14-03",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "具体数字 + thousand 不加 s",
+          "stem": "Our new library holds over eight ＿＿＿ English storybooks.",
+          "shown": "thousands",
+          "isCorrect": false,
+          "answer": "thousand",
+          "options": "thousands of / thousand / thousand of",
+          "audio": null,
+          "memo": "前面有具体数字 eight，thousand 必须保持单数原形，不能加 s"
+        },
+        {
+          "id": "T14-04",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "概数 hundreds of 表数百",
+          "stem": "＿＿＿ birds fly south before the cold winter arrives.",
+          "shown": "Hundreds of",
+          "isCorrect": true,
+          "answer": "Hundreds of",
+          "options": "Hundred of / Five hundreds",
+          "audio": null,
+          "memo": "无具体数字表概数「数以百计」，用 Hundreds of 完全正确盖 PASS"
+        },
+        {
+          "id": "T14-05",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "具体数字 two hundred 用法",
+          "stem": "This old bridge is more than two ＿＿＿ years old.",
+          "shown": "hundred",
+          "isCorrect": true,
+          "answer": "hundred",
+          "options": "hundreds / hundreds of",
+          "audio": null,
+          "memo": "two hundred 表示确切的「两百」，不加 s 不加 of，盖 PASS"
+        },
+        {
+          "id": "T14-06",
+          "type": "CHECK",
+          "tier": "B",
+          "skill": "[B] 杜绝数字 + thousands of 混搭",
+          "stem": "Nearly three ＿＿＿ runners joined the city charity marathon.",
+          "shown": "thousands of",
+          "isCorrect": false,
+          "answer": "thousand",
+          "options": "thousands / thousand of / thousand",
+          "audio": null,
+          "memo": "【B 压轴】前面已经有具体数字 three，绝不能和 thousands of 混用，只填 thousand"
+        }
+      ]
+    },
+    {
+      "id": "W2",
+      "name": "ORDINAL SPELLINGS",
+      "q": [
+        {
+          "id": "T14-07",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "序数词 ninth 去 e 加 th",
+          "stem": "September is the ＿＿＿ month of the year.",
+          "shown": "nineth",
+          "isCorrect": false,
+          "answer": "ninth",
+          "options": "ninth / nine / nineteenth",
+          "audio": null,
+          "memo": "口诀「八去 t，九去 e」：nine 变序数词要去 e 加 th → ninth"
+        },
+        {
+          "id": "T14-08",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "序数词 fifth 改 ve 为 f",
+          "stem": "Our classroom is on the ＿＿＿ floor of the bright new building.",
+          "shown": "fifth",
+          "isCorrect": true,
+          "answer": "fifth",
+          "options": "fiveth / five",
+          "audio": null,
+          "memo": "口诀「ve 要用 f 替」：five → fifth，拼写无误盖 PASS"
+        },
+        {
+          "id": "T14-09",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "序数词 twelfth 改 ve 为 f",
+          "stem": "December is the ＿＿＿ and last month of the year.",
+          "shown": "twelveth",
+          "isCorrect": false,
+          "answer": "twelfth",
+          "options": "twelve / twelfth / twelvth",
+          "audio": null,
+          "memo": "twelve 变序数词同样要把 ve 改成 f 再加 th → twelfth"
+        },
+        {
+          "id": "T14-10",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "整十序数词 fortieth 拼写",
+          "stem": "My aunt celebrates her ＿＿＿ birthday with a family dinner tonight.",
+          "shown": "fortieth",
+          "isCorrect": true,
+          "answer": "fortieth",
+          "options": "fourtieth / fortyth",
+          "audio": null,
+          "memo": "forty 本身无 u，变序数词改 y 为 ie 加 th → fortieth，盖 PASS"
+        },
+        {
+          "id": "T14-11",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "整十序数词 twentieth 改 y 为 ie",
+          "stem": "This is the ＿＿＿ time our school has held the science fair.",
+          "shown": "twentyth",
+          "isCorrect": false,
+          "answer": "twentieth",
+          "options": "twenty / twentith / twentieth",
+          "audio": null,
+          "memo": "以 ty 结尾的整十数变序数词要改 y 为 ie 再加 th → twentieth"
+        },
+        {
+          "id": "T14-12",
+          "type": "CHECK",
+          "tier": "B",
+          "skill": "[B] 两位序数词只变个位",
+          "stem": "He finished in ＿＿＿ place out of two hundred runners.",
+          "shown": "thirty-second",
+          "isCorrect": true,
+          "answer": "thirty-second",
+          "options": "thirty-two / thirtieth-second",
+          "audio": null,
+          "memo": "【B 压轴】几十几变序数词「十位基、个位序」→ thirty-second，拼写正确盖 PASS"
+        }
+      ]
+    },
+    {
+      "id": "W3",
+      "name": "ORDINAL ARTICLES",
+      "q": [
+        {
+          "id": "T14-13",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "the + 序数词 eighth",
+          "stem": "August is ＿＿＿ month of the calendar year.",
+          "shown": "the eighth",
+          "isCorrect": true,
+          "answer": "the eighth",
+          "options": "eighth / a eighth",
+          "audio": null,
+          "memo": "eight 去 t 加 h 变 eighth，表顺序「第八个」前加定冠词 the，盖 PASS"
+        },
+        {
+          "id": "T14-14",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "物主代词 + 序数词不加 the",
+          "stem": "Next Sunday is ＿＿＿ birthday, and I want a new bike.",
+          "shown": "my the twelfth",
+          "isCorrect": false,
+          "answer": "my twelfth",
+          "options": "my twelfth / the my twelfth / my twelve",
+          "audio": null,
+          "memo": "序数词前已有物主代词 my 时，绝不能再加 the → my twelfth"
+        },
+        {
+          "id": "T14-15",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "a second 表示再来一个",
+          "stem": "The soup tastes so good; may I have ＿＿＿ bowl, please?",
+          "shown": "a second",
+          "isCorrect": true,
+          "answer": "a second",
+          "options": "the two / second",
+          "audio": null,
+          "memo": "a + 序数词表示「又一；再一」，a second bowl 意为「再来一碗」，盖 PASS"
+        },
+        {
+          "id": "T14-16",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "her + 序数词不加 the",
+          "stem": "This is ＿＿＿ visit to Beijing, and she loves the Great Wall.",
+          "shown": "her the third",
+          "isCorrect": false,
+          "answer": "her third",
+          "options": "the her third / her third / her three",
+          "audio": null,
+          "memo": "物主代词 her 和定冠词 the 是死对头，不能连用，直接写 her third"
+        },
+        {
+          "id": "T14-17",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "a third 表示再一次",
+          "stem": "She failed twice, so she decided to try ＿＿＿ time.",
+          "shown": "a third",
+          "isCorrect": true,
+          "answer": "a third",
+          "options": "the three / third",
+          "audio": null,
+          "memo": "已经失败两次，决定「再试一次」用 a third time，写对了盖 PASS"
+        },
+        {
+          "id": "T14-18",
+          "type": "CHECK",
+          "tier": "B",
+          "skill": "[B] 序数词表顺序必加 the",
+          "stem": "Today is ＿＿＿ day of our summer camp in Qingdao.",
+          "shown": "first",
+          "isCorrect": false,
+          "answer": "the first",
+          "options": "a one / one / the first",
+          "audio": null,
+          "memo": "【B 压轴】序数词前没有物主代词或名词所有格时，表顺序必须加定冠词 → the first"
+        }
+      ]
+    },
+    {
+      "id": "W4",
+      "name": "DATES & AGE",
+      "q": [
+        {
+          "id": "T14-19",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "on + 具体日期",
+          "stem": "Children's Day in China is ＿＿＿ June 1st.",
+          "shown": "in",
+          "isCorrect": false,
+          "answer": "on",
+          "options": "on / at / to",
+          "audio": null,
+          "memo": "具体到某一天（June 1st）前必须用介词 on"
+        },
+        {
+          "id": "T14-20",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "in + 月份 / 年份",
+          "stem": "My cousin was born ＿＿＿ October, 2013.",
+          "shown": "in",
+          "isCorrect": true,
+          "answer": "in",
+          "options": "on / at",
+          "audio": null,
+          "memo": "只说月份和年份、没具体到几号时用介词 in，盖 PASS"
+        },
+        {
+          "id": "T14-21",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "复合年龄形容词用单数 year",
+          "stem": "Tom is ＿＿＿ boy who can play the violin very well.",
+          "shown": "an 8-years-old",
+          "isCorrect": false,
+          "answer": "an 8-year-old",
+          "options": "a 8-year-old / an 8-year-old / an 8-years old",
+          "audio": null,
+          "memo": "带连字符作前置定语的复合形容词里名词用单数 year，且 8 (eight) 元音开头用 an → an 8-year-old"
+        },
+        {
+          "id": "T14-22",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "on + 具体某天的早中晚",
+          "stem": "Our school sports meeting starts ＿＿＿ the morning of May 15th.",
+          "shown": "on",
+          "isCorrect": true,
+          "answer": "on",
+          "options": "in / at",
+          "audio": null,
+          "memo": "具体到某一天的上午（May 15th 的早上），不能用 in，必须用 on，盖 PASS"
+        },
+        {
+          "id": "T14-23",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "in + 月份",
+          "stem": "The winter holiday usually begins ＿＿＿ January every year.",
+          "shown": "on",
+          "isCorrect": false,
+          "answer": "in",
+          "options": "at / for / in",
+          "audio": null,
+          "memo": "月份 January 前面固定用介词 in，不要误用 on"
+        },
+        {
+          "id": "T14-24",
+          "type": "CHECK",
+          "tier": "B",
+          "skill": "[B] 复合年龄形容词 a 12-year-old",
+          "stem": "She wrote a lovely story about ＿＿＿ girl and her pet cat.",
+          "shown": "a 12-year-old",
+          "isCorrect": true,
+          "answer": "a 12-year-old",
+          "options": "a 12-years-old / an 12-year-old",
+          "audio": null,
+          "memo": "【B 压轴】12 (twelve) 辅音开头用 a，连字符内 year 不加 s，a 12-year-old 完全正确盖 PASS"
+        }
+      ]
+    },
+    {
+      "id": "W5",
+      "name": "FRACTIONS & BOSS",
+      "q": [
+        {
+          "id": "T14-25",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "分数表达：分子为 1 分母单数",
+          "stem": "About ＿＿＿ of the students in our club are from Grade Seven.",
+          "shown": "one third",
+          "isCorrect": true,
+          "answer": "one third",
+          "options": "one thirds / first third",
+          "audio": null,
+          "memo": "口诀「子基母序，分子是 1 分母不加 s」：三分之一写 one third，盖 PASS"
+        },
+        {
+          "id": "T14-26",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "分数表达：分子大于 1 分母加 s",
+          "stem": "More than ＿＿＿ of the Earth's surface is covered by water.",
+          "shown": "two third",
+          "isCorrect": false,
+          "answer": "two thirds",
+          "options": "two thirds / second thirds / two three",
+          "audio": null,
+          "memo": "分子 two 大于 1，分母序数词必须加 s → two thirds"
+        },
+        {
+          "id": "T14-27",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "分数表达 three fifths",
+          "stem": "Nearly ＿＿＿ of the books in this corner are science magazines.",
+          "shown": "three fifths",
+          "isCorrect": true,
+          "answer": "three fifths",
+          "options": "three fifth / third fifths",
+          "audio": null,
+          "memo": "分子 three > 1，分母 fifth 加 s 变 fifths，写对了盖 PASS"
+        },
+        {
+          "id": "T14-28",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "分数 + of + 复数名词主谓一致",
+          "stem": "Two thirds of the students in Class One ＿＿＿ wearing blue jackets today.",
+          "shown": "is",
+          "isCorrect": false,
+          "answer": "are",
+          "options": "am / are / be",
+          "audio": null,
+          "memo": "分数 + of + 名词作主语，谓语看 of 后面的名词！students 是复数，必须用 are"
+        },
+        {
+          "id": "T14-29",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "分数 + of + 不可数名词主谓一致",
+          "stem": "Three fifths of the juice in the bottle ＿＿＿ already gone.",
+          "shown": "is",
+          "isCorrect": true,
+          "answer": "is",
+          "options": "are / be",
+          "audio": null,
+          "memo": "of 后面是不可数名词 juice，分数短语作主语谓语用单数 is，盖 PASS"
+        },
+        {
+          "id": "T14-30",
+          "type": "CHECK",
+          "tier": "B",
+          "skill": "[B] 分数 + of + 复数名词主谓一致",
+          "stem": "Two fifths of the apples in the basket ＿＿＿ sweet and red.",
+          "shown": "is",
+          "isCorrect": false,
+          "answer": "are",
+          "options": "am / be / are",
+          "audio": null,
+          "memo": "【B 压轴】别被 basket 干扰！of 后面中心词是复数 apples，谓语必须用复数 are"
+        }
+      ]
+    }
+  ]
+}

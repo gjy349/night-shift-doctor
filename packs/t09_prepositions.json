@@ -1,0 +1,430 @@
+{
+  "id": "g7-t09",
+  "group": "topic",
+  "mechanic": "CHECK",
+  "title": "T09 · 方位与移动介词",
+  "subtitle": "初一专题 09 · 审方盖章专场 · 30 题 (每卡 5A+1B)",
+  "badge": "🩺 CHECK",
+  "wards": [
+    {
+      "id": "W1",
+      "name": "FRONT & NEIGHBORS",
+      "q": [
+        {
+          "id": "T09-01",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "in front of 表示外部前方",
+          "stem": "There is a tall old tree ＿＿＿ our school gate.",
+          "shown": "in front of",
+          "isCorrect": true,
+          "answer": "in front of",
+          "options": "in the front of / between",
+          "audio": null,
+          "memo": "树在校门外部的前方，用无 the 的 in front of，写对了盖 PASS"
+        },
+        {
+          "id": "T09-02",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "in the front of 表示内部前部",
+          "stem": "The bus driver sits ＿＿＿ the bus to see the road clearly.",
+          "shown": "in front of",
+          "isCorrect": false,
+          "answer": "in the front of",
+          "options": "in the front of / behind / across from",
+          "audio": null,
+          "memo": "司机坐在公交车「内部」的前排，必须加 the → in the front of"
+        },
+        {
+          "id": "T09-03",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "across from 表示在……对面",
+          "stem": "The post office is ＿＿＿ the bank, just on the other side of the street.",
+          "shown": "between",
+          "isCorrect": false,
+          "answer": "across from",
+          "options": "in the front of / across from / among",
+          "audio": null,
+          "memo": "on the other side of the street 提示在马路对面，用 across from"
+        },
+        {
+          "id": "T09-04",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "next to 表示紧挨着",
+          "stem": "My desk is ＿＿＿ the window, so I get plenty of sunlight.",
+          "shown": "next to",
+          "isCorrect": true,
+          "answer": "next to",
+          "options": "among / through",
+          "audio": null,
+          "memo": "next to 表示「紧挨着；在……旁边」，语义准确盖 PASS"
+        },
+        {
+          "id": "T09-05",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "behind 表示在……后面",
+          "stem": "Don't hide ＿＿＿ the door; I can see your shoes!",
+          "shown": "behind",
+          "isCorrect": true,
+          "answer": "behind",
+          "options": "across / along",
+          "audio": null,
+          "memo": "躲在门后面用 behind，完全正确盖 PASS"
+        },
+        {
+          "id": "T09-06",
+          "type": "CHECK",
+          "tier": "B",
+          "skill": "[B] 教室内部前部 in the front of",
+          "stem": "Our teacher stands ＿＿＿ the classroom and writes on the blackboard.",
+          "shown": "in front of",
+          "isCorrect": false,
+          "answer": "in the front of",
+          "options": "across from / next to / in the front of",
+          "audio": null,
+          "memo": "【B 压轴】老师站在教室「里面」的讲台前写板书，属于内部前部，用 in the front of"
+        }
+      ]
+    },
+    {
+      "id": "W2",
+      "name": "BETWEEN & POSITION",
+      "q": [
+        {
+          "id": "T09-07",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "between...and... 两者之间",
+          "stem": "The bakery is ＿＿＿ the bookstore and the flower shop.",
+          "shown": "among",
+          "isCorrect": false,
+          "answer": "between",
+          "options": "between / across / along",
+          "audio": null,
+          "memo": "固定搭配 between A and B 表示「在两者之间」，among 用于三者及以上"
+        },
+        {
+          "id": "T09-08",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "among 三者及以上之间",
+          "stem": "She sits ＿＿＿ her five close friends in the photo.",
+          "shown": "among",
+          "isCorrect": true,
+          "answer": "among",
+          "options": "between / past",
+          "audio": null,
+          "memo": "在五个好朋友中间（三者及以上），用 among 完全正确盖 PASS"
+        },
+        {
+          "id": "T09-09",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "in the middle of 在……中央",
+          "stem": "There is a beautiful fountain ＿＿＿ the city square.",
+          "shown": "in the middle of",
+          "isCorrect": true,
+          "answer": "in the middle of",
+          "options": "between / through",
+          "audio": null,
+          "memo": "喷泉在城市广场正中央，用 in the middle of，盖 PASS"
+        },
+        {
+          "id": "T09-10",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "on the left of 固定介词",
+          "stem": "The library is ＿＿＿ the science building, not on its right.",
+          "shown": "in the left of",
+          "isCorrect": false,
+          "answer": "on the left of",
+          "options": "at the left of / on the left of / to left of",
+          "audio": null,
+          "memo": "「在……左边 / 右边」固定用介词 on → on the left of"
+        },
+        {
+          "id": "T09-11",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "among 表示被众多事物环绕",
+          "stem": "The small wooden cottage stands ＿＿＿ hundreds of pine trees.",
+          "shown": "between",
+          "isCorrect": false,
+          "answer": "among",
+          "options": "across / past / among",
+          "audio": null,
+          "memo": "hundreds of pine trees 远超两棵，被众多树木包围必须用 among"
+        },
+        {
+          "id": "T09-12",
+          "type": "CHECK",
+          "tier": "B",
+          "skill": "[B] 两人之间分配用 between",
+          "stem": "Please divide these twelve candies fairly ＿＿＿ the two twins.",
+          "shown": "between",
+          "isCorrect": true,
+          "answer": "between",
+          "options": "among / through",
+          "audio": null,
+          "memo": "【B 压轴】the two twins 是两个人，在两者之间分配用 between，盖 PASS"
+        }
+      ]
+    },
+    {
+      "id": "W3",
+      "name": "ACROSS & THROUGH",
+      "q": [
+        {
+          "id": "T09-13",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "across 表示从表面横穿",
+          "stem": "Look both ways before you walk ＿＿＿ the busy street.",
+          "shown": "across",
+          "isCorrect": true,
+          "answer": "across",
+          "options": "through / among",
+          "audio": null,
+          "memo": "过马路是在道路表面横穿，用 across 盖 PASS"
+        },
+        {
+          "id": "T09-14",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "through 表示从内部空间穿过",
+          "stem": "The train goes ＿＿＿ a dark mountain tunnel in two minutes.",
+          "shown": "across",
+          "isCorrect": false,
+          "answer": "through",
+          "options": "through / on / between",
+          "audio": null,
+          "memo": "隧道是立体空间，火车从内部穿过必须用 through"
+        },
+        {
+          "id": "T09-15",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "through 透过窗户进入",
+          "stem": "Sunlight comes ＿＿＿ the clean glass window into the room.",
+          "shown": "through",
+          "isCorrect": true,
+          "answer": "through",
+          "options": "across / along",
+          "audio": null,
+          "memo": "阳光透过窗户照进室内属于立体穿透，用 through 正确盖 PASS"
+        },
+        {
+          "id": "T09-16",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "swim across 横渡水面",
+          "stem": "The brave boy swam ＿＿＿ the wide river in twenty minutes.",
+          "shown": "through",
+          "isCorrect": false,
+          "answer": "across",
+          "options": "among / across / behind",
+          "audio": null,
+          "memo": "从河的一岸游到对岸是平面横渡，用 swim across"
+        },
+        {
+          "id": "T09-17",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "walk through 穿过森林",
+          "stem": "We walked slowly ＿＿＿ the quiet forest to watch the birds.",
+          "shown": "through",
+          "isCorrect": true,
+          "answer": "through",
+          "options": "across / past",
+          "audio": null,
+          "memo": "森林四周有树木环绕，从林中穿过用 through，盖 PASS"
+        },
+        {
+          "id": "T09-18",
+          "type": "CHECK",
+          "tier": "B",
+          "skill": "[B] 横穿桥梁用 across",
+          "stem": "Be careful when you ride your bike ＿＿＿ the wooden bridge.",
+          "shown": "through",
+          "isCorrect": false,
+          "answer": "across",
+          "options": "among / inside / across",
+          "audio": null,
+          "memo": "【B 压轴】桥面属于平面路线，骑车过桥是从表面横穿，必须用 across"
+        }
+      ]
+    },
+    {
+      "id": "W4",
+      "name": "ALONG PAST AROUND",
+      "q": [
+        {
+          "id": "T09-19",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "walk along 沿着街道走",
+          "stem": "Walk ＿＿＿ Center Street for two blocks, and you will see the zoo.",
+          "shown": "through",
+          "isCorrect": false,
+          "answer": "along",
+          "options": "along / among / between",
+          "audio": null,
+          "memo": "「沿着街道走两个街区」表示顺着线状路线前行，用 walk along"
+        },
+        {
+          "id": "T09-20",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "walk past 路过某地",
+          "stem": "I walk ＿＿＿ the city library every morning on my way to school.",
+          "shown": "past",
+          "isCorrect": true,
+          "answer": "past",
+          "options": "pass / through",
+          "audio": null,
+          "memo": "已有动词 walk，后面接介词 past 构成 walk past（路过），盖 PASS"
+        },
+        {
+          "id": "T09-21",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "around 表示围绕湖泊",
+          "stem": "My grandparents like to take a walk ＿＿＿ the lake after dinner.",
+          "shown": "between",
+          "isCorrect": false,
+          "answer": "around",
+          "options": "through / around / over",
+          "audio": null,
+          "memo": "绕着湖边散步用 around（围绕 / 环绕）"
+        },
+        {
+          "id": "T09-22",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "along 沿着河流直走",
+          "stem": "Go straight ＿＿＿ the river until you reach the stone bridge.",
+          "shown": "along",
+          "isCorrect": true,
+          "answer": "along",
+          "options": "among / across from",
+          "audio": null,
+          "memo": "沿着河岸一直走用 go straight along the river，盖 PASS"
+        },
+        {
+          "id": "T09-23",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "介词 past 与动词 pass 辨析",
+          "stem": "Go ＿＿＿ the supermarket, and the cinema is right behind it.",
+          "shown": "pass",
+          "isCorrect": false,
+          "answer": "past",
+          "options": "passed / among / past",
+          "audio": null,
+          "memo": "Go 是动词，不能直接再接动词 pass！表示「经过」必须用介词 past"
+        },
+        {
+          "id": "T09-24",
+          "type": "CHECK",
+          "tier": "B",
+          "skill": "[B] 环绕跑道用 around",
+          "stem": "The runner ran ＿＿＿ the track three times before taking a rest.",
+          "shown": "around",
+          "isCorrect": true,
+          "answer": "around",
+          "options": "between / through",
+          "audio": null,
+          "memo": "【B 压轴】绕着环形跑道跑三圈用 run around the track，准确无误盖 PASS"
+        }
+      ]
+    },
+    {
+      "id": "W5",
+      "name": "WALL TREE & TRAPS",
+      "q": [
+        {
+          "id": "T09-25",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "on the tree 树本身长出的果实",
+          "stem": "Look! Many red apples are growing ＿＿＿ the apple tree.",
+          "shown": "in",
+          "isCorrect": false,
+          "answer": "on",
+          "options": "on / at / over",
+          "audio": null,
+          "memo": "苹果是树本身长出来的果实、花朵或叶子，必须用 on the tree"
+        },
+        {
+          "id": "T09-26",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "in the tree 外来物停在树上",
+          "stem": "Two yellow birds are singing happily ＿＿＿ the tall tree.",
+          "shown": "in",
+          "isCorrect": true,
+          "answer": "in",
+          "options": "on / across",
+          "audio": null,
+          "memo": "小鸟、风筝等外来物落在树枝间，用 in the tree，盖 PASS"
+        },
+        {
+          "id": "T09-27",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "on the wall 贴在或挂在墙面",
+          "stem": "There is a big map of China hanging ＿＿＿ the classroom wall.",
+          "shown": "in",
+          "isCorrect": false,
+          "answer": "on",
+          "options": "at / on / through",
+          "audio": null,
+          "memo": "地图、画、时钟挂在墙的表面上，必须用 on the wall"
+        },
+        {
+          "id": "T09-28",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "in the wall 嵌入墙体内部",
+          "stem": "Workers made two wide windows ＿＿＿ the thick brick wall.",
+          "shown": "in",
+          "isCorrect": true,
+          "answer": "in",
+          "options": "on / along",
+          "audio": null,
+          "memo": "窗户、门、洞是镶嵌在墙体里面的，用 in the wall，盖 PASS"
+        },
+        {
+          "id": "T09-29",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "at 表示具体小地点",
+          "stem": "Let's meet ＿＿＿ the bus stop at seven thirty tomorrow morning.",
+          "shown": "at",
+          "isCorrect": true,
+          "answer": "at",
+          "options": "on / through",
+          "audio": null,
+          "memo": "公交站是具体的小地点（点状位置），用 at the bus stop，盖 PASS"
+        },
+        {
+          "id": "T09-30",
+          "type": "CHECK",
+          "tier": "B",
+          "skill": "[B] 墙上的洞用 in the wall",
+          "stem": "There is a small round hole ＿＿＿ the kitchen wall.",
+          "shown": "on",
+          "isCorrect": false,
+          "answer": "in",
+          "options": "at / over / in",
+          "audio": null,
+          "memo": "【B 压轴】墙洞穿透在墙体内部而非贴在表面，必用 in the wall"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,370 @@
+{
+  "id": "g7-t13",
+  "group": "topic",
+  "mechanic": "ORDER",
+  "title": "T13 · 疑问词与频率副词",
+  "subtitle": "初一专题 13 · 语序词块专场 · 30 题 (每卡 5A+1B)",
+  "badge": "🧩 ORDER",
+  "wards": [
+    {
+      "id": "W1",
+      "name": "WH- TIME ORDER",
+      "q": [
+        {
+          "id": "T13-01",
+          "type": "ORDER",
+          "tier": "A",
+          "skill": "What time + do 复数语序",
+          "stem": "Build the question for: \"We start class at 8:00.\"",
+          "answer": "What time do you start class?",
+          "options": "What time | do | you | start class?",
+          "audio": null,
+          "memo": "特殊疑问句结构：What time + 助动词 do + 主语 you + 动词原形"
+        },
+        {
+          "id": "T13-02",
+          "type": "ORDER",
+          "tier": "A",
+          "skill": "What time + does 三单语序",
+          "stem": "Build the question for: \"She gets up at six.\"",
+          "answer": "What time does she get up?",
+          "options": "What time | does | she | get up?",
+          "audio": null,
+          "memo": "主语 she 是三单，用 does，后面动词 get 还原原形"
+        },
+        {
+          "id": "T13-03",
+          "type": "ORDER",
+          "tier": "A",
+          "skill": "When 问具体日期/星期",
+          "stem": "Build the question for: \"Our club meets on Fridays.\"",
+          "answer": "When does your club meet?",
+          "options": "When | does | your club | meet?",
+          "audio": null,
+          "memo": "问星期几用 When，主语 your club 是单数用 does + 原形 meet"
+        },
+        {
+          "id": "T13-04",
+          "type": "ORDER",
+          "tier": "A",
+          "skill": "When + be 问生日日期",
+          "stem": "Build the question for: \"His birthday is on May 4th.\"",
+          "answer": "When is his birthday party?",
+          "options": "When | is | his | birthday party?",
+          "audio": null,
+          "memo": "有 be 动词时直接把 is 放到 When 后面"
+        },
+        {
+          "id": "T13-05",
+          "type": "ORDER",
+          "tier": "A",
+          "skill": "What time + does + 频率副词",
+          "stem": "Put the words in the right question order.",
+          "answer": "What time does Leo usually have lunch?",
+          "options": "What time | does | Leo | usually | have lunch?",
+          "audio": null,
+          "memo": "疑问句中频率副词 usually 紧跟在主语 Leo 之后、实义动词 have 之前"
+        },
+        {
+          "id": "T13-06",
+          "type": "ORDER",
+          "tier": "B",
+          "skill": "[B] When + do + 复数主语 + 状语",
+          "stem": "Put the words in the right question order.",
+          "answer": "When do your cousins usually visit Beijing?",
+          "options": "When | do | your cousins | usually | visit Beijing?",
+          "audio": null,
+          "memo": "【B 压轴】When + 助动词 do + 复数主语 your cousins + 频率副词 usually + 动词原形 visit"
+        }
+      ]
+    },
+    {
+      "id": "W2",
+      "name": "HOW OFTEN LAB",
+      "q": [
+        {
+          "id": "T13-07",
+          "type": "ORDER",
+          "tier": "A",
+          "skill": "How often 问频率",
+          "stem": "Build the question for: \"I swim twice a week.\"",
+          "answer": "How often do you go swimming?",
+          "options": "How often | do | you | go swimming?",
+          "audio": null,
+          "memo": "回答为 twice a week（频率），用 How often 提问"
+        },
+        {
+          "id": "T13-08",
+          "type": "ORDER",
+          "tier": "A",
+          "skill": "How often + does 三单语序",
+          "stem": "Build the question for: \"He cleans his room once a day.\"",
+          "answer": "How often does Tom clean his room?",
+          "options": "How often | does | Tom | clean | his room?",
+          "audio": null,
+          "memo": "How often + does + 主语 Tom + 原形 clean"
+        },
+        {
+          "id": "T13-09",
+          "type": "ORDER",
+          "tier": "A",
+          "skill": "How 问交通方式",
+          "stem": "Build the question for: \"She goes to work by subway.\"",
+          "answer": "How does your aunt go to work?",
+          "options": "How | does | your aunt | go | to work?",
+          "audio": null,
+          "memo": "对 by subway 提问用 How，三单主语用 does + 原形 go"
+        },
+        {
+          "id": "T13-10",
+          "type": "ORDER",
+          "tier": "A",
+          "skill": "How long 问持续时长",
+          "stem": "Put the words in the right question order.",
+          "answer": "How long do you read every night?",
+          "options": "How long | do | you | read | every night?",
+          "audio": null,
+          "memo": "How long 询问「多长时间」，结构同样是 疑问词+助动词+主语+原形"
+        },
+        {
+          "id": "T13-11",
+          "type": "ORDER",
+          "tier": "A",
+          "skill": "How many + 复数名词",
+          "stem": "Put the words in the right question order.",
+          "answer": "How many classes do you have today?",
+          "options": "How many | classes | do | you | have today?",
+          "audio": null,
+          "memo": "How many 后紧跟可数复数名词 classes，再接 do you have"
+        },
+        {
+          "id": "T13-12",
+          "type": "ORDER",
+          "tier": "B",
+          "skill": "[B] How far 问距离句型",
+          "stem": "Put the words in the right question order.",
+          "answer": "How far is it from here to school?",
+          "options": "How far | is it | from here | to school?",
+          "audio": null,
+          "memo": "【B 压轴】问距离用 How far is it from A to B?"
+        }
+      ]
+    },
+    {
+      "id": "W3",
+      "name": "BE + ADVERB",
+      "q": [
+        {
+          "id": "T13-13",
+          "type": "ORDER",
+          "tier": "A",
+          "skill": "频率副词在 be 动词之后 (always)",
+          "stem": "Put the words in the right sentence order.",
+          "answer": "Our teacher is always kind to us.",
+          "options": "Our teacher | is | always | kind | to us.",
+          "audio": null,
+          "memo": "铁律：频率副词 always 放在 be 动词 is 之后"
+        },
+        {
+          "id": "T13-14",
+          "type": "ORDER",
+          "tier": "A",
+          "skill": "频率副词在 be 动词之后 (never)",
+          "stem": "Put the words in the right sentence order.",
+          "answer": "Ben is never late for morning class.",
+          "options": "Ben | is | never | late for | morning class.",
+          "audio": null,
+          "memo": "be 动词后接 never → is never late for"
+        },
+        {
+          "id": "T13-15",
+          "type": "ORDER",
+          "tier": "A",
+          "skill": "频率副词在 be 动词之后 (usually)",
+          "stem": "Put the words in the right sentence order.",
+          "answer": "The library is usually quiet on Sundays.",
+          "options": "The library | is | usually | quiet | on Sundays.",
+          "audio": null,
+          "memo": "is usually quiet：be 动词在前，频率副词 usually 在后"
+        },
+        {
+          "id": "T13-16",
+          "type": "ORDER",
+          "tier": "A",
+          "skill": "复数 are + often",
+          "stem": "Put the words in the right sentence order.",
+          "answer": "My parents are often busy on weekdays.",
+          "options": "My parents | are | often | busy | on weekdays.",
+          "audio": null,
+          "memo": "复数 be 动词 are 后接频率副词 often"
+        },
+        {
+          "id": "T13-17",
+          "type": "ORDER",
+          "tier": "A",
+          "skill": "be 疑问句 + 频率副词",
+          "stem": "Put the words in the right question order.",
+          "answer": "Are you always ready for math tests?",
+          "options": "Are | you | always | ready for | math tests?",
+          "audio": null,
+          "memo": "一般疑问句中，频率副词放在主语 you 之后"
+        },
+        {
+          "id": "T13-18",
+          "type": "ORDER",
+          "tier": "B",
+          "skill": "[B] 频率副词在情态动词 can 之后",
+          "stem": "Put the words in the right sentence order.",
+          "answer": "You can always ask Miss Wang for help.",
+          "options": "You | can | always | ask Miss Wang | for help.",
+          "audio": null,
+          "memo": "【B 压轴】情态动词 can 与实义动词 ask 之间夹入频率副词 always"
+        }
+      ]
+    },
+    {
+      "id": "W4",
+      "name": "ADVERB + VERB",
+      "q": [
+        {
+          "id": "T13-19",
+          "type": "ORDER",
+          "tier": "A",
+          "skill": "seldom 在实义动词前",
+          "stem": "Put the words in the right sentence order.",
+          "answer": "They seldom watch TV on school nights.",
+          "options": "They | seldom | watch TV | on school nights.",
+          "audio": null,
+          "memo": "频率副词 seldom 放在实义动词 watch 之前"
+        },
+        {
+          "id": "T13-20",
+          "type": "ORDER",
+          "tier": "A",
+          "skill": "often + 三单实义动词",
+          "stem": "Put the words in the right sentence order.",
+          "answer": "My sister often practices the piano after dinner.",
+          "options": "My sister | often | practices | the piano | after dinner.",
+          "audio": null,
+          "memo": "频率副词 often 在实义动词 practices 之前"
+        },
+        {
+          "id": "T13-21",
+          "type": "ORDER",
+          "tier": "A",
+          "skill": "never + 三单动词（不加 doesn't）",
+          "stem": "Put the words in the right sentence order.",
+          "answer": "He never drinks coffee late at night.",
+          "options": "He | never | drinks coffee | late at night.",
+          "audio": null,
+          "memo": "never 本身表示否定，放实义动词 drinks 之前"
+        },
+        {
+          "id": "T13-22",
+          "type": "ORDER",
+          "tier": "A",
+          "skill": "usually + 动词短语",
+          "stem": "Put the words in the right sentence order.",
+          "answer": "We usually ride bikes to the park.",
+          "options": "We | usually | ride bikes | to the park.",
+          "audio": null,
+          "memo": "主语 We + 频率副词 usually + 实义动词 ride bikes"
+        },
+        {
+          "id": "T13-23",
+          "type": "ORDER",
+          "tier": "A",
+          "skill": "sometimes 位于句首",
+          "stem": "Put the words in the right sentence order.",
+          "answer": "Sometimes Grandpa tells us funny old stories.",
+          "options": "Sometimes | Grandpa | tells us | funny old stories.",
+          "audio": null,
+          "memo": "sometimes 位置灵活，可放句首，后面接完整陈述语序"
+        },
+        {
+          "id": "T13-24",
+          "type": "ORDER",
+          "tier": "B",
+          "skill": "[B] 否定助动词 doesn't + 频率副词 + 原形",
+          "stem": "Put the words in the right sentence order.",
+          "answer": "Jack doesn't often play computer games.",
+          "options": "Jack | doesn't | often | play | computer games.",
+          "audio": null,
+          "memo": "【B 压轴】助动词 doesn't 在前，频率副词 often 在中，动词原形 play 在后"
+        }
+      ]
+    },
+    {
+      "id": "W5",
+      "name": "WH- SPRINT",
+      "q": [
+        {
+          "id": "T13-25",
+          "type": "ORDER",
+          "tier": "A",
+          "skill": "Where + does 问地点",
+          "stem": "Put the words in the right question order.",
+          "answer": "Where does your uncle work now?",
+          "options": "Where | does | your uncle | work now?",
+          "audio": null,
+          "memo": "Where + does + 主语 + 原形 work"
+        },
+        {
+          "id": "T13-26",
+          "type": "ORDER",
+          "tier": "A",
+          "skill": "Why + do 问原因",
+          "stem": "Put the words in the right question order.",
+          "answer": "Why do you like science so much?",
+          "options": "Why | do | you | like science | so much?",
+          "audio": null,
+          "memo": "Why + 助动词 do + 主语 you + 原形 like"
+        },
+        {
+          "id": "T13-27",
+          "type": "ORDER",
+          "tier": "A",
+          "skill": "What club + can 疑问语序",
+          "stem": "Put the words in the right question order.",
+          "answer": "What club can your brother join?",
+          "options": "What club | can | your brother | join?",
+          "audio": null,
+          "memo": "疑问短语 What club + 情态动词 can + 主语 + 原形 join"
+        },
+        {
+          "id": "T13-28",
+          "type": "ORDER",
+          "tier": "A",
+          "skill": "Who 作主语无需助动词",
+          "stem": "Put the words in the right question order.",
+          "answer": "Who teaches you history this term?",
+          "options": "Who | teaches | you history | this term?",
+          "audio": null,
+          "memo": "Who 直接作主语时不用加 does，后面直接接三单动词 teaches"
+        },
+        {
+          "id": "T13-29",
+          "type": "ORDER",
+          "tier": "A",
+          "skill": "频率短语 once a week 放句末",
+          "stem": "Put the words in the right sentence order.",
+          "answer": "Our class has a music lesson twice a week.",
+          "options": "Our class | has | a music lesson | twice a week.",
+          "audio": null,
+          "memo": "表示具体次数的频率短语（once/twice a week）通常放在句末"
+        },
+        {
+          "id": "T13-30",
+          "type": "ORDER",
+          "tier": "B",
+          "skill": "[B] How often + does + 完整频率疑问句",
+          "stem": "Put the words in the right question order.",
+          "answer": "How often does your school hold sports meetings?",
+          "options": "How often | does | your school | hold | sports meetings?",
+          "audio": null,
+          "memo": "【B 压轴】How often + does + 单数主语 your school + 原形 hold + 宾语"
+        }
+      ]
+    }
+  ]
+}

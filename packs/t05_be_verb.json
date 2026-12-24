@@ -1,0 +1,430 @@
+{
+  "id": "g7-t05",
+  "group": "topic",
+  "mechanic": "CHECK",
+  "title": "T05 · be 动词专训",
+  "subtitle": "初一专题 05 · 审方盖章专场 · 30 题 (每卡 5A+1B)",
+  "badge": "🩺 CHECK",
+  "wards": [
+    {
+      "id": "W1",
+      "name": "AM IS ARE",
+      "q": [
+        {
+          "id": "T05-01",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "第一人称 I 搭配 am",
+          "stem": "I ＿＿＿ a new student in Class Two, Grade Seven.",
+          "shown": "am",
+          "isCorrect": true,
+          "answer": "am",
+          "options": "is / are",
+          "audio": null,
+          "memo": "口诀「我用 am」：主语是 I，be 动词用 am，写对了盖 PASS"
+        },
+        {
+          "id": "T05-02",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "第三人称单数搭配 is",
+          "stem": "My best friend Leo ＿＿＿ good at playing table tennis.",
+          "shown": "are",
+          "isCorrect": false,
+          "answer": "is",
+          "options": "is / am / be",
+          "audio": null,
+          "memo": "My best friend Leo 是第三人称单数，be 动词要用 is"
+        },
+        {
+          "id": "T05-03",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "复数指示代词 those 搭配 are",
+          "stem": "Those green apples on the table ＿＿＿ very sweet.",
+          "shown": "is",
+          "isCorrect": false,
+          "answer": "are",
+          "options": "am / are / be",
+          "audio": null,
+          "memo": "中心主语是复数 Those green apples，不要被介词后的 table 干扰，用 are"
+        },
+        {
+          "id": "T05-04",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "复数并列人称搭配 are",
+          "stem": "You and I ＿＿＿ in the same reading club this term.",
+          "shown": "are",
+          "isCorrect": true,
+          "answer": "are",
+          "options": "am / is",
+          "audio": null,
+          "memo": "You and I 是两个人（复数主语），不能只看靠近空格的 I，用 are 正确盖 PASS"
+        },
+        {
+          "id": "T05-05",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "单数指示代词 this 搭配 is",
+          "stem": "This ＿＿＿ my cousin Lily, and she lives in Nanjing.",
+          "shown": "is",
+          "isCorrect": true,
+          "answer": "is",
+          "options": "am / are",
+          "audio": null,
+          "memo": "介绍单个人用 This is...，完全正确盖 PASS"
+        },
+        {
+          "id": "T05-06",
+          "type": "CHECK",
+          "tier": "B",
+          "skill": "[B] Here be 倒装主谓一致",
+          "stem": "Look! Here ＿＿＿ two tickets for tonight's school concert.",
+          "shown": "is",
+          "isCorrect": false,
+          "answer": "are",
+          "options": "am / be / are",
+          "audio": null,
+          "memo": "【B 压轴】Here be 倒装句看后面的真正主语，two tickets 是复数，必须用 are"
+        }
+      ]
+    },
+    {
+      "id": "W2",
+      "name": "QUESTIONS & NEGATIVES",
+      "q": [
+        {
+          "id": "T05-07",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "am not 缩写规范",
+          "stem": "—Are you from Hangzhou? —No, ＿＿＿.",
+          "shown": "I amn't",
+          "isCorrect": false,
+          "answer": "I'm not",
+          "options": "I'm not / I isn't / I aren't",
+          "audio": null,
+          "memo": "英语里绝没有 amn't 这个缩写！否定必须写成 I'm not 或 I am not"
+        },
+        {
+          "id": "T05-08",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "be 动词一般疑问句",
+          "stem": "＿＿＿ your parents at home on Sunday mornings?",
+          "shown": "Are",
+          "isCorrect": true,
+          "answer": "Are",
+          "options": "Is / Do",
+          "audio": null,
+          "memo": "句中无实义动词，表「在家」用 be 动词；your parents 是复数，用 Are 正确盖 PASS"
+        },
+        {
+          "id": "T05-09",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "肯定简略回答不可缩写",
+          "stem": "—Is Tom in the library now? —Yes, ＿＿＿.",
+          "shown": "he's",
+          "isCorrect": false,
+          "answer": "he is",
+          "options": "he am / he is / he are",
+          "audio": null,
+          "memo": "一般疑问句的肯定简略回答绝不能缩写！不能写 Yes, he's，必须写 Yes, he is"
+        },
+        {
+          "id": "T05-10",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "be from 特殊疑问句",
+          "stem": "Where ＿＿＿ your new science teacher from?",
+          "shown": "is",
+          "isCorrect": true,
+          "answer": "is",
+          "options": "are / does",
+          "audio": null,
+          "memo": "be from 表示「来自」，主语 your new science teacher 是单数，用 is 盖 PASS"
+        },
+        {
+          "id": "T05-11",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "复数肯定简答不缩写",
+          "stem": "—Are those your storybooks? —Yes, ＿＿＿.",
+          "shown": "they're",
+          "isCorrect": false,
+          "answer": "they are",
+          "options": "those are / it is / they are",
+          "audio": null,
+          "memo": "答句指代 those 用 they，且肯定简答不能缩写，必须写 Yes, they are"
+        },
+        {
+          "id": "T05-12",
+          "type": "CHECK",
+          "tier": "B",
+          "skill": "[B] 第一人称肯定简答不缩写",
+          "stem": "—Are you ready for the English speech? —Yes, ＿＿＿.",
+          "shown": "I am",
+          "isCorrect": true,
+          "answer": "I am",
+          "options": "I'm / I do",
+          "audio": null,
+          "memo": "【B 压轴】Yes, I am 是规范肯定简答，绝不可缩成 Yes, I'm，写对了盖 PASS"
+        }
+      ]
+    },
+    {
+      "id": "W3",
+      "name": "SPECIAL SUBJECTS",
+      "q": [
+        {
+          "id": "T05-13",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "不定代词 everyone 作主语用单数",
+          "stem": "Everyone in our class ＿＿＿ excited about the spring trip.",
+          "shown": "is",
+          "isCorrect": true,
+          "answer": "is",
+          "options": "are / am",
+          "audio": null,
+          "memo": "everyone 表示「每个人」，作主语永远视为单数，配 is 盖 PASS"
+        },
+        {
+          "id": "T05-14",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "不定代词 somebody 作主语用单数",
+          "stem": "Listen! Somebody ＿＿＿ singing in the music room.",
+          "shown": "are",
+          "isCorrect": false,
+          "answer": "is",
+          "options": "is / am / be",
+          "audio": null,
+          "memo": "somebody / someone 作主语视为第三人称单数，be 动词必须用 is"
+        },
+        {
+          "id": "T05-15",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "不定代词 nothing 作主语用单数",
+          "stem": "Nothing ＿＿＿ impossible if you keep trying.",
+          "shown": "is",
+          "isCorrect": true,
+          "answer": "is",
+          "options": "are / be",
+          "audio": null,
+          "memo": "nothing 属于复合不定代词，作主语一律用单数 is，盖 PASS"
+        },
+        {
+          "id": "T05-16",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "不可数名词 news 作主语用单数",
+          "stem": "The news about the sports meeting ＿＿＿ very exciting.",
+          "shown": "are",
+          "isCorrect": false,
+          "answer": "is",
+          "options": "am / is / be",
+          "audio": null,
+          "memo": "news 虽以 s 结尾却是不可数名词「消息」，作主语谓语必须用单数 is"
+        },
+        {
+          "id": "T05-17",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "不可数名词 food 作主语用单数",
+          "stem": "Too much sweet food ＿＿＿ bad for your teeth.",
+          "shown": "are",
+          "isCorrect": false,
+          "answer": "is",
+          "options": "am / be / is",
+          "audio": null,
+          "memo": "food 为不可数名词，too much sweet food 作主语谓语用单数 is"
+        },
+        {
+          "id": "T05-18",
+          "type": "CHECK",
+          "tier": "B",
+          "skill": "[B] everything + 介词短语作主语",
+          "stem": "Everything in these glass boxes ＿＿＿ over two hundred years old.",
+          "shown": "is",
+          "isCorrect": true,
+          "answer": "is",
+          "options": "are / be",
+          "audio": null,
+          "memo": "【B 压轴】别被 boxes 骗了！中心主语是不定代词 Everything，单数用 is，盖 PASS"
+        }
+      ]
+    },
+    {
+      "id": "W4",
+      "name": "PAIR & GROUP LAB",
+      "q": [
+        {
+          "id": "T05-19",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "this pair of + 复数名词用单数",
+          "stem": "This pair of sports shoes ＿＿＿ very comfortable to wear.",
+          "shown": "are",
+          "isCorrect": false,
+          "answer": "is",
+          "options": "is / am / be",
+          "audio": null,
+          "memo": "pair of 结构看量词单复数！this pair 是单数「这一双」，必须用 is"
+        },
+        {
+          "id": "T05-20",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "two pairs of + 复数名词用复数",
+          "stem": "Two pairs of blue jeans ＿＿＿ hanging on the balcony.",
+          "shown": "are",
+          "isCorrect": true,
+          "answer": "are",
+          "options": "is / am",
+          "audio": null,
+          "memo": "量词是复数 Two pairs，所以谓语用复数 are，写对了盖 PASS"
+        },
+        {
+          "id": "T05-21",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "成对物品名词直接作主语用复数",
+          "stem": "My father's glasses ＿＿＿ on the desk right now.",
+          "shown": "is",
+          "isCorrect": false,
+          "answer": "are",
+          "options": "am / are / be",
+          "audio": null,
+          "memo": "glasses 前没有 a pair of，直接作主语按复数算，要用 are"
+        },
+        {
+          "id": "T05-22",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "a set of + 复数名词用单数",
+          "stem": "A set of silver keys ＿＿＿ under the living room sofa.",
+          "shown": "is",
+          "isCorrect": true,
+          "answer": "is",
+          "options": "are / be",
+          "audio": null,
+          "memo": "a set of「一串 / 一套」的中心词是单数 set，谓语用 is，盖 PASS"
+        },
+        {
+          "id": "T05-23",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "how much + that pair of 单复数",
+          "stem": "How much ＿＿＿ that pair of woolen gloves?",
+          "shown": "is",
+          "isCorrect": true,
+          "answer": "is",
+          "options": "are / do",
+          "audio": null,
+          "memo": "主语是单数 that pair（那一副），询问价格用 How much is，盖 PASS"
+        },
+        {
+          "id": "T05-24",
+          "type": "CHECK",
+          "tier": "B",
+          "skill": "[B] three pairs of 作主语用复数",
+          "stem": "Three pairs of white socks ＿＿＿ only twenty yuan in this shop.",
+          "shown": "is",
+          "isCorrect": false,
+          "answer": "are",
+          "options": "am / be / are",
+          "audio": null,
+          "memo": "【B 压轴】量词是复数 Three pairs（三双），谓语要和 pairs 保持一致，用 are"
+        }
+      ]
+    },
+    {
+      "id": "W5",
+      "name": "COMPOUND SUBJECTS",
+      "q": [
+        {
+          "id": "T05-25",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "A and B 并列主语用复数",
+          "stem": "Lucy and her sister ＿＿＿ both in the school choir.",
+          "shown": "are",
+          "isCorrect": true,
+          "answer": "are",
+          "options": "is / am",
+          "audio": null,
+          "memo": "A and B 连接两个不同的人作主语表复数，配 are 盖 PASS"
+        },
+        {
+          "id": "T05-26",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "A with B 伴随主语看前不看后",
+          "stem": "Jack, with his two dogs, ＿＿＿ running in the park.",
+          "shown": "are",
+          "isCorrect": false,
+          "answer": "is",
+          "options": "is / am / be",
+          "audio": null,
+          "memo": "A with B 结构看前面真正的主语 A！Jack 是单数，必须用 is"
+        },
+        {
+          "id": "T05-27",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "together with 伴随结构看主语 A",
+          "stem": "My English teacher, together with five students, ＿＿＿ at the gate.",
+          "shown": "is",
+          "isCorrect": true,
+          "answer": "is",
+          "options": "are / be",
+          "audio": null,
+          "memo": "together with 后面的内容是伴随状语，真正主语是单数 My English teacher，用 is 盖 PASS"
+        },
+        {
+          "id": "T05-28",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "There be 就近原则",
+          "stem": "There ＿＿＿ a pen and three notebooks in my pencil box.",
+          "shown": "are",
+          "isCorrect": false,
+          "answer": "is",
+          "options": "am / is / be",
+          "audio": null,
+          "memo": "There be 句型遵循就近原则，紧挨着 be 的是单数 a pen，必须用 is"
+        },
+        {
+          "id": "T05-29",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "one of + 复数名词用单数",
+          "stem": "One of my favorite subjects ＿＿＿ geography.",
+          "shown": "are",
+          "isCorrect": false,
+          "answer": "is",
+          "options": "am / be / is",
+          "audio": null,
+          "memo": "one of + 复数名词意为「……之一」，中心主语是 one，谓语必须用单数 is"
+        },
+        {
+          "id": "T05-30",
+          "type": "CHECK",
+          "tier": "B",
+          "skill": "[B] 复数主语 + with 伴随结构",
+          "stem": "The boys, with their coach, ＿＿＿ waiting on the playground.",
+          "shown": "are",
+          "isCorrect": true,
+          "answer": "are",
+          "options": "is / am",
+          "audio": null,
+          "memo": "【B 压轴】A with B 永远看 A！这里 A 是复数 The boys，不要被单数 coach 误导，用 are 盖 PASS"
+        }
+      ]
+    }
+  ]
+}

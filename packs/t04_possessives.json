@@ -1,0 +1,940 @@
+{
+  "id": "g7-t04",
+  "group": "topic",
+  "mechanic": "PAIR",
+  "title": "T04 · 物主代词",
+  "subtitle": "初一专题 04 · 药瓶配对专场 · 30 题 (每卡 5A+1B)",
+  "badge": "🧪 PAIR",
+  "wards": [
+    {
+      "id": "W1",
+      "name": "ADJ POSSESSIVES",
+      "q": [
+        {
+          "id": "T04-01",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "人称主语对应形容词性物主代词",
+          "stem": "Match each owner with the right possessive adjective.",
+          "topLabel": "OWNER",
+          "botLabel": "ADJ. POSS.",
+          "pairs": [
+            [
+              "I",
+              "my"
+            ],
+            [
+              "Leo",
+              "his"
+            ],
+            [
+              "Amy",
+              "her"
+            ],
+            [
+              "the cat",
+              "its"
+            ]
+          ],
+          "answer": "I→my · Leo→his · Amy→her · the cat→its",
+          "audio": null,
+          "memo": "I→my（我的）；男名 Leo→his；女名 Amy→her；动物 the cat→its"
+        },
+        {
+          "id": "T04-02",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "复数与人物组合对应形物代",
+          "stem": "Match each owner group with the right possessive.",
+          "topLabel": "OWNER",
+          "botLabel": "ADJ. POSS.",
+          "pairs": [
+            [
+              "Tom & I",
+              "our"
+            ],
+            [
+              "the boys",
+              "their"
+            ],
+            [
+              "the puppy",
+              "its"
+            ],
+            [
+              "Ms. Wang",
+              "her"
+            ]
+          ],
+          "answer": "Tom & I→our · the boys→their · the puppy→its · Ms. Wang→her",
+          "audio": null,
+          "memo": "Tom & I=we→our；the boys=they→their；the puppy→its；Ms. Wang→her"
+        },
+        {
+          "id": "T04-03",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "归属关系 → 形物代 + 名词",
+          "stem": "Match each owner clue with the right phrase.",
+          "topLabel": "CLUE",
+          "botLabel": "PHRASE",
+          "pairs": [
+            [
+              "belongs to me",
+              "my desk"
+            ],
+            [
+              "belongs to Leo",
+              "his key"
+            ],
+            [
+              "belongs to Lily",
+              "her pen"
+            ],
+            [
+              "belongs to us",
+              "our map"
+            ]
+          ],
+          "answer": "belongs to me→my desk · belongs to Leo→his key · belongs to Lily→her pen · belongs to us→our map",
+          "audio": null,
+          "memo": "形容词性物主代词（my/his/her/our）后必须紧跟名词"
+        },
+        {
+          "id": "T04-04",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "说话对象角色对应形物代",
+          "stem": "Match each role with the right possessive adjective.",
+          "topLabel": "ROLE",
+          "botLabel": "ADJ. POSS.",
+          "pairs": [
+            [
+              "the listener's",
+              "your"
+            ],
+            [
+              "the speaker's",
+              "my"
+            ],
+            [
+              "the twins'",
+              "their"
+            ],
+            [
+              "Mr. Chen's",
+              "his"
+            ]
+          ],
+          "answer": "the listener's→your · the speaker's→my · the twins'→their · Mr. Chen's→his",
+          "audio": null,
+          "memo": "听话人的→your；说话人的→my；双胞胎的→their；陈先生的→his"
+        },
+        {
+          "id": "T04-05",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "句中主语与形物代人称一致",
+          "stem": "Match each sentence with the right possessive.",
+          "topLabel": "SENTENCE",
+          "botLabel": "ADJ. POSS.",
+          "pairs": [
+            [
+              "Bob loves ___ dog",
+              "his"
+            ],
+            [
+              "Sue lost ___ hat",
+              "her"
+            ],
+            [
+              "We tidy ___ room",
+              "our"
+            ],
+            [
+              "I read ___ book",
+              "my"
+            ]
+          ],
+          "answer": "Bob loves ___ dog→his · Sue lost ___ hat→her · We tidy ___ room→our · I read ___ book→my",
+          "audio": null,
+          "memo": "形物代人称须与所属主语保持一致：Bob→his，Sue→her，We→our，I→my"
+        },
+        {
+          "id": "T04-06",
+          "type": "PAIR",
+          "tier": "B",
+          "skill": "[B] 动物/复数/第二人称形物代短语",
+          "stem": "Match each owner clue with the exact noun phrase.",
+          "topLabel": "OWNER CLUE",
+          "botLabel": "NOUN PHRASE",
+          "pairs": [
+            [
+              "the bird owns it",
+              "its wing"
+            ],
+            [
+              "Kate & I share",
+              "our tent"
+            ],
+            [
+              "parents bought it",
+              "their car"
+            ],
+            [
+              "listener wears it",
+              "your coat"
+            ]
+          ],
+          "answer": "the bird owns it→its wing · Kate & I share→our tent · parents bought it→their car · listener wears it→your coat",
+          "audio": null,
+          "memo": "【B 压轴】the bird→its（绝不加撇号）；Kate & I→our；parents→their；listener→your"
+        }
+      ]
+    },
+    {
+      "id": "W2",
+      "name": "NOMINAL SHELF",
+      "q": [
+        {
+          "id": "T04-07",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "拥有者 → 独立名词性物主代词",
+          "stem": "Match each owner with the stand-alone pronoun.",
+          "topLabel": "OWNER",
+          "botLabel": "STAND-ALONE",
+          "pairs": [
+            [
+              "I own it",
+              "mine"
+            ],
+            [
+              "listener owns it",
+              "yours"
+            ],
+            [
+              "Ken owns it",
+              "his"
+            ],
+            [
+              "Mei owns it",
+              "hers"
+            ]
+          ],
+          "answer": "I own it→mine · listener owns it→yours · Ken owns it→his · Mei owns it→hers",
+          "audio": null,
+          "memo": "名物代独立使用，后面不再加名词：mine / yours / his / hers"
+        },
+        {
+          "id": "T04-08",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "所有格短语替换为名物代",
+          "stem": "Match each owner phrase with the stand-alone pronoun.",
+          "topLabel": "OWNER PHRASE",
+          "botLabel": "PRONOUN",
+          "pairs": [
+            [
+              "Sam's cap",
+              "his"
+            ],
+            [
+              "the speaker's",
+              "mine"
+            ],
+            [
+              "Bob & I's",
+              "ours"
+            ],
+            [
+              "the girls'",
+              "theirs"
+            ]
+          ],
+          "answer": "Sam's cap→his · the speaker's→mine · Bob & I's→ours · the girls'→theirs",
+          "audio": null,
+          "memo": "名物代 = 形物代 + 名词：Sam's cap→his；speaker's→mine；Bob & I's→ours；the girls'→theirs"
+        },
+        {
+          "id": "T04-09",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "belong to 句型改写为名物代",
+          "stem": "Match each 'belong to' clue with the right reply.",
+          "topLabel": "BELONGS TO",
+          "botLabel": "REPLY",
+          "pairs": [
+            [
+              "belongs to me",
+              "It's mine."
+            ],
+            [
+              "belongs to Mia",
+              "It's hers."
+            ],
+            [
+              "belongs to us",
+              "It's ours."
+            ],
+            [
+              "belongs to kids",
+              "It's theirs."
+            ]
+          ],
+          "answer": "belongs to me→It's mine. · belongs to Mia→It's hers. · belongs to us→It's ours. · belongs to kids→It's theirs.",
+          "audio": null,
+          "memo": "belong to + 宾格 可以等价转换为 be + 名词性物主代词"
+        },
+        {
+          "id": "T04-10",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "家庭成员物品 → 名物代",
+          "stem": "Match each item owner with the right stand-alone word.",
+          "topLabel": "ITEM OWNER",
+          "botLabel": "NOMINAL",
+          "pairs": [
+            [
+              "Dad's watch",
+              "his"
+            ],
+            [
+              "Mom's scarf",
+              "hers"
+            ],
+            [
+              "Ann & Tim's",
+              "theirs"
+            ],
+            [
+              "listener's bag",
+              "yours"
+            ]
+          ],
+          "answer": "Dad's watch→his · Mom's scarf→hers · Ann & Tim's→theirs · listener's bag→yours",
+          "audio": null,
+          "memo": "Dad→his；Mom→hers；Ann & Tim（两人）→theirs；听话人的→yours"
+        },
+        {
+          "id": "T04-11",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "购买者线索速配名物代",
+          "stem": "Match who bought it with the right stand-alone pronoun.",
+          "topLabel": "WHO BOUGHT IT",
+          "botLabel": "NOMINAL",
+          "pairs": [
+            [
+              "I bought it.",
+              "mine"
+            ],
+            [
+              "Dad bought it.",
+              "his"
+            ],
+            [
+              "Mom bought it.",
+              "hers"
+            ],
+            [
+              "We bought it.",
+              "ours"
+            ]
+          ],
+          "answer": "I bought it.→mine · Dad bought it.→his · Mom bought it.→hers · We bought it.→ours",
+          "audio": null,
+          "memo": "后面没有名词时必须用名词性物主代词：mine / his / hers / ours"
+        },
+        {
+          "id": "T04-12",
+          "type": "PAIR",
+          "tier": "B",
+          "skill": "[B] 形物代 vs 名物代同人称对照",
+          "stem": "Match each blank with the right possessive form.",
+          "topLabel": "BLANK",
+          "botLabel": "PRONOUN",
+          "pairs": [
+            [
+              "___ cup (speaker)",
+              "my"
+            ],
+            [
+              "It's ___ (speaker)",
+              "mine"
+            ],
+            [
+              "___ bag (girl)",
+              "her"
+            ],
+            [
+              "It's ___ (girl)",
+              "hers"
+            ]
+          ],
+          "answer": "___ cup (speaker)→my · It's ___ (speaker)→mine · ___ bag (girl)→her · It's ___ (girl)→hers",
+          "audio": null,
+          "memo": "【B 压轴】口诀「有名则形，无名则名」：后有名词 cup/bag 用 my/her，后无名词独立用 mine/hers"
+        }
+      ]
+    },
+    {
+      "id": "W3",
+      "name": "ADJ vs NOMINAL",
+      "q": [
+        {
+          "id": "T04-13",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "复数人称：有名则形，无名则名",
+          "stem": "Match each blank with the right possessive word.",
+          "topLabel": "BLANK",
+          "botLabel": "PRONOUN",
+          "pairs": [
+            [
+              "___ coat (we)",
+              "our"
+            ],
+            [
+              "This is ___ (we)",
+              "ours"
+            ],
+            [
+              "___ bike (kids)",
+              "their"
+            ],
+            [
+              "That is ___ (kids)",
+              "theirs"
+            ]
+          ],
+          "answer": "___ coat (we)→our · This is ___ (we)→ours · ___ bike (kids)→their · That is ___ (kids)→theirs",
+          "audio": null,
+          "memo": "coat/bike 前用形物代 our/their；句尾无名词独立用名物代 ours/theirs"
+        },
+        {
+          "id": "T04-14",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "第二人称与第三人称单数对照",
+          "stem": "Match each blank with the right possessive word.",
+          "topLabel": "BLANK",
+          "botLabel": "PRONOUN",
+          "pairs": [
+            [
+              "___ desk (guest)",
+              "your"
+            ],
+            [
+              "It's ___ (guest)",
+              "yours"
+            ],
+            [
+              "___ pen (Amy)",
+              "her"
+            ],
+            [
+              "It's ___ (Amy)",
+              "hers"
+            ]
+          ],
+          "answer": "___ desk (guest)→your · It's ___ (guest)→yours · ___ pen (Amy)→her · It's ___ (Amy)→hers",
+          "audio": null,
+          "memo": "desk/pen 前用形物代 your/her；独立作表语用名物代 yours/hers"
+        },
+        {
+          "id": "T04-15",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "语法位置判定（第一人称单复数）",
+          "stem": "Match each grammar slot with the right pronoun.",
+          "topLabel": "GRAMMAR SLOT",
+          "botLabel": "PRONOUN",
+          "pairs": [
+            [
+              "before noun (I)",
+              "my"
+            ],
+            [
+              "stand-alone (I)",
+              "mine"
+            ],
+            [
+              "before noun (we)",
+              "our"
+            ],
+            [
+              "stand-alone (we)",
+              "ours"
+            ]
+          ],
+          "answer": "before noun (I)→my · stand-alone (I)→mine · before noun (we)→our · stand-alone (we)→ours",
+          "audio": null,
+          "memo": "名词前用形容词性（my/our），独立位置用名词性（mine/ours）"
+        },
+        {
+          "id": "T04-16",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "语法位置判定（第三人称单复数）",
+          "stem": "Match each grammar slot with the right pronoun.",
+          "topLabel": "GRAMMAR SLOT",
+          "botLabel": "PRONOUN",
+          "pairs": [
+            [
+              "before noun (Amy)",
+              "her"
+            ],
+            [
+              "stand-alone (Amy)",
+              "hers"
+            ],
+            [
+              "before noun (boys)",
+              "their"
+            ],
+            [
+              "stand-alone (boys)",
+              "theirs"
+            ]
+          ],
+          "answer": "before noun (Amy)→her · stand-alone (Amy)→hers · before noun (boys)→their · stand-alone (boys)→theirs",
+          "audio": null,
+          "memo": "Amy 名词前 her / 独立 hers；boys 名词前 their / 独立 theirs"
+        },
+        {
+          "id": "T04-17",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "名词性物主代词作句首主语",
+          "stem": "Match each subject blank with the right pronoun.",
+          "topLabel": "SUBJECT BLANK",
+          "botLabel": "NOMINAL",
+          "pairs": [
+            [
+              "___ is blue (I)",
+              "Mine"
+            ],
+            [
+              "___ is big (we)",
+              "Ours"
+            ],
+            [
+              "___ is red (Amy)",
+              "Hers"
+            ],
+            [
+              "___ is new (boys)",
+              "Theirs"
+            ]
+          ],
+          "answer": "___ is blue (I)→Mine · ___ is big (we)→Ours · ___ is red (Amy)→Hers · ___ is new (boys)→Theirs",
+          "audio": null,
+          "memo": "名物代可直接作主语：Mine is blue = My pen is blue（后面绝不加名词）"
+        },
+        {
+          "id": "T04-18",
+          "type": "PAIR",
+          "tier": "B",
+          "skill": "[B] 主格/宾格/形物代/名物代四态辨析",
+          "stem": "Match each grammar role with the right pronoun.",
+          "topLabel": "GRAMMAR ROLE",
+          "botLabel": "PRONOUN",
+          "pairs": [
+            [
+              "subject (boy)",
+              "he"
+            ],
+            [
+              "object (boy)",
+              "him"
+            ],
+            [
+              "before noun (girl)",
+              "her"
+            ],
+            [
+              "stand-alone (girl)",
+              "hers"
+            ]
+          ],
+          "answer": "subject (boy)→he · object (boy)→him · before noun (girl)→her · stand-alone (girl)→hers",
+          "audio": null,
+          "memo": "【B 压轴】分清四态：主格 he 作主语，宾格 him 作宾语，形物代 her 修饰名词，名物代 hers 独立使用"
+        }
+      ]
+    },
+    {
+      "id": "W4",
+      "name": "ITS & OF MINE",
+      "q": [
+        {
+          "id": "T04-19",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "its（它的）vs it's（它是）情景辨析",
+          "stem": "Match each meaning with the right 'its / it's' phrase.",
+          "topLabel": "MEANING",
+          "botLabel": "PHRASE",
+          "pairs": [
+            [
+              "dog's body part",
+              "its tail"
+            ],
+            [
+              "bird's tree home",
+              "its nest"
+            ],
+            [
+              "rainy weather",
+              "It's wet."
+            ],
+            [
+              "check the clock",
+              "It's noon."
+            ]
+          ],
+          "answer": "dog's body part→its tail · bird's tree home→its nest · rainy weather→It's wet. · check the clock→It's noon.",
+          "audio": null,
+          "memo": "its 无撇号表「它的」；It's = It is 表「它是」，常用于天气和时间"
+        },
+        {
+          "id": "T04-20",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "四大缩写与物主拼写陷阱",
+          "stem": "Match each meaning with the right word.",
+          "topLabel": "MEANING",
+          "botLabel": "WORD",
+          "pairs": [
+            [
+              "dog's paw",
+              "its"
+            ],
+            [
+              "the sky is dark",
+              "it's"
+            ],
+            [
+              "kids' school",
+              "their"
+            ],
+            [
+              "kids are happy",
+              "they're"
+            ]
+          ],
+          "answer": "dog's paw→its · the sky is dark→it's · kids' school→their · kids are happy→they're",
+          "audio": null,
+          "memo": "its（它的）≠ it's（it is）；their（他们的）≠ they're（they are）"
+        },
+        {
+          "id": "T04-21",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "your / you're / her / hers 易混辨析",
+          "stem": "Match each meaning with the right word.",
+          "topLabel": "MEANING",
+          "botLabel": "WORD",
+          "pairs": [
+            [
+              "listener's coat",
+              "your"
+            ],
+            [
+              "listener is kind",
+              "you're"
+            ],
+            [
+              "Amy's dress",
+              "her"
+            ],
+            [
+              "belongs to Amy",
+              "hers"
+            ]
+          ],
+          "answer": "listener's coat→your · listener is kind→you're · Amy's dress→her · belongs to Amy→hers",
+          "audio": null,
+          "memo": "your（你的）≠ you're（you are）；her 后接名词，hers 独立表「她的（东西）」"
+        },
+        {
+          "id": "T04-22",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "双重所有格入门（a friend of + 名物代）",
+          "stem": "Match each meaning with the double possessive.",
+          "topLabel": "MEANING",
+          "botLabel": "DOUBLE POSS.",
+          "pairs": [
+            [
+              "a pal I have",
+              "friend of mine"
+            ],
+            [
+              "a pal Leo has",
+              "friend of his"
+            ],
+            [
+              "a pal Mia has",
+              "friend of hers"
+            ],
+            [
+              "a pal we have",
+              "friend of ours"
+            ]
+          ],
+          "answer": "a pal I have→friend of mine · a pal Leo has→friend of his · a pal Mia has→friend of hers · a pal we have→friend of ours",
+          "audio": null,
+          "memo": "双重所有格结构：a + 名词 + of + 名词性物主代词（of mine / his / hers / ours，绝不用 of me/my）"
+        },
+        {
+          "id": "T04-23",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "双重所有格进阶（photo/cousin/book/dog）",
+          "stem": "Match each clue with the exact double possessive.",
+          "topLabel": "CLUE",
+          "botLabel": "DOUBLE POSS.",
+          "pairs": [
+            [
+              "one snap I took",
+              "a photo of mine"
+            ],
+            [
+              "kin of the boys",
+              "a cousin of theirs"
+            ],
+            [
+              "one novel (guest)",
+              "a book of yours"
+            ],
+            [
+              "one pet of Sue's",
+              "a dog of hers"
+            ]
+          ],
+          "answer": "one snap I took→a photo of mine · kin of the boys→a cousin of theirs · one novel (guest)→a book of yours · one pet of Sue's→a dog of hers",
+          "audio": null,
+          "memo": "of 后必须用名词性物主代词：a photo of mine / a cousin of theirs / a book of yours / a dog of hers"
+        },
+        {
+          "id": "T04-24",
+          "type": "PAIR",
+          "tier": "B",
+          "skill": "[B] 双重所有格 of + 名物代压轴",
+          "stem": "Match each phrase starter with the right ending.",
+          "topLabel": "STARTER",
+          "botLabel": "OF + NOMINAL",
+          "pairs": [
+            [
+              "a pal ___ (I)",
+              "of mine"
+            ],
+            [
+              "a cousin ___ (Amy)",
+              "of hers"
+            ],
+            [
+              "a neighbor (boys)",
+              "of theirs"
+            ],
+            [
+              "a classmate (we)",
+              "of ours"
+            ]
+          ],
+          "answer": "a pal ___ (I)→of mine · a cousin ___ (Amy)→of hers · a neighbor (boys)→of theirs · a classmate (we)→of ours",
+          "audio": null,
+          "memo": "【B 压轴】表示「……中的一个」用 a/an + 名词 + of + 名词性物主代词（mine/hers/theirs/ours）"
+        }
+      ]
+    },
+    {
+      "id": "W5",
+      "name": "COMPARE & BOSS",
+      "q": [
+        {
+          "id": "T04-25",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "比较句中的名物代省略替换",
+          "stem": "Match each compared item with its shorter pronoun.",
+          "topLabel": "COMPARED ITEM",
+          "botLabel": "IN COMPARISON",
+          "pairs": [
+            [
+              "speaker's bike",
+              "than mine"
+            ],
+            [
+              "Amy's bedroom",
+              "than hers"
+            ],
+            [
+              "Leo's homework",
+              "than his"
+            ],
+            [
+              "the twins' house",
+              "than theirs"
+            ]
+          ],
+          "answer": "speaker's bike→than mine · Amy's bedroom→than hers · Leo's homework→than his · the twins' house→than theirs",
+          "audio": null,
+          "memo": "比较同类事物时，后半句用名物代避免重复：bigger than mine / hers / his / theirs"
+        },
+        {
+          "id": "T04-26",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "比较句替换进阶（yours/ours/hers/his）",
+          "stem": "Match each compared item with its shorter pronoun.",
+          "topLabel": "COMPARED ITEM",
+          "botLabel": "IN COMPARISON",
+          "pairs": [
+            [
+              "listener's score",
+              "than yours"
+            ],
+            [
+              "Kate & I's team",
+              "than ours"
+            ],
+            [
+              "Mom's cooking",
+              "than hers"
+            ],
+            [
+              "Dad's car",
+              "than his"
+            ]
+          ],
+          "answer": "listener's score→than yours · Kate & I's team→than ours · Mom's cooking→than hers · Dad's car→than his",
+          "audio": null,
+          "memo": "比较对象必须对等：My score is higher than yours（= your score），不能写成 than you"
+        },
+        {
+          "id": "T04-27",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "同类物品比较补全名物代",
+          "stem": "Match each comparison blank with the right pronoun.",
+          "topLabel": "COMPARISON",
+          "botLabel": "NOMINAL",
+          "pairs": [
+            [
+              "Pen vs ___ (I)",
+              "mine"
+            ],
+            [
+              "Cat vs ___ (Amy)",
+              "hers"
+            ],
+            [
+              "Car vs ___ (we)",
+              "ours"
+            ],
+            [
+              "Map vs ___ (boys)",
+              "theirs"
+            ]
+          ],
+          "answer": "Pen vs ___ (I)→mine · Cat vs ___ (Amy)→hers · Car vs ___ (we)→ours · Map vs ___ (boys)→theirs",
+          "audio": null,
+          "memo": "物与物比较，空处填名词性物主代词（mine/hers/ours/theirs）代表同类物品"
+        },
+        {
+          "id": "T04-28",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "one's own（某人自己的）固定搭配",
+          "stem": "Match each owner with the right 'own' phrase.",
+          "topLabel": "OWNER",
+          "botLabel": "OWN PHRASE",
+          "pairs": [
+            [
+              "belongs to me",
+              "my own"
+            ],
+            [
+              "belongs to Amy",
+              "her own"
+            ],
+            [
+              "belongs to us",
+              "our own"
+            ],
+            [
+              "belongs to Leo",
+              "his own"
+            ]
+          ],
+          "answer": "belongs to me→my own · belongs to Amy→her own · belongs to us→our own · belongs to Leo→his own",
+          "audio": null,
+          "memo": "own 前必须用形容词性物主代词：my own / her own / our own / his own"
+        },
+        {
+          "id": "T04-29",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "Whose 提问与名物代简洁回答",
+          "stem": "Match each 'Whose?' clue with the right short reply.",
+          "topLabel": "WHOSE CLUE",
+          "botLabel": "REPLY",
+          "pairs": [
+            [
+              "Whose? (speaker)",
+              "It's mine."
+            ],
+            [
+              "Whose? (listener)",
+              "It's yours."
+            ],
+            [
+              "Whose? (the girls)",
+              "It's theirs."
+            ],
+            [
+              "Whose? (Tom & I)",
+              "It's ours."
+            ]
+          ],
+          "answer": "Whose? (speaker)→It's mine. · Whose? (listener)→It's yours. · Whose? (the girls)→It's theirs. · Whose? (Tom & I)→It's ours.",
+          "audio": null,
+          "memo": "回答 Whose 提问时，用 It's + 名词性物主代词（mine/yours/theirs/ours）最简洁地道"
+        },
+        {
+          "id": "T04-30",
+          "type": "PAIR",
+          "tier": "B",
+          "skill": "[B] 初一物主代词四大终极压轴",
+          "stem": "Match each exam clue with the exact expression.",
+          "topLabel": "BOSS CLUE",
+          "botLabel": "EXPRESSION",
+          "pairs": [
+            [
+              "cat's food dish",
+              "its bowl"
+            ],
+            [
+              "so sweet today",
+              "It's cute."
+            ],
+            [
+              "a pal of Sue's",
+              "a friend of hers"
+            ],
+            [
+              "beats the boys'",
+              "than theirs"
+            ]
+          ],
+          "answer": "cat's food dish→its bowl · so sweet today→It's cute. · a pal of Sue's→a friend of hers · beats the boys'→than theirs",
+          "audio": null,
+          "memo": "【B 压轴】汇总四大必考：its 表所属、It's=It is、双重所有格 a friend of hers、比较级替换 than theirs"
+        }
+      ]
+    }
+  ]
+}

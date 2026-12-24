@@ -456,7 +456,20 @@
 
   /* pack selector drawer */
   .pack-sheet{z-index:55;}
-  .pack-list{display:flex;flex-direction:column;gap:8px;margin-top:8px;max-height:430px;overflow-y:auto;padding-right:4px;}
+  .pack-sheet .sheet-box{width:min(820px,92%);}
+  .pack-tabs{display:flex;gap:8px;margin:10px 0 8px;}
+  .pack-tab{padding:8px 15px;border-radius:10px;border:1px solid var(--line);background:rgba(255,255,255,.03);
+    color:var(--muted);font-size:13px;font-weight:800;cursor:pointer;font-family:inherit;
+    display:inline-flex;align-items:center;gap:7px;transition:all .15s;}
+  .pack-tab:hover{border-color:rgba(61,219,167,.45);color:var(--text);}
+  .pack-tab.on{background:rgba(61,219,167,.15);border-color:var(--mint);color:#e4fff5;}
+  .pack-tab .pt-n{padding:1px 7px;border-radius:999px;font-size:11px;background:rgba(255,255,255,.08);color:inherit;}
+  .pack-list{display:flex;flex-direction:column;gap:8px;margin-top:6px;max-height:390px;overflow-y:auto;padding-right:4px;}
+  .pack-list.topic-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;}
+  .pack-list.topic-grid .pack-card{padding:10px 12px;gap:10px;}
+  .pack-list.topic-grid .pack-card .pk-t{font-size:14px;}
+  .pack-list.topic-grid .pack-card .pk-s{font-size:10.5px;letter-spacing:.04em;}
+  .pack-list.topic-grid .pack-card .pk-b{font-size:10px;padding:3px 8px;white-space:nowrap;}
   .pack-card{display:flex;align-items:center;gap:14px;padding:12px 16px;border-radius:12px;
     border:1px solid var(--line);background:rgba(255,255,255,.03);cursor:pointer;text-align:left;
     color:var(--text);font-family:inherit;transition:border-color .15s,background .15s;}
@@ -794,6 +807,74 @@
     display:none;align-items:center;justify-content:center;z-index:6;}
   .bottle-slot.matched .m-chk{display:flex;}
   .bottle-slot.wrong{animation:shake .36s ease;filter:drop-shadow(0 0 10px rgba(235,72,60,.95));}
+
+  /* ---- SYNTAX X-RAY STATION (Topic 15: 句子成分与五大句型) ---- */
+  .xray-wrap{display:flex;flex-direction:column;gap:12px;height:100%;justify-content:center;}
+  .xray-film{position:relative;min-height:142px;border-radius:14px;padding:24px 16px 18px;
+    background:radial-gradient(ellipse at 50% 50%,rgba(26,82,99,.42) 0%,rgba(7,20,26,.96) 78%);
+    border:1.5px solid rgba(83,216,251,.36);display:flex;align-items:center;justify-content:center;
+    overflow:hidden;box-shadow:inset 0 0 26px rgba(83,216,251,.14);}
+  .xray-film::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.14;
+    background-image:linear-gradient(rgba(83,216,251,.35) 1px,transparent 1px),
+                     linear-gradient(90deg,rgba(83,216,251,.35) 1px,transparent 1px);
+    background-size:22px 22px;}
+  .xray-c{position:absolute;width:13px;height:13px;border-color:rgba(83,216,251,.72);border-style:solid;pointer-events:none;}
+  .xray-c.tl{top:8px;left:8px;border-width:2px 0 0 2px;}
+  .xray-c.tr{top:8px;right:8px;border-width:2px 2px 0 0;}
+  .xray-c.bl{bottom:8px;left:8px;border-width:0 0 2px 2px;}
+  .xray-c.br{bottom:8px;right:8px;border-width:0 2px 2px 0;}
+  .xray-beam{position:absolute;top:0;bottom:0;width:62px;left:-80px;pointer-events:none;opacity:0;z-index:6;
+    background:linear-gradient(90deg,transparent,rgba(83,216,251,.18) 30%,rgba(145,246,255,.78) 50%,rgba(83,216,251,.18) 70%,transparent);
+    filter:drop-shadow(0 0 10px rgba(83,216,251,.95));}
+  .xray-film.scanning .xray-beam{animation:xraySweep .68s cubic-bezier(.25,.7,.35,1) forwards;}
+  @keyframes xraySweep{0%{left:-70px;opacity:0}12%{opacity:1}88%{opacity:1}100%{left:calc(100% + 20px);opacity:0}}
+  .xray-raw{position:relative;z-index:2;font-size:23px;font-weight:800;line-height:1.5;text-align:center;
+    color:#effbff;text-shadow:0 0 12px rgba(83,216,251,.22);}
+  .xray-reticle{display:inline-block;padding:2px 10px;margin:0 2px;border-radius:8px;
+    background:rgba(255,255,255,.11);border:2px solid #fff;color:#fff;
+    box-shadow:0 0 14px rgba(255,255,255,.3);position:relative;}
+  .xray-reticle .xr-q{position:absolute;top:-17px;left:50%;transform:translateX(-50%);
+    font-size:9px;font-weight:900;letter-spacing:.06em;padding:1px 6px;border-radius:999px;
+    background:#fff;color:#082028;white-space:nowrap;}
+  .xray-chunks{position:relative;z-index:2;display:flex;flex-wrap:wrap;gap:8px 7px;
+    justify-content:center;align-items:flex-end;padding-top:10px;}
+  .xr-ch{display:flex;flex-direction:column;align-items:center;gap:3px;opacity:0;
+    transform:translateY(5px) scale(.96);animation:xrPop .28s ease forwards;}
+  @keyframes xrPop{to{opacity:1;transform:translateY(0) scale(1)}}
+  .xr-tag{font-size:10px;font-weight:900;padding:1px 7px;border-radius:999px;white-space:nowrap;}
+  .xr-txt{font-size:18px;font-weight:800;padding:4px 10px;border-radius:9px;border:1.5px solid;line-height:1.2;}
+  .xr-ch.r-S .xr-tag{background:rgba(83,216,251,.22);color:#9beeff;border:1px solid rgba(83,216,251,.55);}
+  .xr-ch.r-S .xr-txt{background:rgba(83,216,251,.12);border-color:rgba(83,216,251,.65);color:#eafbff;}
+  .xr-ch.r-V .xr-tag{background:rgba(255,107,107,.24);color:#ffb0b0;border:1px solid rgba(255,107,107,.55);}
+  .xr-ch.r-V .xr-txt{background:rgba(255,107,107,.12);border-color:rgba(255,107,107,.65);color:#fff0f0;}
+  .xr-ch.r-O .xr-tag,.xr-ch.r-DO .xr-tag{background:rgba(61,219,167,.22);color:#9effdd;border:1px solid rgba(61,219,167,.55);}
+  .xr-ch.r-O .xr-txt,.xr-ch.r-DO .xr-txt{background:rgba(61,219,167,.12);border-color:rgba(61,219,167,.65);color:#ecfff8;}
+  .xr-ch.r-IO .xr-tag{background:rgba(255,193,94,.24);color:#ffe0a3;border:1px solid rgba(255,193,94,.6);}
+  .xr-ch.r-IO .xr-txt{background:rgba(255,193,94,.12);border-color:rgba(255,193,94,.65);color:#fff9ec;}
+  .xr-ch.r-P .xr-tag,.xr-ch.r-OC .xr-tag{background:rgba(182,140,255,.24);color:#dfd0ff;border:1px solid rgba(182,140,255,.6);}
+  .xr-ch.r-P .xr-txt,.xr-ch.r-OC .xr-txt{background:rgba(182,140,255,.14);border-color:rgba(182,140,255,.68);color:#f7f2ff;}
+  .xr-ch.r-MOD .xr-tag{background:rgba(155,180,185,.14);color:#9eb8bc;border:1px dashed rgba(155,180,185,.45);}
+  .xr-ch.r-MOD .xr-txt{background:rgba(255,255,255,.03);border:1.5px dashed rgba(155,180,185,.42);color:#9bb5b9;font-weight:700;}
+  .xr-ch.is-focus .xr-txt{box-shadow:0 0 16px rgba(255,255,255,.35);transform:scale(1.04);}
+  .xray-opts{display:grid;gap:10px;}
+  .xray-opts.cols-4{grid-template-columns:repeat(2,1fr);}
+  .xray-opts.cols-5{grid-template-columns:repeat(5,1fr);}
+  .xray-btn{padding:12px 8px;border-radius:12px;border:1.5px solid rgba(130,224,205,.24);
+    background:rgba(255,255,255,.04);color:var(--text);cursor:pointer;font-family:inherit;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;
+    transition:transform .12s,border-color .15s,background .15s,box-shadow .15s;}
+  .xray-btn:hover:not(:disabled){border-color:#53d8fb;background:rgba(83,216,251,.12);transform:translateY(-2px);}
+  .xray-btn:active:not(:disabled){transform:scale(.97);}
+  .xray-btn .xo-m{font-size:15.5px;font-weight:900;letter-spacing:.01em;white-space:nowrap;}
+  .xray-btn .xo-s{font-size:11px;color:var(--muted);font-weight:700;}
+  .xray-btn.right{border-color:var(--mint)!important;background:rgba(61,219,167,.22)!important;
+    box-shadow:0 0 14px rgba(61,219,167,.35);color:#eafff7;}
+  .xray-btn.right .xo-s{color:#9ff7d6;}
+  .xray-btn.wrong{border-color:var(--red)!important;background:rgba(240,93,94,.22)!important;
+    animation:shake .34s ease;color:#ffe7e7;}
+  .xray-btn:disabled{cursor:default;opacity:.58;}
+  .xray-btn.right:disabled,.xray-btn.wrong:disabled{opacity:1;}
+  .feedback.xray-pos{top:auto;bottom:14px;transform:translateX(-50%);padding:8px 18px;font-size:15px;}
   .bottle-slot.wrong .label-rect{fill:#fde6e4 !important;stroke:#d63e33 !important;stroke-width:2.5 !important;}
   .pair-foot{display:flex;align-items:center;justify-content:space-between;font-size:12px;color:#9bb6bc;padding-top:2px;}
 
@@ -1173,6 +1254,10 @@
   <div class="sheet pack-sheet" id="packSheet">
     <div class="sheet-box">
       <h3>Lesson Packs · <span id="packCount">2</span></h3>
+      <div class="pack-tabs" id="packTabs">
+        <button class="pack-tab on" data-ptab="review">期末总复习 <span class="pt-n" id="ptabRevN">5</span></button>
+        <button class="pack-tab" data-ptab="topic">初一单专题 <span class="pt-n" id="ptabTopN">15</span></button>
+      </div>
       <div class="pack-list" id="packList"></div>
       <div class="pack-foot">
         <button class="btn ghost" id="packImportBtn">+ Import pack (.json)</button>
@@ -2044,7 +2129,7 @@ function allocateCaseForSeat(seat){
         picked.push(q); chosenIds.add(q.id);
       }
     }
-    const isStructPool = allQ.some(x => ['PAIR','SPOT','CHECK','ORDER'].includes(x.type));
+    const isStructPool = allQ.some(x => ['PAIR','SPOT','CHECK','ORDER','SYNTAX'].includes(x.type));
     picked = isStructPool ? orderStructuredCard(picked) : shuffle(picked);
   }
 
@@ -2341,9 +2426,22 @@ function renderHome(){
 }
 
 /* ---------------- pack cartridge switcher ---------------- */
-function openPackSheet(){
+let packTab = 'review';
+function packGroup(pk){ return pk && pk.group === 'topic' ? 'topic' : 'review'; }
+function renderPackList(){
   $('packCount').textContent = PACKS.length;
-  $('packList').innerHTML = PACKS.map((pk, idx)=>{
+  const revN = PACKS.filter(p => packGroup(p) === 'review').length;
+  const topN = PACKS.filter(p => packGroup(p) === 'topic').length;
+  if($('ptabRevN')) $('ptabRevN').textContent = revN;
+  if($('ptabTopN')) $('ptabTopN').textContent = topN;
+  if($('packTabs')){
+    $('packTabs').style.display = topN > 0 ? 'flex' : 'none';
+    [...$('packTabs').querySelectorAll('.pack-tab')].forEach(b => b.classList.toggle('on', b.dataset.ptab === packTab));
+  }
+  const listEl = $('packList');
+  listEl.classList.toggle('topic-grid', packTab === 'topic');
+  listEl.innerHTML = PACKS.map((pk, idx)=>{
+    if(topN > 0 && packGroup(pk) !== packTab) return '';
     const qCount = pk.wards.reduce((n,w)=> n + (w.q ? w.q.length : 0), 0);
     const on = idx === activePackIdx;
     return `<button class="pack-card${on ? ' on' : ''}" data-pack-idx="${idx}">
@@ -2354,6 +2452,10 @@ function openPackSheet(){
       <span class="pk-b">${on ? 'ACTIVE' : (pk.badge || qCount + ' ORDERS')}</span>
     </button>`;
   }).join('');
+}
+function openPackSheet(){
+  packTab = packGroup(activePack());
+  renderPackList();
   $('packSheet').classList.add('on');
 }
 function closePackSheet(){ $('packSheet').classList.remove('on'); }
@@ -2379,6 +2481,8 @@ $('s-packBtn').addEventListener('click', openPackSheet);
 $('packClose').addEventListener('click', closePackSheet);
 $('packSheet').addEventListener('click', e=>{
   if(e.target === $('packSheet')) return closePackSheet();
+  const tab = e.target.closest('[data-ptab]');
+  if(tab){ packTab = tab.dataset.ptab; renderPackList(); blip(620,.04,'triangle'); return; }
   const card = e.target.closest('[data-pack-idx]');
   if(card) selectPack(+card.dataset.packIdx);
 });
@@ -2526,11 +2630,16 @@ function toggleMute(){
 
 /* ---------------- run ---------------- */
 function orderStructuredCard(qs){
-  const pri = { PAIR: 0, SPOT: 1, CHECK: 2, ORDER: 3, CHOOSE: 4, DRAG: 5, TYPE: 6 };
+  const pri = { PAIR: 0, SPOT: 1, CHECK: 2, ORDER: 3, SYNTAX: 4, CHOOSE: 5, DRAG: 6, TYPE: 7 };
   const a = qs.filter(x => x.tier !== 'B');
   const b = shuffle(qs.filter(x => x.tier === 'B'));
   const groups = {};
-  a.forEach(x => { const p = pri[x.type] ?? 9; (groups[p] = groups[p] || []).push(x); });
+  a.forEach(x => {
+    const base = pri[x.type] ?? 9;
+    const sub = x.type === 'SYNTAX' ? (x.kind === 'PATTERN' ? 0.5 : 0) : 0;
+    const key = String(base + sub);
+    (groups[key] = groups[key] || []).push(x);
+  });
   const orderedA = Object.keys(groups).sort((x,y)=>+x-+y).flatMap(k => shuffle(groups[k]));
   return [...orderedA, ...b];
 }
@@ -2540,7 +2649,7 @@ function pickQuestions(seat, ward){
   const unseen = q.filter(x=> !seat.played.includes(x.id) && !deckSeen.includes(x.id));
   const fresh = unseen.length >= 6 ? unseen : q.filter(x=> !seat.played.includes(x.id));
   const hasClassic = ['TYPE','DRAG','CHOOSE'].every(t=> q.some(x=>x.type===t))
-    && !q.some(x=> ['CHECK','ORDER','PAIR','SPOT'].includes(x.type));
+    && !q.some(x=> ['CHECK','ORDER','PAIR','SPOT','SYNTAX'].includes(x.type));
   let chosen;
   if(hasClassic){
     const take = (type, n) => {
@@ -2724,6 +2833,85 @@ function renderQ(){
     renderSpotStation(q, 'workBody', 'p-stem', ()=> lock || !!paused, ok => judge(ok, true));
     if(isListen) setTimeout(()=>playClip(q.id), 260);
   }
+  if(q.type === 'SYNTAX'){
+    $('w-title').textContent = q.kind === 'PATTERN' ? 'X-RAY · 5 PATTERNS' : 'X-RAY · SENTENCE PART';
+    $('p-note').innerHTML = '';
+    renderSyntaxStation(q, 'workBody', 'p-stem', ()=> lock || !!paused, ok => judge(ok, true));
+  }
+}
+
+/* ---- SYNTAX (Topic 15: 🔬 句型 X 光切片台 — 答题前零喂饭，答完射线切片) ---- */
+const SYNTAX_PATTERN_OPTS = [
+  { val: 'SV',   main: 'S + V',           sub: '主谓' },
+  { val: 'SVO',  main: 'S + V + O',       sub: '主谓宾' },
+  { val: 'SVP',  main: 'S + V + P',       sub: '主系表' },
+  { val: 'SVOO', main: 'S + V + IO + DO', sub: '主谓双宾' },
+  { val: 'SVOC', main: 'S + V + O + OC',  sub: '主谓宾宾补' }
+];
+function sfxXraySweep(){
+  if(state.muted) return;
+  playTone(340, 0.36, 'sine', 0.055, 0, 980);
+}
+function renderSyntaxStation(q, bodyId, stemId, isBlocked, onJudge){
+  const body = $(bodyId), stemEl = $(stemId);
+  const isPat = q.kind === 'PATTERN';
+  stemEl.innerHTML = q.stem || (isPat ? 'Which sentence pattern is this?' : 'What part is in the white box?');
+  const parts = q.sentenceParts || [];
+  let rawHTML = '';
+  if(isPat){
+    rawHTML = `<div class="xray-raw">${q.rawText || parts.map(p=>p.txt).join(' ')}</div>`;
+  } else {
+    rawHTML = `<div class="xray-raw">${parts.map((p,i)=>{
+      if(p.role === 'PUNCT') return p.txt;
+      const sp = i > 0 ? ' ' : '';
+      return p.focus
+        ? `${sp}<span class="xray-reticle"><span class="xr-q">?</span>${p.txt}</span>`
+        : `${sp}${p.txt}`;
+    }).join('')}</div>`;
+  }
+  const opts = isPat ? SYNTAX_PATTERN_OPTS : shuffle((q.options || []).slice());
+  body.innerHTML = `<div class="xray-wrap">
+    <div class="xray-film" id="${bodyId}-film">
+      <span class="xray-c tl"></span><span class="xray-c tr"></span>
+      <span class="xray-c bl"></span><span class="xray-c br"></span>
+      <div class="xray-beam"></div>
+      <div id="${bodyId}-fbody">${rawHTML}</div>
+    </div>
+    <div class="xray-opts ${isPat ? 'cols-5' : 'cols-4'}" id="${bodyId}-xopts">
+      ${opts.map(o => `<button class="xray-btn" data-xval="${o.val}">
+        <span class="xo-m">${o.main}</span>
+        ${isPat && o.sub ? `<span class="xo-s">${o.sub}</span>` : ''}
+      </button>`).join('')}
+    </div>
+  </div>`;
+
+  let done = false;
+  const optsEl = $(bodyId + '-xopts');
+  optsEl.addEventListener('click', e=>{
+    const b = e.target.closest('[data-xval]');
+    if(!b || done || isBlocked()) return;
+    done = true;
+    const val = b.dataset.xval;
+    const ok = val === q.answer;
+    sfxXraySweep();
+    const film = $(bodyId + '-film');
+    const fbody = $(bodyId + '-fbody');
+    if(film){ film.classList.remove('scanning'); void film.offsetWidth; film.classList.add('scanning'); }
+    if(fbody){
+      const chunks = parts.filter(p => p.role !== 'PUNCT');
+      fbody.innerHTML = `<div class="xray-chunks">${chunks.map((p, i)=>`
+        <div class="xr-ch r-${p.role}${p.focus ? ' is-focus' : ''}" style="animation-delay:${(0.08 + i*0.07).toFixed(2)}s">
+          <span class="xr-tag">${p.label}</span>
+          <span class="xr-txt">${p.txt}</span>
+        </div>`).join('')}</div>`;
+    }
+    [...optsEl.querySelectorAll('.xray-btn')].forEach(btn=>{
+      btn.disabled = true;
+      if(btn.dataset.xval === q.answer) btn.classList.add('right');
+      else if(btn === b && !ok) btn.classList.add('wrong');
+    });
+    onJudge(ok);
+  });
 }
 
 /* ---- PAIR (药瓶配对：双层木质药架 + 竖立高挑玻璃药瓶) ---- */
@@ -3246,7 +3434,7 @@ function judge(ok, alreadyPainted){
     run.log.push(true);
     paintStreak('p-streak', run.streak);
     showVerdict('p-verdict', true);
-    fb.className = 'feedback good on';
+    fb.className = 'feedback good on' + (q.type === 'SYNTAX' ? ' xray-pos' : '');
     let extra = '';
     if(run.streak % 3 === 0){
       if(run.bonus < 6){ run.bonus += 3; run.left += 3; extra = '<small>+3s · three in a row</small>'; }
@@ -3262,7 +3450,7 @@ function judge(ok, alreadyPainted){
     setTimeout(()=>$('docImg').classList.remove('nod'), 500);
     sfxGood(run.streak);
     paintClock();
-    setTimeout(nextQ, 620);
+    setTimeout(nextQ, q.type === 'SYNTAX' ? 1450 : 620);
   } else {
     run.streak = 0;
     paintStreak('p-streak', 0);
@@ -3299,7 +3487,7 @@ function judge(ok, alreadyPainted){
     sfxBad();
     run.seat.hearts = Math.max(0, (run.seat.hearts == null ? 3 : run.seat.hearts) - 1);
     paintHearts(run.seat);
-    fb.className = 'feedback bad on';
+    fb.className = 'feedback bad on' + (q.type === 'SYNTAX' ? ' xray-pos' : '');
     fb.innerHTML = `Not quite<small>${right}</small>`;
     if(run.seat.hearts <= 0){                 // 三条命用完：本座位清零，直接进急诊
       clearInterval(tick);
@@ -3917,7 +4105,7 @@ function sStart(i, reuse){
   const ward = DATA.wards.find(x=>x.id === cfg.id);
   if(!ward){ sToast('Ward data missing.'); return; }
 
-  const isStructured = ward.q.some(x => ['PAIR','SPOT','CHECK','ORDER'].includes(x.type));
+  const isStructured = ward.q.some(x => ['PAIR','SPOT','CHECK','ORDER','SYNTAX'].includes(x.type));
   if(!reuse || !sSets[cfg.id] || !sSets[cfg.id].length){
     const takeN = Math.min(cfg.n, ward.q.length);
     const base = isStructured ? ward.q.slice(0, takeN) : sShuf(ward.q).slice(0, takeN);
@@ -3990,6 +4178,10 @@ function sAsk(){
     $('sp-wtitle').textContent = 'FIND THE MISTAKE';
     $('sp-note').innerHTML = 'Step 1: Tap the wrong word on the chart.<br>Step 2: Stick the right word over it!';
     renderSpotStation(q, 'sp-body', 'sp-stem', ()=> S.judged || !!paused, ok => sJudge(ok));
+  } else if(q.type === 'SYNTAX'){
+    $('sp-wtitle').textContent = q.kind === 'PATTERN' ? 'X-RAY · 5 PATTERNS' : 'X-RAY · SENTENCE PART';
+    $('sp-note').innerHTML = '';
+    renderSyntaxStation(q, 'sp-body', 'sp-stem', ()=> S.judged || !!paused, ok => sJudge(ok));
   } else {
     $('sp-wtitle').textContent = 'CHOOSE ONE';
     $('sp-note').innerHTML = q.audio ? 'Listen, then pick the right answer.' : 'Pick the right answer.';
@@ -4163,13 +4355,13 @@ function sJudge(ok, note){
     sfxGood(S.elites);
     if(S.elites % 3 === 0 && S.hearts < 3){
       S.hearts++; sHearts();
-      fb.className = 'feedback good on';
+      fb.className = 'feedback good on' + (S.cur.type === 'SYNTAX' ? ' xray-pos' : '');
       fb.innerHTML = 'Correct<small>+1 ❤ · three in a row</small>';
     } else {
-      fb.className = 'feedback good on';
+      fb.className = 'feedback good on' + (S.cur.type === 'SYNTAX' ? ' xray-pos' : '');
       fb.innerHTML = 'Correct';
     }
-    S.nextT = setTimeout(sNext, 720);
+    S.nextT = setTimeout(sNext, S.cur.type === 'SYNTAX' ? 1450 : 720);
   } else {
     S.elites = 0;
     paintStreak('sp-streak', 0);

@@ -1,0 +1,940 @@
+{
+  "id": "g7-t01",
+  "group": "topic",
+  "mechanic": "PAIR",
+  "title": "T01 · 名词复数与量词",
+  "subtitle": "初一专题 01 · 药瓶配对专场 · 30 题 (每卡 5A+1B)",
+  "badge": "🧪 PAIR",
+  "wards": [
+    {
+      "id": "W1",
+      "name": "PLURAL RULES",
+      "q": [
+        {
+          "id": "T01-01",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "四大常见复数变化规则",
+          "stem": "Match each plural rule with the right noun.",
+          "topLabel": "PLURAL RULE",
+          "botLabel": "NOUN",
+          "pairs": [
+            [
+              "+ s (-o)",
+              "photo"
+            ],
+            [
+              "+ es (-o)",
+              "potato"
+            ],
+            [
+              "y → ies",
+              "country"
+            ],
+            [
+              "f / fe → ves",
+              "shelf"
+            ]
+          ],
+          "answer": "+ s (-o)→photo · + es (-o)→potato · y → ies→country · f / fe → ves→shelf",
+          "audio": null,
+          "memo": "photo 无生命加 s；potato 有生命加 es；country 辅音+y 改 ies；shelf 改 f 为 ves"
+        },
+        {
+          "id": "T01-02",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "-y 与 -o 结尾复数辨析",
+          "stem": "Match each plural rule with the right noun.",
+          "topLabel": "PLURAL RULE",
+          "botLabel": "NOUN",
+          "pairs": [
+            [
+              "vowel + y → +s",
+              "monkey"
+            ],
+            [
+              "cons. + y → -ies",
+              "library"
+            ],
+            [
+              "+ s (music -o)",
+              "piano"
+            ],
+            [
+              "+ es (living -o)",
+              "hero"
+            ]
+          ],
+          "answer": "vowel + y → +s→monkey · cons. + y → -ies→library · + s (music -o)→piano · + es (living -o)→hero",
+          "audio": null,
+          "memo": "monkey 元音+y 直接加 s；library 辅音+y 改 ies；piano 加 s；hero（英雄）有生命加 es"
+        },
+        {
+          "id": "T01-03",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "ch/x 结尾与 f 结尾陷阱",
+          "stem": "Match each plural rule with the right noun.",
+          "topLabel": "PLURAL RULE",
+          "botLabel": "NOUN",
+          "pairs": [
+            [
+              "+ es (-ch)",
+              "watch"
+            ],
+            [
+              "+ es (-s)",
+              "class"
+            ],
+            [
+              "f → ves",
+              "wolf"
+            ],
+            [
+              "+ s (keep f)",
+              "roof"
+            ]
+          ],
+          "answer": "+ es (-ch)→watch · + es (-s)→class · f → ves→wolf · + s (keep f)→roof",
+          "audio": null,
+          "memo": "watch/class 以 ch/s 结尾加 es；wolf 变 wolves；roof（屋顶）直接加 s 为 roofs"
+        },
+        {
+          "id": "T01-04",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "高频名词复数四类变化",
+          "stem": "Match each plural rule with the right noun.",
+          "topLabel": "PLURAL RULE",
+          "botLabel": "NOUN",
+          "pairs": [
+            [
+              "+ s",
+              "radio"
+            ],
+            [
+              "+ es",
+              "bus"
+            ],
+            [
+              "y → ies",
+              "story"
+            ],
+            [
+              "fe → ves",
+              "wife"
+            ]
+          ],
+          "answer": "+ s→radio · + es→bus · y → ies→story · fe → ves→wife",
+          "audio": null,
+          "memo": "radio→radios；bus→buses；story→stories；wife→wives"
+        },
+        {
+          "id": "T01-05",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "元音+y、辅音+y 与食果 -o",
+          "stem": "Match each plural rule with the right noun.",
+          "topLabel": "PLURAL RULE",
+          "botLabel": "NOUN",
+          "pairs": [
+            [
+              "vowel + y → +s",
+              "holiday"
+            ],
+            [
+              "cons. + y → -ies",
+              "factory"
+            ],
+            [
+              "+ es (-sh)",
+              "dish"
+            ],
+            [
+              "+ es (-o food)",
+              "mango"
+            ]
+          ],
+          "answer": "vowel + y → +s→holiday · cons. + y → -ies→factory · + es (-sh)→dish · + es (-o food)→mango",
+          "audio": null,
+          "memo": "holiday→holidays；factory→factories；dish→dishes；mango→mangoes"
+        },
+        {
+          "id": "T01-06",
+          "type": "PAIR",
+          "tier": "B",
+          "skill": "[B] 易错 -fe/-o/单复同形综合陷阱",
+          "stem": "Match each tricky plural rule with the right noun.",
+          "topLabel": "BOSS RULE",
+          "botLabel": "NOUN",
+          "pairs": [
+            [
+              "+ s (keep fe)",
+              "giraffe"
+            ],
+            [
+              "+ es (-o)",
+              "tomato"
+            ],
+            [
+              "f → ves",
+              "thief"
+            ],
+            [
+              "same sing./pl.",
+              "sheep"
+            ]
+          ],
+          "answer": "+ s (keep fe)→giraffe · + es (-o)→tomato · f → ves→thief · same sing./pl.→sheep",
+          "audio": null,
+          "memo": "【B 压轴】giraffe 直接加 s（giraffes）；tomato→tomatoes；thief→thieves；sheep 单复同形"
+        }
+      ]
+    },
+    {
+      "id": "W2",
+      "name": "IRREGULAR WARD",
+      "q": [
+        {
+          "id": "T01-07",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "不规则复数四大变形模式",
+          "stem": "Match each irregular pattern with the right noun.",
+          "topLabel": "PATTERN",
+          "botLabel": "SINGULAR",
+          "pairs": [
+            [
+              "oo → ee",
+              "foot"
+            ],
+            [
+              "a → e",
+              "policeman"
+            ],
+            [
+              "+ ren",
+              "child"
+            ],
+            [
+              "no change",
+              "fish"
+            ]
+          ],
+          "answer": "oo → ee→foot · a → e→policeman · + ren→child · no change→fish",
+          "audio": null,
+          "memo": "foot→feet；policeman→policemen；child→children；fish 表条数时单复同形"
+        },
+        {
+          "id": "T01-08",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "按含义速配高频不规则复数",
+          "stem": "Match each clue with the right irregular plural.",
+          "topLabel": "CLUE",
+          "botLabel": "PLURAL",
+          "pairs": [
+            [
+              "for chewing food",
+              "teeth"
+            ],
+            [
+              "walk on two...",
+              "feet"
+            ],
+            [
+              "small rodents",
+              "mice"
+            ],
+            [
+              "young kids",
+              "children"
+            ]
+          ],
+          "answer": "for chewing food→teeth · walk on two...→feet · small rodents→mice · young kids→children",
+          "audio": null,
+          "memo": "tooth→teeth；foot→feet；mouse→mice；child→children，四大必背不规则复数"
+        },
+        {
+          "id": "T01-09",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "单复同形与不规则复数对比",
+          "stem": "Match each rule with the right noun.",
+          "topLabel": "PLURAL RULE",
+          "botLabel": "NOUN",
+          "pairs": [
+            [
+              "same sing./pl.",
+              "Chinese"
+            ],
+            [
+              "oo → ee",
+              "goose"
+            ],
+            [
+              "a → e",
+              "postman"
+            ],
+            [
+              "f → ves",
+              "leaf"
+            ]
+          ],
+          "answer": "same sing./pl.→Chinese · oo → ee→goose · a → e→postman · f → ves→leaf",
+          "audio": null,
+          "memo": "Chinese 单复同形；goose→geese；postman→postmen；leaf→leaves"
+        },
+        {
+          "id": "T01-10",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "国籍复数口诀（中日不变英法变）",
+          "stem": "Match each nationality or pair rule with the noun.",
+          "topLabel": "RULE",
+          "botLabel": "NOUN",
+          "pairs": [
+            [
+              "same sing./pl.",
+              "Japanese"
+            ],
+            [
+              "a → e",
+              "Frenchman"
+            ],
+            [
+              "+ s (trap!)",
+              "German"
+            ],
+            [
+              "always plural",
+              "trousers"
+            ]
+          ],
+          "answer": "same sing./pl.→Japanese · a → e→Frenchman · + s (trap!)→German · always plural→trousers",
+          "audio": null,
+          "memo": "中日不变 Japanese；英法变 Frenchmen；其余 s 加后面 → Germans（绝不是 Germen）；trousers 常用复数"
+        },
+        {
+          "id": "T01-11",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "成双复数、形复实单与单复同形",
+          "stem": "Match each noun category with the right word.",
+          "topLabel": "CATEGORY",
+          "botLabel": "NOUN",
+          "pairs": [
+            [
+              "pair tool (pl.)",
+              "scissors"
+            ],
+            [
+              "looks pl. / unc.",
+              "news"
+            ],
+            [
+              "same sing./pl.",
+              "deer"
+            ],
+            [
+              "irregular pl.",
+              "women"
+            ]
+          ],
+          "answer": "pair tool (pl.)→scissors · looks pl. / unc.→news · same sing./pl.→deer · irregular pl.→women",
+          "audio": null,
+          "memo": "scissors（剪刀）成双用复数；news 看似复数实为不可数；deer 单复同形；woman→women"
+        },
+        {
+          "id": "T01-12",
+          "type": "PAIR",
+          "tier": "B",
+          "skill": "[B] man/woman 作定语前后双复数",
+          "stem": "Match each group meaning with the exact plural form.",
+          "topLabel": "MEANING",
+          "botLabel": "PLURAL FORM",
+          "pairs": [
+            [
+              "2 lady medics",
+              "women doctors"
+            ],
+            [
+              "2 male tutors",
+              "men teachers"
+            ],
+            [
+              "2 young scholars",
+              "boy students"
+            ],
+            [
+              "2 from Berlin",
+              "Germans"
+            ]
+          ],
+          "answer": "2 lady medics→women doctors · 2 male tutors→men teachers · 2 young scholars→boy students · 2 from Berlin→Germans",
+          "audio": null,
+          "memo": "【B 压轴】man/woman 作定语前后双复数（women doctors / men teachers）；普通名词作定语只变后词（boy students）；German→Germans"
+        }
+      ]
+    },
+    {
+      "id": "W3",
+      "name": "COUNTABLE DESK",
+      "q": [
+        {
+          "id": "T01-13",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "可数/不可数/成双复数/单复同形",
+          "stem": "Match each grammar type with the right noun.",
+          "topLabel": "NOUN TYPE",
+          "botLabel": "WORD",
+          "pairs": [
+            [
+              "countable (pl.)",
+              "pears"
+            ],
+            [
+              "uncountable",
+              "bread"
+            ],
+            [
+              "always plural",
+              "shorts"
+            ],
+            [
+              "same sing./pl.",
+              "sheep"
+            ]
+          ],
+          "answer": "countable (pl.)→pears · uncountable→bread · always plural→shorts · same sing./pl.→sheep",
+          "audio": null,
+          "memo": "pears 可数复数；bread 不可数；shorts 成双复数；sheep 单复同形"
+        },
+        {
+          "id": "T01-14",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "高频易错不可数名词 vs 可数名词",
+          "stem": "Match each grammar label with the right noun.",
+          "topLabel": "GRAMMAR TYPE",
+          "botLabel": "NOUN",
+          "pairs": [
+            [
+              "uncountable",
+              "advice"
+            ],
+            [
+              "countable (sg.)",
+              "idea"
+            ],
+            [
+              "always plural",
+              "jeans"
+            ],
+            [
+              "irregular pl.",
+              "people"
+            ]
+          ],
+          "answer": "uncountable→advice · countable (sg.)→idea · always plural→jeans · irregular pl.→people",
+          "audio": null,
+          "memo": "advice（建议）不可数，不能加 a/s；idea 可数；jeans 成双复数；people 集体复数"
+        },
+        {
+          "id": "T01-15",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "饮食与餐具可数性分类",
+          "stem": "Match each rule with the right food or item.",
+          "topLabel": "RULE",
+          "botLabel": "ITEM",
+          "pairs": [
+            [
+              "takes 'an'",
+              "egg"
+            ],
+            [
+              "uncountable",
+              "milk"
+            ],
+            [
+              "pair item (pl.)",
+              "chopsticks"
+            ],
+            [
+              "irregular pl.",
+              "geese"
+            ]
+          ],
+          "answer": "takes 'an'→egg · uncountable→milk · pair item (pl.)→chopsticks · irregular pl.→geese",
+          "audio": null,
+          "memo": "egg 可数且元音开头用 an；milk 不可数；chopsticks（筷子）成双用复数；goose→geese"
+        },
+        {
+          "id": "T01-16",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "信息类不可数 vs 可数对比",
+          "stem": "Match each noun type with the right word.",
+          "topLabel": "NOUN TYPE",
+          "botLabel": "WORD",
+          "pairs": [
+            [
+              "uncountable",
+              "information"
+            ],
+            [
+              "countable (sg.)",
+              "message"
+            ],
+            [
+              "always plural",
+              "gloves"
+            ],
+            [
+              "same sing./pl.",
+              "fish"
+            ]
+          ],
+          "answer": "uncountable→information · countable (sg.)→message · always plural→gloves · same sing./pl.→fish",
+          "audio": null,
+          "memo": "information 不可数，message 可数；gloves 成双常用复数；fish 表条数单复同形"
+        },
+        {
+          "id": "T01-17",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "名词类别与 be 动词单复数一致",
+          "stem": "Match each verb rule with the right subject noun.",
+          "topLabel": "VERB RULE",
+          "botLabel": "SUBJECT",
+          "pairs": [
+            [
+              "is (uncountable)",
+              "homework"
+            ],
+            [
+              "are (pair item)",
+              "glasses"
+            ],
+            [
+              "is (looks pl.)",
+              "maths"
+            ],
+            [
+              "are (irr. pl.)",
+              "children"
+            ]
+          ],
+          "answer": "is (uncountable)→homework · are (pair item)→glasses · is (looks pl.)→maths · are (irr. pl.)→children",
+          "audio": null,
+          "memo": "homework 不可数用 is；glasses 眼镜复数用 are；maths 学科形复实单用 is；children 复数用 are"
+        },
+        {
+          "id": "T01-18",
+          "type": "PAIR",
+          "tier": "B",
+          "skill": "[B] 一词双性：可数与不可数词义巨变",
+          "stem": "Match each meaning with the exact noun phrase.",
+          "topLabel": "MEANING",
+          "botLabel": "EXPRESSION",
+          "pairs": [
+            [
+              "empty space",
+              "little room"
+            ],
+            [
+              "window material",
+              "some glass"
+            ],
+            [
+              "for weak eyes",
+              "a pair of glasses"
+            ],
+            [
+              "meat for soup",
+              "some chicken"
+            ]
+          ],
+          "answer": "empty space→little room · window material→some glass · for weak eyes→a pair of glasses · meat for soup→some chicken",
+          "audio": null,
+          "memo": "【B 压轴】room 作「空间」不可数；glass 作「玻璃」不可数，glasses 为「眼镜」；chicken 作「鸡肉」不可数"
+        }
+      ]
+    },
+    {
+      "id": "W4",
+      "name": "QUANTIFIER LAB",
+      "q": [
+        {
+          "id": "T01-19",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "食物与饮品常用量词搭配",
+          "stem": "Match each quantifier bottle with the right noun.",
+          "topLabel": "QUANTIFIER",
+          "botLabel": "NOUN",
+          "pairs": [
+            [
+              "a loaf of",
+              "bread"
+            ],
+            [
+              "a bowl of",
+              "rice"
+            ],
+            [
+              "a glass of",
+              "juice"
+            ],
+            [
+              "a box of",
+              "chocolates"
+            ]
+          ],
+          "answer": "a loaf of→bread · a bowl of→rice · a glass of→juice · a box of→chocolates",
+          "audio": null,
+          "memo": "一条面包 a loaf of bread；一碗米饭 a bowl of rice；一杯果汁 a glass of juice；一盒巧克力 a box of chocolates"
+        },
+        {
+          "id": "T01-20",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "抽象/肉类/衣物专属量词",
+          "stem": "Match each quantifier bottle with the right noun.",
+          "topLabel": "QUANTIFIER",
+          "botLabel": "NOUN",
+          "pairs": [
+            [
+              "a piece of",
+              "advice"
+            ],
+            [
+              "a pair of",
+              "jeans"
+            ],
+            [
+              "a cup of",
+              "coffee"
+            ],
+            [
+              "a kilo of",
+              "beef"
+            ]
+          ],
+          "answer": "a piece of→advice · a pair of→jeans · a cup of→coffee · a kilo of→beef",
+          "audio": null,
+          "memo": "一条建议 a piece of advice；一条牛仔裤 a pair of jeans；一杯咖啡 a cup of coffee；一公斤牛肉 a kilo of beef"
+        },
+        {
+          "id": "T01-21",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "日常高频量词固定搭配",
+          "stem": "Match each quantifier bottle with the right noun.",
+          "topLabel": "QUANTIFIER",
+          "botLabel": "NOUN",
+          "pairs": [
+            [
+              "a bottle of",
+              "cola"
+            ],
+            [
+              "a bowl of",
+              "noodles"
+            ],
+            [
+              "a pair of",
+              "scissors"
+            ],
+            [
+              "a piece of",
+              "news"
+            ]
+          ],
+          "answer": "a bottle of→cola · a bowl of→noodles · a pair of→scissors · a piece of→news",
+          "audio": null,
+          "memo": "一瓶可乐 a bottle of cola；一碗面 a bowl of noodles；一把剪刀 a pair of scissors；一则消息 a piece of news"
+        },
+        {
+          "id": "T01-22",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "复数量词变形与不可数名词搭配",
+          "stem": "Match each plural quantifier with the right noun.",
+          "topLabel": "PLURAL QUANT.",
+          "botLabel": "NOUN",
+          "pairs": [
+            [
+              "two loaves of",
+              "bread"
+            ],
+            [
+              "three glasses of",
+              "milk"
+            ],
+            [
+              "four boxes of",
+              "crayons"
+            ],
+            [
+              "five pieces of",
+              "chalk"
+            ]
+          ],
+          "answer": "two loaves of→bread · three glasses of→milk · four boxes of→crayons · five pieces of→chalk",
+          "audio": null,
+          "memo": "量词变复数：loaves / glasses / boxes / pieces；不可数名词 bread / milk / chalk 绝不加 s"
+        },
+        {
+          "id": "T01-23",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "复数量词搭配进阶（肉/汤/靴/茶）",
+          "stem": "Match each plural quantifier with the right noun.",
+          "topLabel": "PLURAL QUANT.",
+          "botLabel": "NOUN",
+          "pairs": [
+            [
+              "two pairs of",
+              "boots"
+            ],
+            [
+              "three cups of",
+              "hot tea"
+            ],
+            [
+              "two kilos of",
+              "pork"
+            ],
+            [
+              "three bowls of",
+              "soup"
+            ]
+          ],
+          "answer": "two pairs of→boots · three cups of→hot tea · two kilos of→pork · three bowls of→soup",
+          "audio": null,
+          "memo": "kilo 复数直接加 s（kilos），不可数名词 tea / pork / soup 不变复数"
+        },
+        {
+          "id": "T01-24",
+          "type": "PAIR",
+          "tier": "B",
+          "skill": "[B] 量词短语作主语看量词单复数",
+          "stem": "Match each quantifier subject with the right verb.",
+          "topLabel": "SUBJECT",
+          "botLabel": "PREDICATE",
+          "pairs": [
+            [
+              "A piece of news",
+              "is surprising."
+            ],
+            [
+              "Two pairs of pants",
+              "are too short."
+            ],
+            [
+              "A cup of coffee",
+              "smells great."
+            ],
+            [
+              "Two boxes of cups",
+              "were broken."
+            ]
+          ],
+          "answer": "A piece of news→is surprising. · Two pairs of pants→are too short. · A cup of coffee→smells great. · Two boxes of cups→were broken.",
+          "audio": null,
+          "memo": "【B 压轴】量词短语作主语，谓语单复数由量词决定：a piece / a cup 用单数，two pairs / two boxes 用复数"
+        }
+      ]
+    },
+    {
+      "id": "W5",
+      "name": "HOW MANY & FEW",
+      "q": [
+        {
+          "id": "T01-25",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "how many vs how much 四类提问",
+          "stem": "Match each question frame with the right ending.",
+          "topLabel": "QUESTION",
+          "botLabel": "ENDING",
+          "pairs": [
+            [
+              "How many (reg.)",
+              "strawberries"
+            ],
+            [
+              "How much (unc.)",
+              "sugar"
+            ],
+            [
+              "How much (price)",
+              "is this coat?"
+            ],
+            [
+              "How many (irr.)",
+              "children"
+            ]
+          ],
+          "answer": "How many (reg.)→strawberries · How much (unc.)→sugar · How much (price)→is this coat? · How many (irr.)→children",
+          "audio": null,
+          "memo": "how many 接可数复数（strawberries / children）；how much 接不可数名词（sugar）或问价格"
+        },
+        {
+          "id": "T01-26",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "a few / few / a little / little 四兄弟",
+          "stem": "Match each meaning with the right quantifier phrase.",
+          "topLabel": "MEANING",
+          "botLabel": "PHRASE",
+          "pairs": [
+            [
+              "some (countable)",
+              "a few friends"
+            ],
+            [
+              "almost none (c.)",
+              "few mistakes"
+            ],
+            [
+              "some (unc.)",
+              "a little time"
+            ],
+            [
+              "almost none (unc.)",
+              "little money"
+            ]
+          ],
+          "answer": "some (countable)→a few friends · almost none (c.)→few mistakes · some (unc.)→a little time · almost none (unc.)→little money",
+          "audio": null,
+          "memo": "有 a 表肯定「有一点」，无 a 表否定「几乎没有」；few 修饰可数复数，little 修饰不可数名词"
+        },
+        {
+          "id": "T01-27",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "肯定与否定数量短语速配",
+          "stem": "Match each polarity & type with the right phrase.",
+          "topLabel": "POLARITY / TYPE",
+          "botLabel": "PHRASE",
+          "pairs": [
+            [
+              "(+) some count.",
+              "a few eggs"
+            ],
+            [
+              "(-) almost 0 (c.)",
+              "few students"
+            ],
+            [
+              "(+) some uncount.",
+              "a little milk"
+            ],
+            [
+              "(-) almost 0 (u.)",
+              "little water"
+            ]
+          ],
+          "answer": "(+) some count.→a few eggs · (-) almost 0 (c.)→few students · (+) some uncount.→a little milk · (-) almost 0 (u.)→little water",
+          "audio": null,
+          "memo": "a few + 可数复数（一些）；few + 可数复数（几乎没有）；a little + 不可数（一点）；little + 不可数（几乎没有）"
+        },
+        {
+          "id": "T01-28",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "some / any / many / much 句式配对",
+          "stem": "Match each sentence context with the right phrase.",
+          "topLabel": "CONTEXT",
+          "botLabel": "PHRASE",
+          "pairs": [
+            [
+              "affirmative (+)",
+              "some juice"
+            ],
+            [
+              "question (?)",
+              "any ideas?"
+            ],
+            [
+              "neg. countable",
+              "not many books"
+            ],
+            [
+              "neg. uncountable",
+              "not much rice"
+            ]
+          ],
+          "answer": "affirmative (+)→some juice · question (?)→any ideas? · neg. countable→not many books · neg. uncountable→not much rice",
+          "audio": null,
+          "memo": "肯定句多用 some；疑问句用 any；many 修饰可数复数，much 修饰不可数名词"
+        },
+        {
+          "id": "T01-29",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "数量提问与少量表达情景配对",
+          "stem": "Match each context clue with the right quantifier.",
+          "topLabel": "CONTEXT CLUE",
+          "botLabel": "QUANTIFIER",
+          "pairs": [
+            [
+              "ask exact count",
+              "How many"
+            ],
+            [
+              "ask item price",
+              "How much"
+            ],
+            [
+              "(+) a bit of tea",
+              "a little"
+            ],
+            [
+              "(+) 2 or 3 pens",
+              "a few"
+            ]
+          ],
+          "answer": "ask exact count→How many · ask item price→How much · (+) a bit of tea→a little · (+) 2 or 3 pens→a few",
+          "audio": null,
+          "memo": "问数量用 How many，问价格用 How much；一点茶（不可数）用 a little，几支笔（可数）用 a few"
+        },
+        {
+          "id": "T01-30",
+          "type": "PAIR",
+          "tier": "B",
+          "skill": "[B] 初一名词复数与不可数终极压轴",
+          "stem": "Match each exam trap rule with the right noun.",
+          "topLabel": "EXAM TRAP",
+          "botLabel": "NOUN",
+          "pairs": [
+            [
+              "both words → pl.",
+              "men drivers"
+            ],
+            [
+              "unc. (never -s)",
+              "furniture"
+            ],
+            [
+              "looks pl. → sg.",
+              "physics"
+            ],
+            [
+              "same sing. & pl.",
+              "deer"
+            ]
+          ],
+          "answer": "both words → pl.→men drivers · unc. (never -s)→furniture · looks pl. → sg.→physics · same sing. & pl.→deer",
+          "audio": null,
+          "memo": "【B 压轴】man 作定语双变复数 men drivers；furniture 不可数绝不加 s；physics 学科作单数；deer 单复同形"
+        }
+      ]
+    }
+  ]
+}

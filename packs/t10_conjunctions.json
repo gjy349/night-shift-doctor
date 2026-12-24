@@ -1,0 +1,430 @@
+{
+  "id": "g7-t10",
+  "group": "topic",
+  "mechanic": "CHECK",
+  "title": "T10 · 并列与因果连词",
+  "subtitle": "初一专题 10 · 审方盖章专场 · 30 题 (每卡 5A+1B)",
+  "badge": "🩺 CHECK",
+  "wards": [
+    {
+      "id": "W1",
+      "name": "AND & OR BASICS",
+      "q": [
+        {
+          "id": "T10-01",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "肯定句并列用 and",
+          "stem": "My sister likes drawing ＿＿＿ playing the piano after school.",
+          "shown": "and",
+          "isCorrect": true,
+          "answer": "and",
+          "options": "but / so",
+          "audio": null,
+          "memo": "肯定句中连接两个并列爱好用 and，完全正确盖 PASS"
+        },
+        {
+          "id": "T10-02",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "选择疑问句用 or",
+          "stem": "Would you like hot tea ＿＿＿ cold orange juice?",
+          "shown": "so",
+          "isCorrect": false,
+          "answer": "or",
+          "options": "or / because / but",
+          "audio": null,
+          "memo": "选择疑问句表示「还是」，连接两个供选择的项必须用 or"
+        },
+        {
+          "id": "T10-03",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "否定句并列 and 变 or",
+          "stem": "I don't have a brother ＿＿＿ a sister; I am an only child.",
+          "shown": "or",
+          "isCorrect": true,
+          "answer": "or",
+          "options": "and / so",
+          "audio": null,
+          "memo": "否定句 don't have 中连接并列宾语，and 必须改为 or，写对了盖 PASS"
+        },
+        {
+          "id": "T10-04",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "can't 否定句并列用 or",
+          "stem": "My little cousin can't read ＿＿＿ write yet because he is only three.",
+          "shown": "and",
+          "isCorrect": false,
+          "answer": "or",
+          "options": "but / or / so",
+          "audio": null,
+          "memo": "can't 是否定句，并列动词「既不会读也不会写」必须把 and 改成 or"
+        },
+        {
+          "id": "T10-05",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "no 否定句并列用 or",
+          "stem": "There is no bread ＿＿＿ milk left in the fridge today.",
+          "shown": "and",
+          "isCorrect": false,
+          "answer": "or",
+          "options": "so / because / or",
+          "audio": null,
+          "memo": "no 引导否定含义，连接两个并列名词 bread 和 milk 要用 or"
+        },
+        {
+          "id": "T10-06",
+          "type": "CHECK",
+          "tier": "B",
+          "skill": "[B] never 否定句并列用 or",
+          "stem": "She never eats hamburgers ＿＿＿ drinks sweet cola at night.",
+          "shown": "or",
+          "isCorrect": true,
+          "answer": "or",
+          "options": "and / so",
+          "audio": null,
+          "memo": "【B 压轴】never 自带否定意义，连接两个并列动作同样要用 or，盖 PASS"
+        }
+      ]
+    },
+    {
+      "id": "W2",
+      "name": "BUT & CONTRAST",
+      "q": [
+        {
+          "id": "T10-07",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "语义转折用 but",
+          "stem": "The math problem looks easy, ＿＿＿ nobody in our group can solve it.",
+          "shown": "so",
+          "isCorrect": false,
+          "answer": "but",
+          "options": "but / because / or",
+          "audio": null,
+          "memo": "「看起来简单」与「没人能解出」是明显转折关系，不能用 so，改用 but"
+        },
+        {
+          "id": "T10-08",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "but 表达前后反差",
+          "stem": "Tom is small, ＿＿＿ he can run faster than anyone else in class.",
+          "shown": "but",
+          "isCorrect": true,
+          "answer": "but",
+          "options": "so / because",
+          "audio": null,
+          "memo": "个子小但跑得最快，转折关系用 but 盖 PASS"
+        },
+        {
+          "id": "T10-09",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "努力却未成功用 but",
+          "stem": "I looked everywhere for my watch, ＿＿＿ I still couldn't find it.",
+          "shown": "so",
+          "isCorrect": false,
+          "answer": "but",
+          "options": "because / but / or",
+          "audio": null,
+          "memo": "到处找了「但是」还是没找到，转折用 but"
+        },
+        {
+          "id": "T10-10",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "优缺点转折用 but",
+          "stem": "The coat is very warm, ＿＿＿ its price is too high for me.",
+          "shown": "but",
+          "isCorrect": true,
+          "answer": "but",
+          "options": "so / because",
+          "audio": null,
+          "memo": "很暖和但是价格太高，转折用 but 完全正确盖 PASS"
+        },
+        {
+          "id": "T10-11",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "能力对比转折用 but",
+          "stem": "He speaks English very well, ＿＿＿ he knows very little French.",
+          "shown": "but",
+          "isCorrect": true,
+          "answer": "but",
+          "options": "so / because",
+          "audio": null,
+          "memo": "英语流利而法语懂得极少，对比转折用 but 盖 PASS"
+        },
+        {
+          "id": "T10-12",
+          "type": "CHECK",
+          "tier": "B",
+          "skill": "[B] although 与 but 不可连用",
+          "stem": "Although Grandpa is over seventy, ＿＿＿ every morning.",
+          "shown": "but he jogs",
+          "isCorrect": false,
+          "answer": "he jogs",
+          "options": "so he jogs / or he jogs / he jogs",
+          "audio": null,
+          "memo": "【B 压轴】中文说「虽然……但是……」，但英语中 although 和 but 绝不能同时出现，去掉 but"
+        }
+      ]
+    },
+    {
+      "id": "W3",
+      "name": "BECAUSE & SO",
+      "q": [
+        {
+          "id": "T10-13",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "Why 问句必用 Because 回答",
+          "stem": "—Why are you so happy today? —＿＿＿ I got full marks in English.",
+          "shown": "Because",
+          "isCorrect": true,
+          "answer": "Because",
+          "options": "So / But",
+          "audio": null,
+          "memo": "Why 提问原因，答句直接用 Because 引导，盖 PASS"
+        },
+        {
+          "id": "T10-14",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "前因后果用 so",
+          "stem": "It was raining hard outside, ＿＿＿ we took a taxi to the station.",
+          "shown": "because",
+          "isCorrect": false,
+          "answer": "so",
+          "options": "so / but / or",
+          "audio": null,
+          "memo": "下雨是原因，打车是结果；前因后果必须用 so（因此）"
+        },
+        {
+          "id": "T10-15",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "前果后因用 because",
+          "stem": "Lily stayed in bed all day ＿＿＿ she had a bad cold.",
+          "shown": "because",
+          "isCorrect": true,
+          "answer": "because",
+          "options": "so / but",
+          "audio": null,
+          "memo": "卧床休息是结果，重感冒是原因；前果后因用 because 盖 PASS"
+        },
+        {
+          "id": "T10-16",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "because 与 so 不可连用",
+          "stem": "Because the museum was closed on Monday, ＿＿＿ went to the park instead.",
+          "shown": "so we",
+          "isCorrect": false,
+          "answer": "we",
+          "options": "but we / we / or we",
+          "audio": null,
+          "memo": "英语铁律：because 和 so 只能二选一！句首已有 Because，后面绝不能加 so"
+        },
+        {
+          "id": "T10-17",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "因果方向辨析",
+          "stem": "David missed the early bus, ＿＿＿ he woke up twenty minutes late.",
+          "shown": "so",
+          "isCorrect": false,
+          "answer": "because",
+          "options": "but / or / because",
+          "audio": null,
+          "memo": "看清因果方向！错过早班车是「果」，起晚二十分钟是「因」，必须用 because"
+        },
+        {
+          "id": "T10-18",
+          "type": "CHECK",
+          "tier": "B",
+          "skill": "[B] because 引导主从句无 so",
+          "stem": "Because the traffic was heavy, ＿＿＿ ten minutes late for class.",
+          "shown": "Ben arrived",
+          "isCorrect": true,
+          "answer": "Ben arrived",
+          "options": "so Ben arrived / but Ben arrived",
+          "audio": null,
+          "memo": "【B 压轴】Because 已经表因果，主句直接写 Ben arrived，不加 so 完全正确盖 PASS"
+        }
+      ]
+    },
+    {
+      "id": "W4",
+      "name": "IMPERATIVE + AND OR",
+      "q": [
+        {
+          "id": "T10-19",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "祈使句 + or 表否则",
+          "stem": "Hurry up, ＿＿＿ you will miss the beginning of the movie!",
+          "shown": "and",
+          "isCorrect": false,
+          "answer": "or",
+          "options": "or / so / because",
+          "audio": null,
+          "memo": "「快点，否则你会错过电影开头」：祈使句 + or 表示反面警告结果"
+        },
+        {
+          "id": "T10-20",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "祈使句 + and 表顺承结果",
+          "stem": "Work hard every day, ＿＿＿ your dream will come true.",
+          "shown": "and",
+          "isCorrect": true,
+          "answer": "and",
+          "options": "or / but",
+          "audio": null,
+          "memo": "「每天努力，那么梦想就会成真」：祈使句 + and 表正面顺承，盖 PASS"
+        },
+        {
+          "id": "T10-21",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "祈使句 + or 警告后果",
+          "stem": "Put on your warm jacket, ＿＿＿ you will catch a cold in the wind.",
+          "shown": "and",
+          "isCorrect": false,
+          "answer": "or",
+          "options": "so / or / because",
+          "audio": null,
+          "memo": "「穿上外套，否则会感冒」：后半句是坏结果，必须用 or"
+        },
+        {
+          "id": "T10-22",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "指路祈使句 + and",
+          "stem": "Turn right at the second crossing, ＿＿＿ you will see the hospital.",
+          "shown": "and",
+          "isCorrect": true,
+          "answer": "and",
+          "options": "or / because",
+          "audio": null,
+          "memo": "指路常用「祈使句 + and + you will see...」，顺承正确盖 PASS"
+        },
+        {
+          "id": "T10-23",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "祈使句 + or 提醒避免遗忘",
+          "stem": "Write down the address now, ＿＿＿ you might forget it later.",
+          "shown": "or",
+          "isCorrect": true,
+          "answer": "or",
+          "options": "and / because",
+          "audio": null,
+          "memo": "「现在记下地址，否则待会儿可能会忘」，用 or 表达「否则」盖 PASS"
+        },
+        {
+          "id": "T10-24",
+          "type": "CHECK",
+          "tier": "B",
+          "skill": "[B] 祈使句 + and 正面结果辨析",
+          "stem": "Take more exercise every week, ＿＿＿ you will become much healthier.",
+          "shown": "or",
+          "isCorrect": false,
+          "answer": "and",
+          "options": "but / because / and",
+          "audio": null,
+          "memo": "【B 压轴】「多锻炼就会更健康」是正面顺承结果，不能用 or，必须改用 and"
+        }
+      ]
+    },
+    {
+      "id": "W5",
+      "name": "CONJUNCTION CLINIC",
+      "q": [
+        {
+          "id": "T10-25",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "Why 否定问句用 Because 回答",
+          "stem": "—Why didn't Leo join the picnic? —＿＿＿ he had to look after his grandma.",
+          "shown": "Because",
+          "isCorrect": true,
+          "answer": "Because",
+          "options": "So / Or",
+          "audio": null,
+          "memo": "回应 Why 提问直接用 Because 说明原因，正确盖 PASS"
+        },
+        {
+          "id": "T10-26",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "前因后果用 so",
+          "stem": "The bag was too heavy for Anna, ＿＿＿ her brother helped her carry it.",
+          "shown": "because",
+          "isCorrect": false,
+          "answer": "so",
+          "options": "so / but / or",
+          "audio": null,
+          "memo": "包太重是原因，哥哥帮忙拎是结果，连接因果用 so"
+        },
+        {
+          "id": "T10-27",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "杜绝 because + so 双连词",
+          "stem": "Because the soup was too salty, ＿＿＿ eat much of it.",
+          "shown": "so nobody could",
+          "isCorrect": false,
+          "answer": "nobody could",
+          "options": "and nobody could / nobody could / or nobody could",
+          "audio": null,
+          "memo": "句首已用 Because，后半句绝对不能再加 so，直接写 nobody could"
+        },
+        {
+          "id": "T10-28",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "doesn't 否定句并列用 or",
+          "stem": "My dad doesn't smoke ＿＿＿ stay up late on weekdays.",
+          "shown": "or",
+          "isCorrect": true,
+          "answer": "or",
+          "options": "and / so",
+          "audio": null,
+          "memo": "doesn't 否定两个并列行为 smoke 与 stay up late，用 or 正确盖 PASS"
+        },
+        {
+          "id": "T10-29",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "祈使句 + or 表否则",
+          "stem": "Be quiet in the reading room, ＿＿＿ the librarian will ask us to leave.",
+          "shown": "and",
+          "isCorrect": false,
+          "answer": "or",
+          "options": "so / because / or",
+          "audio": null,
+          "memo": "「保持安静，否则管理员会请我们离开」，反面后果必须用 or"
+        },
+        {
+          "id": "T10-30",
+          "type": "CHECK",
+          "tier": "B",
+          "skill": "[B] 复合句语义转折辨析",
+          "stem": "She loves sweet fruit, ＿＿＿ she never eats durian because of its smell.",
+          "shown": "but",
+          "isCorrect": true,
+          "answer": "but",
+          "options": "so / or",
+          "audio": null,
+          "memo": "【B 压轴】「喜欢甜水果」与「绝不吃榴莲」构成清晰转折，用 but 完全正确盖 PASS"
+        }
+      ]
+    }
+  ]
+}

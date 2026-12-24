@@ -1,0 +1,940 @@
+{
+  "id": "g7-t02",
+  "group": "topic",
+  "mechanic": "PAIR",
+  "title": "T02 · 冠词 (a/an/the/零)",
+  "subtitle": "初一专题 02 · 药瓶配对专场 · 30 题 (每卡 5A+1B)",
+  "badge": "🧪 PAIR",
+  "wards": [
+    {
+      "id": "W1",
+      "name": "A vs AN TRAPS",
+      "q": [
+        {
+          "id": "T02-01",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "四大冠词核心场景入门",
+          "stem": "Match each article with the right phrase.",
+          "topLabel": "ARTICLE",
+          "botLabel": "PHRASE",
+          "pairs": [
+            [
+              "a",
+              "useful tool"
+            ],
+            [
+              "an",
+              "honest girl"
+            ],
+            [
+              "the",
+              "Earth"
+            ],
+            [
+              "Ø (zero)",
+              "play football"
+            ]
+          ],
+          "answer": "a→useful tool · an→honest girl · the→Earth · Ø (zero)→play football",
+          "audio": null,
+          "memo": "useful 读 /j/ 用 a；honest 首字母 h 不发音用 an；独一无二 Earth 用 the；球类运动零冠词"
+        },
+        {
+          "id": "T02-02",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "字母 u 与 h 发音陷阱",
+          "stem": "Match each sound rule with the right word.",
+          "topLabel": "SOUND RULE",
+          "botLabel": "WORD",
+          "pairs": [
+            [
+              "a (/juː/ sound)",
+              "uniform"
+            ],
+            [
+              "an (/ʌ/ sound)",
+              "umbrella"
+            ],
+            [
+              "an (silent h)",
+              "hour"
+            ],
+            [
+              "a (/h/ sound)",
+              "horse"
+            ]
+          ],
+          "answer": "a (/juː/ sound)→uniform · an (/ʌ/ sound)→umbrella · an (silent h)→hour · a (/h/ sound)→horse",
+          "audio": null,
+          "memo": "uniform 读 /juː/（辅音）用 a；umbrella 读 /ʌ/（元音）用 an；hour 不发 h 用 an；horse 发 /h/ 用 a"
+        },
+        {
+          "id": "T02-03",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "字母 e / o / u 读音辨析",
+          "stem": "Match each sound rule with the right phrase.",
+          "topLabel": "SOUND RULE",
+          "botLabel": "PHRASE",
+          "pairs": [
+            [
+              "a (/j/ sound)",
+              "European"
+            ],
+            [
+              "an (/e/ sound)",
+              "elephant"
+            ],
+            [
+              "a (/w/ sound)",
+              "one-way trip"
+            ],
+            [
+              "an (/ʌ/ sound)",
+              "uncle"
+            ]
+          ],
+          "answer": "a (/j/ sound)→European · an (/e/ sound)→elephant · a (/w/ sound)→one-way trip · an (/ʌ/ sound)→uncle",
+          "audio": null,
+          "memo": "European 读 /j/ 用 a；one-way 读 /w/ 用 a；elephant 与 uncle 为元音音素开头用 an"
+        },
+        {
+          "id": "T02-04",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "数字复合词 a/an 读音陷阱",
+          "stem": "Match each sound clue with the right number phrase.",
+          "topLabel": "SOUND CLUE",
+          "botLabel": "PHRASE",
+          "pairs": [
+            [
+              "an (starts /eɪ/)",
+              "8-year-old boy"
+            ],
+            [
+              "an (starts /ɪ/)",
+              "11-year-old girl"
+            ],
+            [
+              "a (starts /w/)",
+              "1-hour class"
+            ],
+            [
+              "a (starts /s/)",
+              "6-day trip"
+            ]
+          ],
+          "answer": "an (starts /eɪ/)→8-year-old boy · an (starts /ɪ/)→11-year-old girl · a (starts /w/)→1-hour class · a (starts /s/)→6-day trip",
+          "audio": null,
+          "memo": "8 (eight) 和 11 (eleven) 元音开头用 an；1 (one /w/) 和 6 (six /s/) 辅音开头用 a"
+        },
+        {
+          "id": "T02-05",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "字母 u/s 读音与常规冠词四配",
+          "stem": "Match each article with the right expression.",
+          "topLabel": "ARTICLE",
+          "botLabel": "EXPRESSION",
+          "pairs": [
+            [
+              "a",
+              "letter \"u\""
+            ],
+            [
+              "an",
+              "letter \"s\""
+            ],
+            [
+              "the",
+              "second floor"
+            ],
+            [
+              "Ø (zero)",
+              "have dinner"
+            ]
+          ],
+          "answer": "a→letter \"u\" · an→letter \"s\" · the→second floor · Ø (zero)→have dinner",
+          "audio": null,
+          "memo": "字母 u 读 /juː/ 用 a；字母 s 读 /es/ 用 an；序数词前用 the；三餐前零冠词"
+        },
+        {
+          "id": "T02-06",
+          "type": "PAIR",
+          "tier": "B",
+          "skill": "[B] 缩写 MBA 与 usual 读音压轴",
+          "stem": "Match each article with the right tricky phrase.",
+          "topLabel": "ARTICLE",
+          "botLabel": "PHRASE",
+          "pairs": [
+            [
+              "a",
+              "usual way"
+            ],
+            [
+              "an",
+              "MBA student"
+            ],
+            [
+              "the",
+              "tallest boy"
+            ],
+            [
+              "Ø (zero)",
+              "by plane"
+            ]
+          ],
+          "answer": "a→usual way · an→MBA student · the→tallest boy · Ø (zero)→by plane",
+          "audio": null,
+          "memo": "【B 压轴】usual 读 /juː/ 用 a；MBA 首字母 M 读 /em/ 用 an；最高级前用 the；by+交通工具零冠词"
+        }
+      ]
+    },
+    {
+      "id": "W2",
+      "name": "THE CLINIC",
+      "q": [
+        {
+          "id": "T02-07",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "定冠词 the 四大必考用法",
+          "stem": "Match each 'the' rule with the right phrase.",
+          "topLabel": "THE RULE",
+          "botLabel": "PHRASE",
+          "pairs": [
+            [
+              "the + ordinal",
+              "third lesson"
+            ],
+            [
+              "the + superl.",
+              "best singer"
+            ],
+            [
+              "the + instrument",
+              "guitar"
+            ],
+            [
+              "the + unique",
+              "moon"
+            ]
+          ],
+          "answer": "the + ordinal→third lesson · the + superl.→best singer · the + instrument→guitar · the + unique→moon",
+          "audio": null,
+          "memo": "序数词 third、最高级 best、西洋乐器 guitar、独一无二天体 moon 前均必加 the"
+        },
+        {
+          "id": "T02-08",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "江河、姓氏复数与独一无二",
+          "stem": "Match each meaning with the right 'the' phrase.",
+          "topLabel": "MEANING",
+          "botLabel": "THE PHRASE",
+          "pairs": [
+            [
+              "river in Egypt",
+              "the Nile"
+            ],
+            [
+              "whole family",
+              "the Blacks"
+            ],
+            [
+              "Earth's star",
+              "the sun"
+            ],
+            [
+              "top of all",
+              "the best"
+            ]
+          ],
+          "answer": "river in Egypt→the Nile · whole family→the Blacks · Earth's star→the sun · top of all→the best",
+          "audio": null,
+          "memo": "江河（the Nile）、姓氏复数表一家人（the Blacks）、独一无二（the sun）、最高级（the best）均用 the"
+        },
+        {
+          "id": "T02-09",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "含 the 的高频介词与动词搭配",
+          "stem": "Match each starter with the right noun phrase.",
+          "topLabel": "STARTER",
+          "botLabel": "PHRASE",
+          "pairs": [
+            [
+              "play the",
+              "drums"
+            ],
+            [
+              "on the",
+              "fifth floor"
+            ],
+            [
+              "in the",
+              "east"
+            ],
+            [
+              "around the",
+              "world"
+            ]
+          ],
+          "answer": "play the→drums · on the→fifth floor · in the→east · around the→world",
+          "audio": null,
+          "memo": "play the drums（打鼓）；on the fifth floor（在五楼）；in the east（在东方）；around the world（全世界）"
+        },
+        {
+          "id": "T02-10",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "university / 字母 h / 江河 / 语言",
+          "stem": "Match each article with the right noun phrase.",
+          "topLabel": "ARTICLE",
+          "botLabel": "NOUN PHRASE",
+          "pairs": [
+            [
+              "a",
+              "university"
+            ],
+            [
+              "an",
+              "letter \"h\""
+            ],
+            [
+              "the",
+              "Yangtze River"
+            ],
+            [
+              "Ø (zero)",
+              "Chinese"
+            ]
+          ],
+          "answer": "a→university · an→letter \"h\" · the→Yangtze River · Ø (zero)→Chinese",
+          "audio": null,
+          "memo": "university 读 /juː/ 用 a；字母 h 读 /eɪtʃ/（元音开头）用 an；江河 the Yangtze River；语言 Chinese 零冠词"
+        },
+        {
+          "id": "T02-11",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "固定短语中的定冠词 the",
+          "stem": "Match each starter with the right word.",
+          "topLabel": "STARTER",
+          "botLabel": "WORD",
+          "pairs": [
+            [
+              "in the",
+              "morning"
+            ],
+            [
+              "at the",
+              "moment"
+            ],
+            [
+              "on the",
+              "left"
+            ],
+            [
+              "play the",
+              "erhu"
+            ]
+          ],
+          "answer": "in the→morning · at the→moment · on the→left · play the→erhu",
+          "audio": null,
+          "memo": "in the morning / at the moment / on the left / play the erhu 均为固定带 the 表达"
+        },
+        {
+          "id": "T02-12",
+          "type": "PAIR",
+          "tier": "B",
+          "skill": "[B] the + 形容词表一类人 & 特指",
+          "stem": "Match each meaning with the exact 'the' expression.",
+          "topLabel": "MEANING",
+          "botLabel": "EXPRESSION",
+          "pairs": [
+            [
+              "people with money",
+              "the rich"
+            ],
+            [
+              "a whole family",
+              "the Whites"
+            ],
+            [
+              "identical twin",
+              "the same look"
+            ],
+            [
+              "a specific item",
+              "the red coat"
+            ]
+          ],
+          "answer": "people with money→the rich · a whole family→the Whites · identical twin→the same look · a specific item→the red coat",
+          "audio": null,
+          "memo": "【B 压轴】the + 形容词表一类人（the rich）；the + 姓氏复数表一家人；same 前必加 the；特指用 the"
+        }
+      ]
+    },
+    {
+      "id": "W3",
+      "name": "ZERO ARTICLE",
+      "q": [
+        {
+          "id": "T02-13",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "零冠词四大铁律（球/棋/餐/学科）",
+          "stem": "Match each zero-article category with the right word.",
+          "topLabel": "ZERO RULE",
+          "botLabel": "WORD",
+          "pairs": [
+            [
+              "sport (Ø)",
+              "volleyball"
+            ],
+            [
+              "board game (Ø)",
+              "chess"
+            ],
+            [
+              "meal (Ø)",
+              "breakfast"
+            ],
+            [
+              "subject (Ø)",
+              "geography"
+            ]
+          ],
+          "answer": "sport (Ø)→volleyball · board game (Ø)→chess · meal (Ø)→breakfast · subject (Ø)→geography",
+          "audio": null,
+          "memo": "球类运动、棋牌游戏、三餐名称、学校学科前均不加冠词（零冠词）"
+        },
+        {
+          "id": "T02-14",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "零冠词动词与介词搭配",
+          "stem": "Match each zero-article pattern with the right noun.",
+          "topLabel": "PATTERN (Ø)",
+          "botLabel": "NOUN",
+          "pairs": [
+            [
+              "by + transport",
+              "train"
+            ],
+            [
+              "speak + language",
+              "French"
+            ],
+            [
+              "on + weekday",
+              "Tuesday"
+            ],
+            [
+              "play + sport",
+              "tennis"
+            ]
+          ],
+          "answer": "by + transport→train · speak + language→French · on + weekday→Tuesday · play + sport→tennis",
+          "audio": null,
+          "memo": "by train（乘火车）、speak French（说法语）、on Tuesday（在周二）、play tennis（打网球）均用零冠词"
+        },
+        {
+          "id": "T02-15",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "星期/月份/季节/节日零冠词",
+          "stem": "Match each time frame with the right noun.",
+          "topLabel": "TIME FRAME (Ø)",
+          "botLabel": "NOUN",
+          "pairs": [
+            [
+              "on + day",
+              "Friday"
+            ],
+            [
+              "in + month",
+              "October"
+            ],
+            [
+              "in + season",
+              "autumn"
+            ],
+            [
+              "on + holiday",
+              "Children's Day"
+            ]
+          ],
+          "answer": "on + day→Friday · in + month→October · in + season→autumn · on + holiday→Children's Day",
+          "audio": null,
+          "memo": "星期、月份、季节及普通节日名称前均不加冠词"
+        },
+        {
+          "id": "T02-16",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "乐器加 the vs 球类/三餐/交通零冠词",
+          "stem": "Match each starter with the right noun.",
+          "topLabel": "STARTER",
+          "botLabel": "NOUN",
+          "pairs": [
+            [
+              "play",
+              "badminton"
+            ],
+            [
+              "play the",
+              "flute"
+            ],
+            [
+              "have",
+              "supper"
+            ],
+            [
+              "by",
+              "ship"
+            ]
+          ],
+          "answer": "play→badminton · play the→flute · have→supper · by→ship",
+          "audio": null,
+          "memo": "球类 badminton 不加 the；乐器 flute 必加 the；三餐 supper 和交通 by ship 用零冠词"
+        },
+        {
+          "id": "T02-17",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "冠词四选一（含语言零冠词）",
+          "stem": "Match each article with the right phrase.",
+          "topLabel": "ARTICLE",
+          "botLabel": "PHRASE",
+          "pairs": [
+            [
+              "a",
+              "useful tip"
+            ],
+            [
+              "an",
+              "ugly duck"
+            ],
+            [
+              "the",
+              "most popular"
+            ],
+            [
+              "Ø (zero)",
+              "speak Japanese"
+            ]
+          ],
+          "answer": "a→useful tip · an→ugly duck · the→most popular · Ø (zero)→speak Japanese",
+          "audio": null,
+          "memo": "useful 读 /juː/ 用 a；ugly 读 /ʌ/ 用 an；最高级 most popular 用 the；语言 Japanese 用零冠词"
+        },
+        {
+          "id": "T02-18",
+          "type": "PAIR",
+          "tier": "B",
+          "skill": "[B] 三餐加形容词变 a/an 陷阱",
+          "stem": "Match each rule with the right phrase.",
+          "topLabel": "BOSS RULE",
+          "botLabel": "PHRASE",
+          "pairs": [
+            [
+              "a (+ adj + meal)",
+              "big lunch"
+            ],
+            [
+              "Ø (plain meal)",
+              "have lunch"
+            ],
+            [
+              "the (instrument)",
+              "piano"
+            ],
+            [
+              "Ø (board game)",
+              "play weiqi"
+            ]
+          ],
+          "answer": "a (+ adj + meal)→big lunch · Ø (plain meal)→have lunch · the (instrument)→piano · Ø (board game)→play weiqi",
+          "audio": null,
+          "memo": "【B 压轴】三餐前通常零冠词（have lunch），但前面有形容词修饰时必须加 a/an（a big lunch）"
+        }
+      ]
+    },
+    {
+      "id": "W4",
+      "name": "ARTICLE MIX",
+      "q": [
+        {
+          "id": "T02-19",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "易错词填空：European / honest / 长城",
+          "stem": "Match each blank phrase with the right article.",
+          "topLabel": "PHRASE",
+          "botLabel": "ARTICLE",
+          "pairs": [
+            [
+              "___ European city",
+              "a"
+            ],
+            [
+              "___ honest friend",
+              "an"
+            ],
+            [
+              "___ Great Wall",
+              "the"
+            ],
+            [
+              "play ___ soccer",
+              "Ø (zero)"
+            ]
+          ],
+          "answer": "___ European city→a · ___ honest friend→an · ___ Great Wall→the · play ___ soccer→Ø (zero)",
+          "audio": null,
+          "memo": "European 辅音 /j/ 开头用 a；honest 静音 h 用 an；the Great Wall 专有名词；play soccer 零冠词"
+        },
+        {
+          "id": "T02-20",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "字母 u 与 l 读音填空四选一",
+          "stem": "Match each blank phrase with the right article.",
+          "topLabel": "PHRASE",
+          "botLabel": "ARTICLE",
+          "pairs": [
+            [
+              "___ \"u\" in \"sun\"",
+              "a"
+            ],
+            [
+              "___ \"l\" in \"leg\"",
+              "an"
+            ],
+            [
+              "___ shortest way",
+              "the"
+            ],
+            [
+              "by ___ bike",
+              "Ø (zero)"
+            ]
+          ],
+          "answer": "___ \"u\" in \"sun\"→a · ___ \"l\" in \"leg\"→an · ___ shortest way→the · by ___ bike→Ø (zero)",
+          "audio": null,
+          "memo": "字母 u 读 /juː/ 用 a；字母 l 读 /el/（元音开头）用 an；最高级用 the；by bike 零冠词"
+        },
+        {
+          "id": "T02-21",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "one-hour 与 8-year-old 综合四选一",
+          "stem": "Match each blank phrase with the right article.",
+          "topLabel": "PHRASE",
+          "botLabel": "ARTICLE",
+          "pairs": [
+            [
+              "___ one-hour film",
+              "a"
+            ],
+            [
+              "___ 8-year-old",
+              "an"
+            ],
+            [
+              "___ tenth day",
+              "the"
+            ],
+            [
+              "in ___ spring",
+              "Ø (zero)"
+            ]
+          ],
+          "answer": "___ one-hour film→a · ___ 8-year-old→an · ___ tenth day→the · in ___ spring→Ø (zero)",
+          "audio": null,
+          "memo": "one 读 /w/ 用 a；8 (eight) 读 /eɪ/ 用 an；序数词 tenth 用 the；季节 in spring 零冠词"
+        },
+        {
+          "id": "T02-22",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "字母 h/r 读音陷阱四选一",
+          "stem": "Match each blank phrase with the right article.",
+          "topLabel": "PHRASE",
+          "botLabel": "ARTICLE",
+          "pairs": [
+            [
+              "___ happy hour",
+              "a"
+            ],
+            [
+              "___ \"r\" in \"red\"",
+              "an"
+            ],
+            [
+              "___ Pacific",
+              "the"
+            ],
+            [
+              "after ___ dinner",
+              "Ø (zero)"
+            ]
+          ],
+          "answer": "___ happy hour→a · ___ \"r\" in \"red\"→an · ___ Pacific→the · after ___ dinner→Ø (zero)",
+          "audio": null,
+          "memo": "happy 发 /h/ 用 a（看紧邻词发音！）；字母 r 读 /ɑː/ 用 an；海洋 the Pacific；三餐零冠词"
+        },
+        {
+          "id": "T02-23",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "uniform 与字母 f 读音四选一",
+          "stem": "Match each blank phrase with the right article.",
+          "topLabel": "PHRASE",
+          "botLabel": "ARTICLE",
+          "pairs": [
+            [
+              "___ uniform",
+              "a"
+            ],
+            [
+              "___ \"f\" in \"fun\"",
+              "an"
+            ],
+            [
+              "___ oldest tree",
+              "the"
+            ],
+            [
+              "on ___ Sunday",
+              "Ø (zero)"
+            ]
+          ],
+          "answer": "___ uniform→a · ___ \"f\" in \"fun\"→an · ___ oldest tree→the · on ___ Sunday→Ø (zero)",
+          "audio": null,
+          "memo": "uniform 读 /juː/ 用 a；字母 f 读 /ef/ 用 an；最高级 oldest 用 the；星期 Sunday 零冠词"
+        },
+        {
+          "id": "T02-24",
+          "type": "PAIR",
+          "tier": "B",
+          "skill": "[B] 有无 the 意义巨变（住院/上学）",
+          "stem": "Match each real meaning with the exact phrase.",
+          "topLabel": "MEANING",
+          "botLabel": "PHRASE",
+          "pairs": [
+            [
+              "be ill inside",
+              "in hospital"
+            ],
+            [
+              "visit a patient",
+              "in the hospital"
+            ],
+            [
+              "attend classes",
+              "at school"
+            ],
+            [
+              "visit a teacher",
+              "at the school"
+            ]
+          ],
+          "answer": "be ill inside→in hospital · visit a patient→in the hospital · attend classes→at school · visit a teacher→at the school",
+          "audio": null,
+          "memo": "【B 压轴】不加 the 表场所功能（in hospital 住院 / at school 上学）；加 the 表具体建筑物地点"
+        }
+      ]
+    },
+    {
+      "id": "W5",
+      "name": "EXAM BOSS LAB",
+      "q": [
+        {
+          "id": "T02-25",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "字母 n 与乐器/球类四选一",
+          "stem": "Match each blank phrase with the right article.",
+          "topLabel": "PHRASE",
+          "botLabel": "ARTICLE",
+          "pairs": [
+            [
+              "___ useful map",
+              "a"
+            ],
+            [
+              "___ \"n\" in \"no\"",
+              "an"
+            ],
+            [
+              "play ___ erhu",
+              "the"
+            ],
+            [
+              "play ___ tennis",
+              "Ø (zero)"
+            ]
+          ],
+          "answer": "___ useful map→a · ___ \"n\" in \"no\"→an · play ___ erhu→the · play ___ tennis→Ø (zero)",
+          "audio": null,
+          "memo": "useful 读 /juː/ 用 a；字母 n 读 /en/ 用 an；乐器 erhu 加 the；球类 tennis 零冠词"
+        },
+        {
+          "id": "T02-26",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "unit / 11-year-old / 河流 / 语言",
+          "stem": "Match each blank phrase with the right article.",
+          "topLabel": "PHRASE",
+          "botLabel": "ARTICLE",
+          "pairs": [
+            [
+              "___ unit test",
+              "a"
+            ],
+            [
+              "___ 11-year-old",
+              "an"
+            ],
+            [
+              "___ Yellow River",
+              "the"
+            ],
+            [
+              "speak ___ German",
+              "Ø (zero)"
+            ]
+          ],
+          "answer": "___ unit test→a · ___ 11-year-old→an · ___ Yellow River→the · speak ___ German→Ø (zero)",
+          "audio": null,
+          "memo": "unit 读 /juː/ 用 a；11 (eleven) 读 /ɪ/ 用 an；江河 the Yellow River；语言 German 零冠词"
+        },
+        {
+          "id": "T02-27",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "高频固定短语冠词搭配",
+          "stem": "Match each starter with the right word.",
+          "topLabel": "STARTER",
+          "botLabel": "WORD",
+          "pairs": [
+            [
+              "have a",
+              "cold"
+            ],
+            [
+              "take an",
+              "umbrella"
+            ],
+            [
+              "on the",
+              "right"
+            ],
+            [
+              "go by",
+              "subway"
+            ]
+          ],
+          "answer": "have a→cold · take an→umbrella · on the→right · go by→subway",
+          "audio": null,
+          "memo": "have a cold（感冒）；take an umbrella（带伞）；on the right（在右边）；go by subway（乘地铁）"
+        },
+        {
+          "id": "T02-28",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "有无 the 意义辨析（at table / in class）",
+          "stem": "Match each meaning with the exact phrase.",
+          "topLabel": "MEANING",
+          "botLabel": "PHRASE",
+          "pairs": [
+            [
+              "eating dinner",
+              "at table"
+            ],
+            [
+              "sitting nearby",
+              "at the table"
+            ],
+            [
+              "during a lesson",
+              "in class"
+            ],
+            [
+              "among 40 pupils",
+              "in the class"
+            ]
+          ],
+          "answer": "eating dinner→at table · sitting nearby→at the table · during a lesson→in class · among 40 pupils→in the class",
+          "audio": null,
+          "memo": "at table 吃饭 vs at the table 在桌旁；in class 在上课 vs in the class 在班里"
+        },
+        {
+          "id": "T02-29",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "字母缩写 UFO / SOS 与姓氏/学科",
+          "stem": "Match each blank phrase with the right article.",
+          "topLabel": "PHRASE",
+          "botLabel": "ARTICLE",
+          "pairs": [
+            [
+              "___ UFO",
+              "a"
+            ],
+            [
+              "___ SOS signal",
+              "an"
+            ],
+            [
+              "___ Greens",
+              "the"
+            ],
+            [
+              "study ___ history",
+              "Ø (zero)"
+            ]
+          ],
+          "answer": "___ UFO→a · ___ SOS signal→an · ___ Greens→the · study ___ history→Ø (zero)",
+          "audio": null,
+          "memo": "UFO 首字母 U 读 /juː/ 用 a；SOS 首字母 S 读 /es/ 用 an；the Greens 表一家人；学科 history 零冠词"
+        },
+        {
+          "id": "T02-30",
+          "type": "PAIR",
+          "tier": "B",
+          "skill": "[B] 初一冠词终极四重陷阱",
+          "stem": "Match each boss blank with the right article.",
+          "topLabel": "BOSS PHRASE",
+          "botLabel": "ARTICLE",
+          "pairs": [
+            [
+              "___ one-eyed cat",
+              "a"
+            ],
+            [
+              "___ X-ray photo",
+              "an"
+            ],
+            [
+              "___ 2nd tallest",
+              "the"
+            ],
+            [
+              "have ___ supper",
+              "Ø (zero)"
+            ]
+          ],
+          "answer": "___ one-eyed cat→a · ___ X-ray photo→an · ___ 2nd tallest→the · have ___ supper→Ø (zero)",
+          "audio": null,
+          "memo": "【B 压轴】one 读 /w/ 用 a；X 读 /eks/ 用 an；序数词+最高级用 the；纯三餐 have supper 零冠词"
+        }
+      ]
+    }
+  ]
+}

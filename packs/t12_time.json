@@ -1,0 +1,940 @@
+{
+  "id": "g7-t12",
+  "group": "topic",
+  "mechanic": "PAIR",
+  "title": "T12 · 时刻表达",
+  "subtitle": "初一专题 12 · 药瓶配对专场 · 30 题 (每卡 5A+1B)",
+  "badge": "🧪 PAIR",
+  "wards": [
+    {
+      "id": "W1",
+      "name": "PAST & HALF",
+      "q": [
+        {
+          "id": "T12-01",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "整点 o'clock 与半点 half past",
+          "stem": "Match each digital clock with the right English time.",
+          "topLabel": "CLOCK",
+          "botLabel": "ENGLISH",
+          "pairs": [
+            [
+              "7:00",
+              "seven o'clock"
+            ],
+            [
+              "4:30",
+              "half past four"
+            ],
+            [
+              "11:00",
+              "eleven o'clock"
+            ],
+            [
+              "8:30",
+              "half past eight"
+            ]
+          ],
+          "answer": "7:00→seven o'clock · 4:30→half past four · 11:00→eleven o'clock · 8:30→half past eight",
+          "audio": null,
+          "memo": "整点用「数字 + o'clock」；半点（:30）用「half past + 小时」"
+        },
+        {
+          "id": "T12-02",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "顺读 past（30 分以内）基础",
+          "stem": "Match each digital clock with the right 'past' time.",
+          "topLabel": "CLOCK",
+          "botLabel": "ENGLISH",
+          "pairs": [
+            [
+              "2:05",
+              "five past two"
+            ],
+            [
+              "5:10",
+              "ten past five"
+            ],
+            [
+              "7:20",
+              "twenty past seven"
+            ],
+            [
+              "9:30",
+              "half past nine"
+            ]
+          ],
+          "answer": "2:05→five past two · 5:10→ten past five · 7:20→twenty past seven · 9:30→half past nine",
+          "audio": null,
+          "memo": "分钟 ≤ 30 用「分钟 + past + 小时」，顺读不进位"
+        },
+        {
+          "id": "T12-03",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "一刻钟（:15）quarter past 专练",
+          "stem": "Match each :15 clock with the right English time.",
+          "topLabel": "CLOCK",
+          "botLabel": "ENGLISH",
+          "pairs": [
+            [
+              "1:15",
+              "a quarter past one"
+            ],
+            [
+              "2:15",
+              "a quarter past two"
+            ],
+            [
+              "4:15",
+              "quarter past four"
+            ],
+            [
+              "10:15",
+              "a quarter past ten"
+            ]
+          ],
+          "answer": "1:15→a quarter past one · 2:15→a quarter past two · 4:15→quarter past four · 10:15→a quarter past ten",
+          "audio": null,
+          "memo": "15 分钟叫一刻钟（a quarter），:15 用「(a) quarter past + 小时」"
+        },
+        {
+          "id": "T12-04",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "整点/半点/一刻/顺读综合",
+          "stem": "Match each digital clock with the right English time.",
+          "topLabel": "CLOCK",
+          "botLabel": "ENGLISH",
+          "pairs": [
+            [
+              "3:00",
+              "three o'clock"
+            ],
+            [
+              "1:30",
+              "half past one"
+            ],
+            [
+              "5:15",
+              "quarter past five"
+            ],
+            [
+              "11:10",
+              "ten past eleven"
+            ]
+          ],
+          "answer": "3:00→three o'clock · 1:30→half past one · 5:15→quarter past five · 11:10→ten past eleven",
+          "audio": null,
+          "memo": "区分整点 o'clock、半点 half past、一刻 quarter past、十分 ten past"
+        },
+        {
+          "id": "T12-05",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "顺读 past 易混时刻",
+          "stem": "Match each digital clock with the right English time.",
+          "topLabel": "CLOCK",
+          "botLabel": "ENGLISH",
+          "pairs": [
+            [
+              "8:05",
+              "five past eight"
+            ],
+            [
+              "10:20",
+              "twenty past ten"
+            ],
+            [
+              "12:30",
+              "half past twelve"
+            ],
+            [
+              "9:15",
+              "quarter past nine"
+            ]
+          ],
+          "answer": "8:05→five past eight · 10:20→twenty past ten · 12:30→half past twelve · 9:15→quarter past nine",
+          "audio": null,
+          "memo": "顺读公式：分钟 + past + 当前小时（8:05→five past eight，12:30→half past twelve）"
+        },
+        {
+          "id": "T12-06",
+          "type": "PAIR",
+          "tier": "B",
+          "skill": "[B] 正午 noon / 午夜 midnight 与 12 点顺读",
+          "stem": "Match each 12-hour clock with the right English time.",
+          "topLabel": "CLOCK",
+          "botLabel": "ENGLISH",
+          "pairs": [
+            [
+              "12:00 p.m.",
+              "noon"
+            ],
+            [
+              "12:00 a.m.",
+              "midnight"
+            ],
+            [
+              "12:05",
+              "five past twelve"
+            ],
+            [
+              "12:20",
+              "twenty past twelve"
+            ]
+          ],
+          "answer": "12:00 p.m.→noon · 12:00 a.m.→midnight · 12:05→five past twelve · 12:20→twenty past twelve",
+          "audio": null,
+          "memo": "【B 压轴】12:00 p.m. 是正午 noon，12:00 a.m. 是午夜 midnight；12:05/12:20 顺读用 past twelve"
+        }
+      ]
+    },
+    {
+      "id": "W2",
+      "name": "TO +1 HOUR",
+      "q": [
+        {
+          "id": "T12-07",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "逆读 to 入门（50/55 分，小时 +1）",
+          "stem": "Match each clock with the right 'to' expression.",
+          "topLabel": "CLOCK",
+          "botLabel": "ENGLISH",
+          "pairs": [
+            [
+              "6:50",
+              "ten to seven"
+            ],
+            [
+              "8:55",
+              "five to nine"
+            ],
+            [
+              "3:50",
+              "ten to four"
+            ],
+            [
+              "10:55",
+              "five to eleven"
+            ]
+          ],
+          "answer": "6:50→ten to seven · 8:55→five to nine · 3:50→ten to four · 10:55→five to eleven",
+          "audio": null,
+          "memo": "分钟 > 30 用逆读「(60-分) + to + (小时+1)」：6:50 差 10 分到 7 点 → ten to seven"
+        },
+        {
+          "id": "T12-08",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "差一刻（:45）a quarter to 专练",
+          "stem": "Match each :45 clock with the right 'to' time.",
+          "topLabel": "CLOCK",
+          "botLabel": "ENGLISH",
+          "pairs": [
+            [
+              "1:45",
+              "a quarter to two"
+            ],
+            [
+              "3:45",
+              "a quarter to four"
+            ],
+            [
+              "5:45",
+              "a quarter to six"
+            ],
+            [
+              "9:45",
+              "a quarter to ten"
+            ]
+          ],
+          "answer": "1:45→a quarter to two · 3:45→a quarter to four · 5:45→a quarter to six · 9:45→a quarter to ten",
+          "audio": null,
+          "memo": ":45 差一刻到下一小时，小时必须 +1：1:45→to two，3:45→to four，5:45→to six，9:45→to ten"
+        },
+        {
+          "id": "T12-09",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "差 20 分与差 25 分逆读计算",
+          "stem": "Match each clock with the right 'to' calculation.",
+          "topLabel": "CLOCK",
+          "botLabel": "ENGLISH",
+          "pairs": [
+            [
+              "4:40",
+              "twenty to five"
+            ],
+            [
+              "7:40",
+              "twenty to eight"
+            ],
+            [
+              "5:35",
+              "twenty-five to six"
+            ],
+            [
+              "9:35",
+              "twenty-five to ten"
+            ]
+          ],
+          "answer": "4:40→twenty to five · 7:40→twenty to eight · 5:35→twenty-five to six · 9:35→twenty-five to ten",
+          "audio": null,
+          "memo": "60-40=20（twenty to），60-35=25（twenty-five to），同时别忘把小时 +1"
+        },
+        {
+          "id": "T12-10",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "35–55 分综合逆读训练",
+          "stem": "Match each clock with the right 'to' time.",
+          "topLabel": "CLOCK",
+          "botLabel": "ENGLISH",
+          "pairs": [
+            [
+              "1:35",
+              "twenty-five to two"
+            ],
+            [
+              "6:40",
+              "twenty to seven"
+            ],
+            [
+              "8:45",
+              "a quarter to nine"
+            ],
+            [
+              "11:55",
+              "five to twelve"
+            ]
+          ],
+          "answer": "1:35→twenty-five to two · 6:40→twenty to seven · 8:45→a quarter to nine · 11:55→five to twelve",
+          "audio": null,
+          "memo": "每题都要先算 60 减分钟，再把小时进位 +1"
+        },
+        {
+          "id": "T12-11",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "同为 :45 的小时进位速算",
+          "stem": "Match each :45 clock with the next-hour time.",
+          "topLabel": "CLOCK",
+          "botLabel": "ENGLISH",
+          "pairs": [
+            [
+              "4:45",
+              "a quarter to five"
+            ],
+            [
+              "7:45",
+              "quarter to eight"
+            ],
+            [
+              "10:45",
+              "quarter to eleven"
+            ],
+            [
+              "2:45",
+              "quarter to three"
+            ]
+          ],
+          "answer": "4:45→a quarter to five · 7:45→quarter to eight · 10:45→quarter to eleven · 2:45→quarter to three",
+          "audio": null,
+          "memo": "看到 :45 立刻想到 quarter to +（小时+1）：4→5，7→8，10→11，2→3"
+        },
+        {
+          "id": "T12-12",
+          "type": "PAIR",
+          "tier": "B",
+          "skill": "[B] 12 点跨点陷阱（12:35~12:55 → to one!）",
+          "stem": "Match each 12:xx clock with the cross-noon 'to one' time.",
+          "topLabel": "12:XX CLOCK",
+          "botLabel": "TO ONE",
+          "pairs": [
+            [
+              "12:35",
+              "twenty-five to one"
+            ],
+            [
+              "12:40",
+              "twenty to one"
+            ],
+            [
+              "12:45",
+              "a quarter to one"
+            ],
+            [
+              "12:55",
+              "five to one"
+            ]
+          ],
+          "answer": "12:35→twenty-five to one · 12:40→twenty to one · 12:45→a quarter to one · 12:55→five to one",
+          "audio": null,
+          "memo": "【B 压轴】12 点过半后，下一小时回到 1 点（one）而非 13！12:45 = a quarter to one 是初一最高频考点"
+        }
+      ]
+    },
+    {
+      "id": "W3",
+      "name": "PAST vs TO TRAP",
+      "q": [
+        {
+          "id": "T12-13",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "5 点档顺读与逆读极限区分",
+          "stem": "Match each 5:xx clock carefully (past vs to).",
+          "topLabel": "CLOCK",
+          "botLabel": "ENGLISH",
+          "pairs": [
+            [
+              "5:15",
+              "quarter past five"
+            ],
+            [
+              "5:45",
+              "a quarter to six"
+            ],
+            [
+              "5:10",
+              "ten past five"
+            ],
+            [
+              "5:50",
+              "ten to six"
+            ]
+          ],
+          "answer": "5:15→quarter past five · 5:45→a quarter to six · 5:10→ten past five · 5:50→ten to six",
+          "audio": null,
+          "memo": "同为 5 点多：≤30 用 past five，>30 用 to six（小时必须进位到 6）"
+        },
+        {
+          "id": "T12-14",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "8 点档对称分钟陷阱",
+          "stem": "Match each 8:xx clock carefully (past vs to).",
+          "topLabel": "CLOCK",
+          "botLabel": "ENGLISH",
+          "pairs": [
+            [
+              "8:05",
+              "five past eight"
+            ],
+            [
+              "8:55",
+              "five to nine"
+            ],
+            [
+              "8:20",
+              "twenty past eight"
+            ],
+            [
+              "8:40",
+              "twenty to nine"
+            ]
+          ],
+          "answer": "8:05→five past eight · 8:55→five to nine · 8:20→twenty past eight · 8:40→twenty to nine",
+          "audio": null,
+          "memo": "8:05/8:20 用 past eight；8:40/8:55 超过 30 分，用 to nine"
+        },
+        {
+          "id": "T12-15",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "11 点与 12 点跨点大混战",
+          "stem": "Match each 11:xx / 12:xx clock with its English time.",
+          "topLabel": "CLOCK",
+          "botLabel": "ENGLISH",
+          "pairs": [
+            [
+              "11:10",
+              "ten past eleven"
+            ],
+            [
+              "11:45",
+              "quarter to twelve"
+            ],
+            [
+              "12:10",
+              "ten past twelve"
+            ],
+            [
+              "12:50",
+              "ten to one"
+            ]
+          ],
+          "answer": "11:10→ten past eleven · 11:45→quarter to twelve · 12:10→ten past twelve · 12:50→ten to one",
+          "audio": null,
+          "memo": "11:45 进位到 twelve；12:50 跨点进位到 one，切忌写成 ten to twelve"
+        },
+        {
+          "id": "T12-16",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "反向解码：英文时刻 → 数字时钟",
+          "stem": "Match each English time back to its digital clock.",
+          "topLabel": "ENGLISH",
+          "botLabel": "CLOCK",
+          "pairs": [
+            [
+              "half past six",
+              "6:30"
+            ],
+            [
+              "a quarter to two",
+              "1:45"
+            ],
+            [
+              "ten to eleven",
+              "10:50"
+            ],
+            [
+              "twenty past four",
+              "4:20"
+            ]
+          ],
+          "answer": "half past six→6:30 · a quarter to two→1:45 · ten to eleven→10:50 · twenty past four→4:20",
+          "audio": null,
+          "memo": "逆向还原 to 时，小时要减 1、分钟用 60 减：a quarter to two = 1:45，ten to eleven = 10:50"
+        },
+        {
+          "id": "T12-17",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "反向解码 2：跨点与整点还原",
+          "stem": "Match each English time back to its digital clock.",
+          "topLabel": "ENGLISH",
+          "botLabel": "CLOCK",
+          "pairs": [
+            [
+              "a quarter to one",
+              "12:45"
+            ],
+            [
+              "five to twelve",
+              "11:55"
+            ],
+            [
+              "quarter past nine",
+              "9:15"
+            ],
+            [
+              "ten o'clock",
+              "10:00"
+            ]
+          ],
+          "answer": "a quarter to one→12:45 · five to twelve→11:55 · quarter past nine→9:15 · ten o'clock→10:00",
+          "audio": null,
+          "memo": "a quarter to one 往回退一刻钟是 12:45；five to twelve 往回退 5 分钟是 11:55"
+        },
+        {
+          "id": "T12-18",
+          "type": "PAIR",
+          "tier": "B",
+          "skill": "[B] 6/7 点一刻钟四连混淆压轴",
+          "stem": "Match each tricky :15 / :45 clock with the exact phrase.",
+          "topLabel": "CLOCK",
+          "botLabel": "ENGLISH",
+          "pairs": [
+            [
+              "6:15",
+              "a quarter past six"
+            ],
+            [
+              "6:45",
+              "quarter to seven"
+            ],
+            [
+              "7:15",
+              "quarter past seven"
+            ],
+            [
+              "7:45",
+              "quarter to eight"
+            ]
+          ],
+          "answer": "6:15→a quarter past six · 6:45→quarter to seven · 7:15→quarter past seven · 7:45→quarter to eight",
+          "audio": null,
+          "memo": "【B 压轴】紧盯 past/to：6:45 和 7:15 都含 seven，但 6:45 是 to seven，7:15 是 past seven"
+        }
+      ]
+    },
+    {
+      "id": "W4",
+      "name": "AT / IN / ON",
+      "q": [
+        {
+          "id": "T12-19",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "时间介词 at / in / on 四大基础",
+          "stem": "Match each preposition rule with the right time phrase.",
+          "topLabel": "PREP. RULE",
+          "botLabel": "TIME PHRASE",
+          "pairs": [
+            [
+              "at (clock)",
+              "7:30 a.m."
+            ],
+            [
+              "in (part of day)",
+              "the evening"
+            ],
+            [
+              "on (weekday)",
+              "Wednesday"
+            ],
+            [
+              "in (month)",
+              "July"
+            ]
+          ],
+          "answer": "at (clock)→7:30 a.m. · in (part of day)→the evening · on (weekday)→Wednesday · in (month)→July",
+          "audio": null,
+          "memo": "具体时刻用 at；早中晚/月份用 in；具体星期用 on"
+        },
+        {
+          "id": "T12-20",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "具体某天上午（on）与 this 零介词",
+          "stem": "Match each preposition with the right time expression.",
+          "topLabel": "PREPOSITION",
+          "botLabel": "TIME",
+          "pairs": [
+            [
+              "at",
+              "half past six"
+            ],
+            [
+              "in",
+              "the afternoon"
+            ],
+            [
+              "on",
+              "Monday morning"
+            ],
+            [
+              "Ø (no prep.)",
+              "this Sunday"
+            ]
+          ],
+          "answer": "at→half past six · in→the afternoon · on→Monday morning · Ø (no prep.)→this Sunday",
+          "audio": null,
+          "memo": "具体某天的早中晚改用 on（on Monday morning）；this/next/last/every 前不加介词"
+        },
+        {
+          "id": "T12-21",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "in the morning vs on a cold morning",
+          "stem": "Match each preposition rule with the right time phrase.",
+          "topLabel": "RULE",
+          "botLabel": "TIME PHRASE",
+          "pairs": [
+            [
+              "in (general)",
+              "the morning"
+            ],
+            [
+              "on (specific)",
+              "a cold morning"
+            ],
+            [
+              "at (fixed point)",
+              "noon"
+            ],
+            [
+              "Ø (no prep.)",
+              "every Friday"
+            ]
+          ],
+          "answer": "in (general)→the morning · on (specific)→a cold morning · at (fixed point)→noon · Ø (no prep.)→every Friday",
+          "audio": null,
+          "memo": "泛指上午用 in the morning；有形容词修饰特指某天上午用 on a cold morning；正午 at noon；every 前零介词"
+        },
+        {
+          "id": "T12-22",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "夜晚/年份/日期/tomorrow 介词辨析",
+          "stem": "Match each preposition with the right time expression.",
+          "topLabel": "PREPOSITION",
+          "botLabel": "TIME",
+          "pairs": [
+            [
+              "at",
+              "night"
+            ],
+            [
+              "in",
+              "2026"
+            ],
+            [
+              "on",
+              "May 1st"
+            ],
+            [
+              "Ø (no prep.)",
+              "tomorrow night"
+            ]
+          ],
+          "answer": "at→night · in→2026 · on→May 1st · Ø (no prep.)→tomorrow night",
+          "audio": null,
+          "memo": "at night 固定搭配；年份用 in；具体日期用 on；tomorrow 前不加介词"
+        },
+        {
+          "id": "T12-23",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "时刻、日期、季节与用餐时间介词",
+          "stem": "Match each preposition category with the right phrase.",
+          "topLabel": "CATEGORY",
+          "botLabel": "PHRASE",
+          "pairs": [
+            [
+              "at (clock)",
+              "a quarter to ten"
+            ],
+            [
+              "on (date)",
+              "October 10th"
+            ],
+            [
+              "in (season)",
+              "winter"
+            ],
+            [
+              "at (meal)",
+              "lunchtime"
+            ]
+          ],
+          "answer": "at (clock)→a quarter to ten · on (date)→October 10th · in (season)→winter · at (meal)→lunchtime",
+          "audio": null,
+          "memo": "时刻与 lunchtime 用 at；具体日期用 on；季节用 in"
+        },
+        {
+          "id": "T12-24",
+          "type": "PAIR",
+          "tier": "B",
+          "skill": "[B] 时间介词四大压轴（on/at/in/零）",
+          "stem": "Match each blank time phrase with the right preposition.",
+          "topLabel": "TIME BLANK",
+          "botLabel": "PREPOSITION",
+          "pairs": [
+            [
+              "___ Sunday night",
+              "on"
+            ],
+            [
+              "___ midnight",
+              "at"
+            ],
+            [
+              "___ ten minutes",
+              "in"
+            ],
+            [
+              "___ next Tuesday",
+              "Ø (no prep.)"
+            ]
+          ],
+          "answer": "___ Sunday night→on · ___ midnight→at · ___ ten minutes→in · ___ next Tuesday→Ø (no prep.)",
+          "audio": null,
+          "memo": "【B 压轴】具体某晚 on Sunday night；午夜 at midnight；in+时间段表「……之后」；next 前不加介词"
+        }
+      ]
+    },
+    {
+      "id": "W5",
+      "name": "AM / PM & CALC",
+      "q": [
+        {
+          "id": "T12-25",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "a.m. / p.m. 与昼夜时段对应",
+          "stem": "Match each a.m./p.m. clock with the right time of day.",
+          "topLabel": "CLOCK",
+          "botLabel": "TIME OF DAY",
+          "pairs": [
+            [
+              "7:00 a.m.",
+              "in the morning"
+            ],
+            [
+              "2:00 p.m.",
+              "in the afternoon"
+            ],
+            [
+              "7:30 p.m.",
+              "in the evening"
+            ],
+            [
+              "11:45 p.m.",
+              "at night"
+            ]
+          ],
+          "answer": "7:00 a.m.→in the morning · 2:00 p.m.→in the afternoon · 7:30 p.m.→in the evening · 11:45 p.m.→at night",
+          "audio": null,
+          "memo": "a.m. 表上午（0:00–12:00）；p.m. 表下午/晚上（12:00–24:00），注意 a.m. 不与 morning 连用重复"
+        },
+        {
+          "id": "T12-26",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "日常作息与 a.m./p.m. 时刻匹配",
+          "stem": "Match each daily activity with the right a.m./p.m. clock.",
+          "topLabel": "ACTIVITY",
+          "botLabel": "CLOCK",
+          "pairs": [
+            [
+              "eat breakfast",
+              "7:15 a.m."
+            ],
+            [
+              "eat lunch",
+              "12:15 p.m."
+            ],
+            [
+              "school ends",
+              "4:30 p.m."
+            ],
+            [
+              "go to bed",
+              "9:45 p.m."
+            ]
+          ],
+          "answer": "eat breakfast→7:15 a.m. · eat lunch→12:15 p.m. · school ends→4:30 p.m. · go to bed→9:45 p.m.",
+          "audio": null,
+          "memo": "正午 12:15 已进入下午，用 p.m.；早餐用 a.m.；放学和睡觉用 p.m."
+        },
+        {
+          "id": "T12-27",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "24 小时制换算为 past / to 英文时刻",
+          "stem": "Convert each 24-hour clock into past/to English time.",
+          "topLabel": "24H CLOCK",
+          "botLabel": "ENGLISH",
+          "pairs": [
+            [
+              "13:30",
+              "half past one"
+            ],
+            [
+              "15:45",
+              "a quarter to four"
+            ],
+            [
+              "18:15",
+              "a quarter past six"
+            ],
+            [
+              "21:50",
+              "ten to ten"
+            ]
+          ],
+          "answer": "13:30→half past one · 15:45→a quarter to four · 18:15→a quarter past six · 21:50→ten to ten",
+          "audio": null,
+          "memo": "先减 12 转成 12 小时制，再按 past/to 读：13:30→1:30，15:45→3:45，18:15→6:15，21:50→9:50"
+        },
+        {
+          "id": "T12-28",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "24 小时制换算进阶（14/16/20/22 时）",
+          "stem": "Convert each 24-hour clock into past/to English time.",
+          "topLabel": "24H CLOCK",
+          "botLabel": "ENGLISH",
+          "pairs": [
+            [
+              "14:30",
+              "half past two"
+            ],
+            [
+              "16:45",
+              "a quarter to five"
+            ],
+            [
+              "20:10",
+              "ten past eight"
+            ],
+            [
+              "22:55",
+              "five to eleven"
+            ]
+          ],
+          "answer": "14:30→half past two · 16:45→a quarter to five · 20:10→ten past eight · 22:55→five to eleven",
+          "audio": null,
+          "memo": "14:30→2:30；16:45→4:45（to five）；20:10→8:10；22:55→10:55（five to eleven）"
+        },
+        {
+          "id": "T12-29",
+          "type": "PAIR",
+          "tier": "A",
+          "skill": "时间加减运算 → 逆读 to 表达",
+          "stem": "Calculate each new time and match its English phrase.",
+          "topLabel": "TIME MATH",
+          "botLabel": "RESULT",
+          "pairs": [
+            [
+              "8:00 + 45 mins",
+              "a quarter to nine"
+            ],
+            [
+              "10:15 + 30 mins",
+              "quarter to eleven"
+            ],
+            [
+              "1:15 + 30 mins",
+              "a quarter to two"
+            ],
+            [
+              "12:30 + 20 mins",
+              "ten to one"
+            ]
+          ],
+          "answer": "8:00 + 45 mins→a quarter to nine · 10:15 + 30 mins→quarter to eleven · 1:15 + 30 mins→a quarter to two · 12:30 + 20 mins→ten to one",
+          "audio": null,
+          "memo": "先算新时刻：8:45→a quarter to nine；10:45→quarter to eleven；1:45→a quarter to two；12:50→ten to one"
+        },
+        {
+          "id": "T12-30",
+          "type": "PAIR",
+          "tier": "B",
+          "skill": "[B] 24 小时制跨午夜/正午终极压轴",
+          "stem": "Match each tricky 24-hour clock with its English time.",
+          "topLabel": "24H BOSS",
+          "botLabel": "ENGLISH",
+          "pairs": [
+            [
+              "23:45",
+              "quarter to twelve"
+            ],
+            [
+              "12:45",
+              "a quarter to one"
+            ],
+            [
+              "00:05",
+              "five past midnight"
+            ],
+            [
+              "13:55",
+              "five to two"
+            ]
+          ],
+          "answer": "23:45→quarter to twelve · 12:45→a quarter to one · 00:05→five past midnight · 13:55→five to two",
+          "audio": null,
+          "memo": "【B 压轴】23:45=11:45 p.m.（quarter to twelve）；12:45 跨正午（a quarter to one）；00:05（five past midnight）；13:55=1:55 p.m.（five to two）"
+        }
+      ]
+    }
+  ]
+}
