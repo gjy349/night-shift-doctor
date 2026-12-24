@@ -1058,6 +1058,21 @@
   .bc-tier{position:absolute;top:5px;right:6px;font-size:9px;font-weight:900;padding:1px 5px;border-radius:999px;
     background:rgba(61,219,167,.22);color:#9fffdf;}
   .bc-item.gold .bc-tier{background:#ffd766;color:#3d2400;}
+  .bc-foot{display:flex;align-items:center;gap:8px;padding-top:10px;border-top:1px solid rgba(219,178,98,.22);flex-wrap:wrap;}
+  .bc-foot .btn{height:34px;padding:0 13px;font-size:12px;}
+  .btn.danger{border:1px solid rgba(240,93,94,.55);background:rgba(240,93,94,.14);color:#ffb3b3;}
+  .btn.danger:hover{background:rgba(240,93,94,.26);border-color:#ff7b7b;color:#fff;}
+  #resetConfirmOverlay,#saveCodeOverlay{position:absolute;inset:0;z-index:72;background:rgba(4,10,13,.88);backdrop-filter:blur(5px);
+    display:none;align-items:center;justify-content:center;padding:24px;}
+  #resetConfirmOverlay.on,#saveCodeOverlay.on{display:flex;}
+  .rc-card{width:min(460px,92%);background:linear-gradient(180deg,#182c34 0%,#0f1e24 100%);
+    border:2px solid rgba(240,93,94,.65);border-radius:18px;padding:22px 24px;box-shadow:0 24px 60px rgba(0,0,0,.68);}
+  .rc-card.mint-b{border-color:rgba(61,219,167,.65);}
+  .rc-title{font-size:19px;font-weight:900;color:#fff;}
+  .rc-desc{font-size:13px;line-height:1.55;color:#bfd5d2;margin:8px 0 16px;}
+  .rc-ta{width:100%;height:96px;border-radius:10px;border:1.5px solid rgba(130,224,205,.32);background:rgba(6,15,19,.88);
+    color:#d8f7ee;font-family:"Courier New",monospace;font-size:12px;padding:10px;resize:none;outline:none;user-select:text;-webkit-user-select:text;}
+  .rc-acts{display:flex;gap:10px;justify-content:flex-end;margin-top:14px;}
   #badgeDropOverlay{position:absolute;inset:0;z-index:64;background:rgba(6,14,18,.88);backdrop-filter:blur(5px);
     display:none;align-items:center;justify-content:center;overflow:hidden;}
   #badgeDropOverlay.on{display:flex;}
@@ -1438,7 +1453,8 @@
     <div class="s-foot">
       <button class="btn ghost" id="s-back">← Team mode</button>
       <div class="grow"></div>
-      <button class="btn ghost" id="s-wipe">Hold to clear solo record</button>
+      <button class="btn ghost" id="s-saveCodeBtn">🔑 备份 / 恢复存档</button>
+      <button class="btn danger" id="s-wipe">🗑️ 重置全部记录</button>
     </div>
   </section>
 
@@ -1599,6 +1615,42 @@
         <button class="bc-tab" data-bctab="secrets">🃏 ??? 神秘彩蛋 (<span id="bcTabSecN">0/6</span>)</button>
       </div>
       <div class="bc-grid g-topics" id="bcGrid"></div>
+      <div class="bc-foot">
+        <button class="btn ghost" id="bcExportBtn">🔑 导出存档码（换设备用）</button>
+        <button class="btn ghost" id="bcImportBtn">📥 导入存档码</button>
+        <div class="grow"></div>
+        <button class="btn danger" id="bcResetBtn">🗑️ 重置全部记录</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== RESET ALL CONFIRM MODAL ==================== -->
+  <div id="resetConfirmOverlay">
+    <div class="rc-card">
+      <div class="rc-title">🗑️ 确定重置全部记录吗？</div>
+      <div class="rc-desc">这将清空<b>所有专题与期末卡带</b>的星级、最佳用时、终身工牌职位和全部 <b>21 枚徽章</b>（只影响你当前这台设备，不会影响其他同学）。清空后无法恢复。</div>
+      <div class="rc-acts">
+        <button class="btn ghost" id="rcCancelBtn">取消</button>
+        <button class="btn danger" id="rcConfirmBtn">确认清空全部记录</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== SAVE CODE BACKUP / RESTORE MODAL ==================== -->
+  <div id="saveCodeOverlay">
+    <div class="rc-card mint-b">
+      <div class="rc-title" id="scTitle">🔑 存档码备份与恢复</div>
+      <div class="bc-tabs" style="margin:10px 0 6px;">
+        <button class="bc-tab on" id="scTabExp" type="button">📤 导出我的存档码</button>
+        <button class="bc-tab" id="scTabImp" type="button">📥 导入恢复存档码</button>
+      </div>
+      <div class="rc-desc" id="scDesc" style="margin-top:4px;"></div>
+      <textarea class="rc-ta" id="scInput" spellcheck="false" placeholder="粘贴 NS1:... 存档码"></textarea>
+      <div class="rc-acts">
+        <button class="btn ghost" id="scCloseBtn">关闭</button>
+        <button class="btn main" id="scCopyBtn" style="height:38px;padding:0 16px;font-size:13px;">复制存档码</button>
+        <button class="btn main" id="scApplyBtn" style="height:38px;padding:0 16px;font-size:13px;display:none;">确认恢复进度</button>
+      </div>
     </div>
   </div>
 
@@ -1624,6 +1676,7 @@ const PACKS = __PACKS__;
 const CLIPS = __CLIPS__;
 const DUR = __DUR__;
 const DOC_OPEN = "__DOCTOR__", DOC_SAY = "__DOCTOR_SAY__";
+const HOMEWORK_ONLY = __HOMEWORK_ONLY__ || /[?&]mode=solo\b/i.test(location.search);
 
 let activePackIdx = 0;
 function activePack(){ return PACKS[activePackIdx] || PACKS[0]; }
@@ -2535,6 +2588,7 @@ function selectPack(idx){
   state.cards = [null,null,null,null,null];
   state.seat = null; state.deck = 1; state.deckPlayed = {}; state.qUseCount = {}; state.hotWrong = {}; state.mode = 'draw';
   if(typeof sSyncPack === 'function') sSyncPack();
+  if(HOMEWORK_ONLY && typeof sSave === 'function'){ sMeta.lastPackId = pk.id; sSave(); }
   renderHome();
   if(typeof renderSoloGrid === 'function') renderSoloGrid();
   closePackSheet();
@@ -4214,33 +4268,154 @@ function sSyncPack(){
   sSets = {};
   updateSoloBadgesUI();
 }
+/* ---- IndexedDB mirror (backup persistence when localStorage is cleared) ---- */
+const IDB_NAME = 'night_shift_homework_db_v1';
+const IDB_STORE = 'kv';
+function idbOpen(){
+  return new Promise((res, rej)=>{
+    if(typeof indexedDB === 'undefined') return rej('no-idb');
+    try{
+      const req = indexedDB.open(IDB_NAME, 1);
+      req.onupgradeneeded = ()=>{ try{ req.result.createObjectStore(IDB_STORE); }catch(e){} };
+      req.onsuccess = ()=> res(req.result);
+      req.onerror = ()=> rej(req.error);
+    }catch(e){ rej(e); }
+  });
+}
+function idbPut(val){
+  idbOpen().then(db=>{
+    const tx = db.transaction(IDB_STORE, 'readwrite');
+    tx.objectStore(IDB_STORE).put(val, SKEY);
+  }).catch(()=>{});
+}
+function idbGet(){
+  return idbOpen().then(db => new Promise((res, rej)=>{
+    const tx = db.transaction(IDB_STORE, 'readonly');
+    const r = tx.objectStore(IDB_STORE).get(SKEY);
+    r.onsuccess = ()=> res(r.result || null);
+    r.onerror = ()=> rej(r.error);
+  })).catch(()=> null);
+}
+function idbDel(){
+  idbOpen().then(db=>{
+    const tx = db.transaction(IDB_STORE, 'readwrite');
+    tx.objectStore(IDB_STORE).delete(SKEY);
+  }).catch(()=>{});
+}
+function applyLoadedPayload(o){
+  if(!o || typeof o !== 'object') return false;
+  if(o.packs && typeof o.packs === 'object') sPackStore = o.packs;
+  if(o.meta && typeof o.meta === 'object'){
+    sMeta = Object.assign({ ambCount:0, lastFailed:false, globalBadges:{}, lastPackId:null }, o.meta);
+    if(!sMeta.globalBadges || typeof sMeta.globalBadges !== 'object') sMeta.globalBadges = {};
+  }
+  const defId = PACKS[0].id;
+  if(!sPackStore[defId]) sPackStore[defId] = { stars:{}, best:{}, badges:{} };
+  if(o.stars && typeof o.stars === 'object') sPackStore[defId].stars = Object.assign(sPackStore[defId].stars, o.stars);
+  if(o.best  && typeof o.best  === 'object') sPackStore[defId].best  = Object.assign(sPackStore[defId].best,  o.best);
+  if(o.badges && typeof o.badges === 'object') sPackStore[defId].badges = Object.assign(sPackStore[defId].badges || {}, o.badges);
+  return true;
+}
+function payloadHasProgress(o){
+  if(!o || typeof o !== 'object') return false;
+  const gb = (o.meta && o.meta.globalBadges) ? Object.keys(o.meta.globalBadges).length : 0;
+  if(gb > 0) return true;
+  if(o.packs && typeof o.packs === 'object'){
+    for(const k of Object.keys(o.packs)){
+      const st = o.packs[k] && o.packs[k].stars;
+      if(st && Object.keys(st).length > 0) return true;
+    }
+  }
+  return !!(o.stars && Object.keys(o.stars).length > 0);
+}
+function buildSavePayload(){
+  const pid = activePack().id;
+  sPackStore[pid] = { stars: sStars, best: sBest, badges: sBadges };
+  const def = sPackStore[PACKS[0].id] || { stars:{}, best:{}, badges:{} };
+  return { v: 2, stars: def.stars, best: def.best, badges: def.badges, packs: sPackStore, meta: sMeta };
+}
 function sLoad(){
+  let loadedLocal = false;
   try{
     const raw = localStorage.getItem(SKEY);
     if(raw){
       const o = JSON.parse(raw);
-      if(o && o.packs && typeof o.packs === 'object') sPackStore = o.packs;
-      if(o && o.meta && typeof o.meta === 'object'){
-        sMeta = Object.assign({ ambCount:0, lastFailed:false, globalBadges:{} }, o.meta);
-        if(!sMeta.globalBadges || typeof sMeta.globalBadges !== 'object') sMeta.globalBadges = {};
-      }
-      const defId = PACKS[0].id;
-      if(!sPackStore[defId]) sPackStore[defId] = { stars:{}, best:{}, badges:{} };
-      if(o && o.stars && typeof o.stars === 'object') sPackStore[defId].stars = Object.assign(sPackStore[defId].stars, o.stars);
-      if(o && o.best  && typeof o.best  === 'object') sPackStore[defId].best  = Object.assign(sPackStore[defId].best,  o.best);
-      if(o && o.badges && typeof o.badges === 'object') sPackStore[defId].badges = Object.assign(sPackStore[defId].badges || {}, o.badges);
+      loadedLocal = applyLoadedPayload(o) && payloadHasProgress(o);
     }
   }catch(e){}
   sSyncPack();
+  // Async fallback: if localStorage was wiped/empty, auto-restore from IndexedDB
+  if(!loadedLocal){
+    idbGet().then(o=>{
+      if(o && payloadHasProgress(o)){
+        applyLoadedPayload(o);
+        if(HOMEWORK_ONLY && sMeta.lastPackId){
+          const idx = PACKS.findIndex(p => p.id === sMeta.lastPackId);
+          if(idx >= 0){ activePackIdx = idx; DATA.wards = PACKS[idx].wards; }
+        }
+        sSyncPack();
+        renderSoloGrid();
+        try{ localStorage.setItem(SKEY, JSON.stringify(buildSavePayload())); }catch(e){}
+      }
+    });
+  }
 }
 function sSave(){
-  try{
-    const pid = activePack().id;
-    sPackStore[pid] = { stars: sStars, best: sBest, badges: sBadges };
-    const def = sPackStore[PACKS[0].id] || { stars:{}, best:{}, badges:{} };
-    localStorage.setItem(SKEY, JSON.stringify({ stars: def.stars, best: def.best, badges: def.badges, packs: sPackStore, meta: sMeta }));
-  }catch(e){}
+  const payload = buildSavePayload();
+  try{ localStorage.setItem(SKEY, JSON.stringify(payload)); }catch(e){}
+  idbPut(payload);
   updateSoloBadgesUI();
+}
+function sResetAllRecords(){
+  sStars = {}; sBest = {}; sBadges = {}; sSets = {}; sPackStore = {};
+  sMeta = { ambCount:0, lastFailed:false, globalBadges:{}, lastPackId: activePack().id };
+  try{ localStorage.removeItem(SKEY); }catch(e){}
+  idbDel();
+  sSyncPack();
+  renderSoloGrid();
+  if($('badgeCaseOverlay') && $('badgeCaseOverlay').classList.contains('on')) renderBadgeCaseGrid();
+  sToast('已清空全部专题记录与徽章！');
+}
+function openResetConfirm(){
+  if($('resetConfirmOverlay')) $('resetConfirmOverlay').classList.add('on');
+}
+function encodeSaveCode(){
+  const json = JSON.stringify(buildSavePayload());
+  const bytes = new TextEncoder().encode(json);
+  let bin = ''; bytes.forEach(b => bin += String.fromCharCode(b));
+  return 'NS1:' + btoa(bin);
+}
+function decodeSaveCode(code){
+  const s = String(code || '').trim();
+  if(!s.startsWith('NS1:')) throw new Error('bad-prefix');
+  const bin = atob(s.slice(4));
+  const bytes = Uint8Array.from(bin, c => c.charCodeAt(0));
+  const o = JSON.parse(new TextDecoder().decode(bytes));
+  if(!o || typeof o !== 'object' || (!o.packs && !o.meta && !o.stars)) throw new Error('bad-shape');
+  return o;
+}
+function openSaveCodeModal(mode){
+  const ov = $('saveCodeOverlay'), inp = $('scInput');
+  if(!ov || !inp) return;
+  if($('scTabExp')) $('scTabExp').classList.toggle('on', mode === 'export');
+  if($('scTabImp')) $('scTabImp').classList.toggle('on', mode === 'import');
+  if(mode === 'export'){
+    $('scTitle').textContent = '🔑 存档码备份与恢复';
+    $('scDesc').textContent = '本设备会自动保存进度（支持断电/重启）。如需换电脑、换 iPad 或怕微信清缓存，复制下面这串存档码发给自己保存即可！';
+    inp.value = encodeSaveCode();
+    inp.readOnly = true;
+    $('scCopyBtn').style.display = 'inline-flex';
+    $('scApplyBtn').style.display = 'none';
+  } else {
+    $('scTitle').textContent = '🔑 存档码备份与恢复';
+    $('scDesc').textContent = '粘贴你之前保存的 NS1:... 存档码，点击「确认恢复进度」即可 1 秒还原全部星级、工牌与 21 枚徽章。';
+    inp.value = '';
+    inp.readOnly = false;
+    $('scCopyBtn').style.display = 'none';
+    $('scApplyBtn').style.display = 'inline-flex';
+  }
+  ov.classList.add('on');
+  setTimeout(()=>{ inp.focus(); if(mode==='export') inp.select(); }, 60);
 }
 function sIcons(){ syncMuteIcons(); }
 function sMute(){
@@ -4768,11 +4943,53 @@ $('sr-next').addEventListener('click', ()=>{
   else { sStopAudio(); renderSoloGrid(); show('s-home'); }
 });
 
-let sWipeAt = 0;
-$('s-wipe').addEventListener('pointerdown', ()=>{ sWipeAt = Date.now(); });
-$('s-wipe').addEventListener('pointerup', ()=>{
-  if(Date.now() - sWipeAt < 900){ sToast('Hold the button for one second to clear.'); return; }
-  sStars = {}; sBest = {}; sBadges = {}; sSave(); renderSoloGrid(); sToast('Solo record cleared.');
+$('s-wipe').addEventListener('click', openResetConfirm);
+if($('bcResetBtn')) $('bcResetBtn').addEventListener('click', openResetConfirm);
+if($('rcCancelBtn')) $('rcCancelBtn').addEventListener('click', ()=> $('resetConfirmOverlay').classList.remove('on'));
+if($('resetConfirmOverlay')) $('resetConfirmOverlay').addEventListener('click', e=>{
+  if(e.target === $('resetConfirmOverlay')) $('resetConfirmOverlay').classList.remove('on');
+});
+if($('rcConfirmBtn')) $('rcConfirmBtn').addEventListener('click', ()=>{
+  $('resetConfirmOverlay').classList.remove('on');
+  sResetAllRecords();
+});
+if($('s-saveCodeBtn')) $('s-saveCodeBtn').addEventListener('click', ()=> openSaveCodeModal('export'));
+if($('scTabExp')) $('scTabExp').addEventListener('click', ()=> openSaveCodeModal('export'));
+if($('scTabImp')) $('scTabImp').addEventListener('click', ()=> openSaveCodeModal('import'));
+if($('bcExportBtn')) $('bcExportBtn').addEventListener('click', ()=> openSaveCodeModal('export'));
+if($('bcImportBtn')) $('bcImportBtn').addEventListener('click', ()=> openSaveCodeModal('import'));
+if($('scCloseBtn')) $('scCloseBtn').addEventListener('click', ()=> $('saveCodeOverlay').classList.remove('on'));
+if($('saveCodeOverlay')) $('saveCodeOverlay').addEventListener('click', e=>{
+  if(e.target === $('saveCodeOverlay')) $('saveCodeOverlay').classList.remove('on');
+});
+if($('scCopyBtn')) $('scCopyBtn').addEventListener('click', ()=>{
+  const txt = $('scInput').value;
+  $('scInput').select();
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(txt).then(()=> sToast('存档码已复制！快发给自己保存吧')).catch(()=>{ try{ document.execCommand('copy'); sToast('存档码已复制！'); }catch(e){ sToast('请手动全选复制上方存档码'); } });
+  } else {
+    try{ document.execCommand('copy'); sToast('存档码已复制！'); }catch(e){ sToast('请手动全选复制上方存档码'); }
+  }
+});
+if($('scApplyBtn')) $('scApplyBtn').addEventListener('click', ()=>{
+  try{
+    const o = decodeSaveCode($('scInput').value);
+    sPackStore = {}; sMeta = { ambCount:0, lastFailed:false, globalBadges:{}, lastPackId:null };
+    applyLoadedPayload(o);
+    if(HOMEWORK_ONLY && sMeta.lastPackId){
+      const idx = PACKS.findIndex(p => p.id === sMeta.lastPackId);
+      if(idx >= 0){ activePackIdx = idx; DATA.wards = PACKS[idx].wards; }
+    }
+    sSyncPack();
+    sSave();
+    renderSoloGrid();
+    if($('badgeCaseOverlay') && $('badgeCaseOverlay').classList.contains('on')) renderBadgeCaseGrid();
+    $('saveCodeOverlay').classList.remove('on');
+    sToast('存档恢复成功！星级与徽章已找回 ✓');
+    sfxVictory();
+  }catch(e){
+    sToast('存档码格式有误，请确认以 NS1: 开头且完整复制');
+  }
 });
 
 document.addEventListener('keydown', e=>{
@@ -4804,8 +5021,21 @@ document.addEventListener('keydown', e=>{
 });
 
 sLoad();
-renderSoloGrid();
-sIcons();
+if(HOMEWORK_ONLY){
+  if($('s-back')) $('s-back').style.display = 'none';
+  const sTag = document.querySelector('#s-home .tag');
+  if(sTag) sTag.textContent = 'HOMEWORK · SOLO';
+  const targetId = sMeta.lastPackId || 'g7-t01';
+  const hwIdx = PACKS.findIndex(p => p.id === targetId);
+  if(hwIdx >= 0){ activePackIdx = hwIdx; DATA.wards = PACKS[hwIdx].wards; sSyncPack(); }
+  renderHome();
+  renderSoloGrid();
+  sIcons();
+  show('s-home');
+} else {
+  renderSoloGrid();
+  sIcons();
+}
 
 </script>
 </body>
