@@ -12,19 +12,19 @@
           "id": "G71A-01",
           "type": "PAIR",
           "tier": "A",
-          "skill": "名词复数变化 (1)",
-          "stem": "Match each noun bottle with its plural form.",
-          "topLabel": "SINGULAR",
-          "botLabel": "PLURAL",
+          "skill": "名词复数四大变化规则",
+          "stem": "Match each plural rule with the right noun.",
+          "topLabel": "PLURAL RULE",
+          "botLabel": "NOUN",
           "pairs": [
-            ["leaf", "leaves"],
-            ["mouse", "mice"],
-            ["sheep", "sheep"],
-            ["potato", "potatoes"]
+            ["+ es", "tomato"],
+            ["f / fe → ves", "knife"],
+            ["y → ies", "family"],
+            ["no change", "deer"]
           ],
-          "answer": "leaf→leaves · mouse→mice · sheep→sheep · potato→potatoes",
+          "answer": "tomato→+es · knife→-ves · family→-ies · deer→no change",
           "audio": null,
-          "memo": "leaf 改 f 为 v 加 es；mouse 变 mice；sheep 单复同形；potato 有生命加 es"
+          "memo": "tomato 有生命加 es；knife 改 fe 为 ves；family 辅音+y 改 ies；deer 单复同形"
         },
         {
           "id": "G71A-02",
@@ -96,19 +96,19 @@
           "id": "G71A-07",
           "type": "PAIR",
           "tier": "A",
-          "skill": "名词复数变化 (2)",
-          "stem": "Match each noun bottle with its plural form.",
-          "topLabel": "SINGULAR",
-          "botLabel": "PLURAL",
+          "skill": "常用量词固定搭配",
+          "stem": "Match each quantifier bottle with the right noun.",
+          "topLabel": "QUANTIFIER",
+          "botLabel": "NOUN",
           "pairs": [
-            ["woman", "women"],
-            ["radio", "radios"],
-            ["story", "stories"],
-            ["box", "boxes"]
+            ["a pair of", "trousers"],
+            ["a piece of", "paper"],
+            ["a cup of", "tea"],
+            ["a bottle of", "water"]
           ],
-          "answer": "woman→women · radio→radios · story→stories · box→boxes",
+          "answer": "a pair of trousers · a piece of paper · a cup of tea · a bottle of water",
           "audio": null,
-          "memo": "woman 变 women；radio 无生命加 s；辅音+y 变 i 加 es；x 结尾加 es"
+          "memo": "trousers 用 pair；paper 用 piece；tea 用 cup；water 用 bottle"
         },
         {
           "id": "G71A-08",
@@ -361,7 +361,7 @@
           "topLabel": "MEANING",
           "botLabel": "POSSESSIVE",
           "pairs": [
-            ["10 mins walk", "ten minutes' walk"],
+            ["10 mins", "ten minutes' walk"],
             ["kids' holiday", "Children's Day"],
             ["1 shared room", "Lucy and Lily's"],
             ["2 rooms", "Lucy's and Lily's"]

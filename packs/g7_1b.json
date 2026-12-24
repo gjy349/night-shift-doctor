@@ -12,19 +12,19 @@
           "id": "G71B-01",
           "type": "PAIR",
           "tier": "A",
-          "skill": "人称代词主格与宾格",
-          "stem": "Match each subject pronoun with its object form.",
-          "topLabel": "SUBJECT",
+          "skill": "人称代词宾格指代",
+          "stem": "Match each person/thing with the right object pronoun.",
+          "topLabel": "WHO / WHAT",
           "botLabel": "OBJECT",
           "pairs": [
-            ["he", "him"],
-            ["she", "her"],
-            ["we", "us"],
-            ["they", "them"]
+            ["Mr. Li", "him"],
+            ["my aunt", "her"],
+            ["Tom & I", "us"],
+            ["the books", "them"]
           ],
-          "answer": "he→him · she→her · we→us · they→them",
+          "answer": "Mr. Li→him · my aunt→her · Tom & I→us · the books→them",
           "audio": null,
-          "memo": "动词前用主格，动词后与介词后必须用宾格"
+          "memo": "动词后与介词后用宾格：男单 him，女单 her，含我复数 us，复数人/物 them"
         },
         {
           "id": "G71B-02",
@@ -96,19 +96,19 @@
           "id": "G71B-07",
           "type": "PAIR",
           "tier": "A",
-          "skill": "形容词性与名词性物主代词",
-          "stem": "Match each 'my book' form with its 'mine' form.",
-          "topLabel": "WITH NOUN",
+          "skill": "名词性物主代词替换",
+          "stem": "Match each phrase with the right stand-alone pronoun.",
+          "topLabel": "OWNER",
           "botLabel": "STAND ALONE",
           "pairs": [
-            ["your", "yours"],
-            ["her", "hers"],
-            ["our", "ours"],
-            ["their", "theirs"]
+            ["Tom's pen", "his"],
+            ["Amy's bag", "hers"],
+            ["we own it", "ours"],
+            ["the boys' bike", "theirs"]
           ],
-          "answer": "your→yours · her→hers · our→ours · their→theirs",
+          "answer": "Tom's→his · Amy's→hers · we own→ours · boys'→theirs",
           "audio": null,
-          "memo": "口诀：后面有名词用形容词性，没有名词用名词性"
+          "memo": "后面不带名词时用名词性物主代词：his / hers / ours / theirs"
         },
         {
           "id": "G71B-08",
@@ -189,13 +189,13 @@
           "botLabel": "BE VERB",
           "pairs": [
             ["I", "am"],
-            ["my cousin", "is"],
+            ["a pair of shoes", "is"],
             ["the twins", "are"],
-            ["I + not", "I'm not"]
+            ["everyone (not)", "isn't"]
           ],
-          "answer": "I→am · my cousin→is · the twins→are · I+not→I'm not",
+          "answer": "I→am · a pair of shoes→is · the twins→are · everyone (not)→isn't",
           "audio": null,
-          "memo": "I 用 am，单数用 is，复数（the twins）用 are；am not 缩写成 I'm not"
+          "memo": "I 用 am；a pair of 看量词单数用 is；the twins 复数用 are；everyone 单数否定用 isn't"
         },
         {
           "id": "G71B-14",
@@ -272,19 +272,19 @@
           "id": "G71B-19",
           "type": "PAIR",
           "tier": "A",
-          "skill": "三单动词变化规则 (1)",
-          "stem": "Match each verb bottle with its he / she form.",
-          "topLabel": "BASE VERB",
-          "botLabel": "HE / SHE",
+          "skill": "三单动词四大变化规则",
+          "stem": "Match each he / she rule with the right verb.",
+          "topLabel": "HE / SHE RULE",
+          "botLabel": "BASE VERB",
           "pairs": [
-            ["fly", "flies"],
-            ["teach", "teaches"],
-            ["fix", "fixes"],
-            ["do", "does"]
+            ["+ s", "play"],
+            ["+ es", "wash"],
+            ["y → ies", "study"],
+            ["irregular", "have"]
           ],
-          "answer": "fly→flies · teach→teaches · fix→fixes · do→does",
+          "answer": "play→+s · wash→+es · study→-ies · have→irregular (has)",
           "audio": null,
-          "memo": "辅音+y 变 i 加 es；ch / x / o 结尾加 es"
+          "memo": "元音+y 直接加 s（plays）；sh 结尾加 es（washes）；辅音+y 改 ies（studies）；have 变 has"
         },
         {
           "id": "G71B-20",
@@ -359,19 +359,19 @@
           "id": "G71B-25",
           "type": "PAIR",
           "tier": "A",
-          "skill": "三单动词变化规则 (2)",
-          "stem": "Match each verb bottle with its he / she form.",
-          "topLabel": "BASE VERB",
-          "botLabel": "HE / SHE",
+          "skill": "一般疑问句与简略回答",
+          "stem": "Match each question with its right short answer.",
+          "topLabel": "QUESTION",
+          "botLabel": "SHORT ANSWER",
           "pairs": [
-            ["watch", "watches"],
-            ["carry", "carries"],
-            ["have", "has"],
-            ["miss", "misses"]
+            ["Does Dad cook?", "Yes, he does."],
+            ["Do kids skate?", "No, they don't."],
+            ["Is the box big?", "Yes, it is."],
+            ["Are you OK?", "No, I'm not."]
           ],
-          "answer": "watch→watches · carry→carries · have→has · miss→misses",
+          "answer": "Does Dad→Yes, he does · Do kids→No, they don't · Is the box→Yes, it is · Are you→No, I'm not",
           "audio": null,
-          "memo": "ch / s 结尾加 es；carry 变 carries；have 变 has"
+          "memo": "问什么答什么，同时人称要换对：Dad→he，kids→they，the box→it，you→I"
         },
         {
           "id": "G71B-26",

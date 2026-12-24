@@ -30,19 +30,19 @@
           "id": "G72B-02",
           "type": "PAIR",
           "tier": "A",
-          "skill": "顺读与倒读互转（含 12:45）",
-          "stem": "Match the two ways to say the same time.",
-          "topLabel": "DIRECT",
+          "skill": "past / to 倒读进阶（含 12:45 跨点）",
+          "stem": "Match each digital clock with its past / to phrase.",
+          "topLabel": "CLOCK",
           "botLabel": "PAST / TO",
           "pairs": [
-            ["twelve forty-five", "a quarter to one"],
-            ["seven twenty", "twenty past seven"],
-            ["eleven forty", "twenty to twelve"],
-            ["five thirty", "half past five"]
+            ["12:45", "a quarter to one"],
+            ["7:40", "twenty to eight"],
+            ["2:55", "five to three"],
+            ["4:20", "twenty past four"]
           ],
-          "answer": "12:45→a quarter to one · 7:20→twenty past seven · 11:40→twenty to twelve · 5:30→half past five",
+          "answer": "12:45→a quarter to one · 7:40→twenty to eight · 2:55→five to three · 4:20→twenty past four",
           "audio": null,
-          "memo": "12:45 读作 a quarter to one（12 点过后回到 1 点，不写 to thirteen）"
+          "memo": "超过 30 分用 to 且小时+1：12:45→to one，7:40→twenty to eight，2:55→five to three"
         },
         {
           "id": "G72B-03",
@@ -274,18 +274,18 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "四大必背特殊序数词",
-          "stem": "Match each number bottle with its ordinal form.",
-          "topLabel": "NUMBER",
+          "stem": "Match each clue bottle with the next ordinal word.",
+          "topLabel": "CLUE",
           "botLabel": "ORDINAL",
           "pairs": [
-            ["five", "fifth"],
-            ["eight", "eighth"],
-            ["nine", "ninth"],
-            ["twelve", "twelfth"]
+            ["after 4th", "fifth"],
+            ["after 8th", "ninth"],
+            ["after 11th", "twelfth"],
+            ["after 19th", "twentieth"]
           ],
-          "answer": "five→fifth · eight→eighth · nine→ninth · twelve→twelfth",
+          "answer": "after 4th→fifth · after 8th→ninth · after 11th→twelfth · after 19th→twentieth",
           "audio": null,
-          "memo": "五、八、九、十二是最易拼错的特殊序数词：fifth / eighth / ninth / twelfth"
+          "memo": "第 5/9/12/20 必背特殊序数词：fifth / ninth / twelfth / twentieth"
         },
         {
           "id": "G72B-20",
