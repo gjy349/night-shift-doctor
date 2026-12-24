@@ -1,7 +1,7 @@
 {
   "id": "g7-2b",
   "title": "G7 · 2B Time, Wh- & Numbers",
-  "subtitle": "初一第2节下半 · 专题 12 / 13 / 14 · 30 题 (每卡 5A+1B)",
+  "subtitle": "初一第2节下半 · 专题 12 / 13 / 14 · 30 题 (固定节奏 5A+1B)",
   "badge": "L2 · PART B",
   "wards": [
     {
@@ -12,40 +12,50 @@
           "id": "G72B-01",
           "type": "PAIR",
           "tier": "A",
-          "skill": "数字时刻与倒读法 (1)",
+          "skill": "数字时刻与 past / to 倒读",
           "stem": "Match each digital clock with its English time.",
           "topLabel": "CLOCK",
           "botLabel": "ENGLISH",
           "pairs": [
             ["6:15", "a quarter past six"],
-            ["8:45", "a quarter to nine"],
+            ["12:45", "a quarter to one"],
             ["3:30", "half past three"],
             ["9:50", "ten to ten"]
           ],
-          "answer": "6:15→a quarter past six · 8:45→a quarter to nine · 3:30→half past three · 9:50→ten to ten",
+          "answer": "6:15→a quarter past six · 12:45→a quarter to one · 3:30→half past three · 9:50→ten to ten",
           "audio": null,
-          "memo": "≤30 分用 past；>30 分用 to，分钟用 60 减、小时加 1"
+          "memo": "≤30 分用 past；>30 分用 to 且小时+1（12:45 回到 1 点 → a quarter to one）"
         },
         {
           "id": "G72B-02",
-          "type": "PAIR",
+          "type": "SPOT",
           "tier": "A",
-          "skill": "past / to 倒读进阶（含 12:45 跨点）",
-          "stem": "Match each digital clock with its past / to phrase.",
-          "topLabel": "CLOCK",
-          "botLabel": "PAST / TO",
-          "pairs": [
-            ["12:45", "a quarter to one"],
-            ["7:40", "twenty to eight"],
-            ["2:55", "five to three"],
-            ["4:20", "twenty past four"]
-          ],
-          "answer": "12:45→a quarter to one · 7:40→twenty to eight · 2:55→five to three · 4:20→twenty past four",
+          "skill": "具体时刻介词用 at",
+          "topic": "Time Prep",
+          "stem": "Find the 1 wrong word on the chart, then fix it.",
+          "words": ["Our", "first", "class", "starts", "in", "twenty", "to", "nine."],
+          "wrongIdx": 4,
+          "choices": ["at", "on", "for"],
+          "answer": "at",
           "audio": null,
-          "memo": "超过 30 分用 to 且小时+1：12:45→to one，7:40→twenty to eight，2:55→five to three"
+          "memo": "具体钟点（8:40 = twenty to nine）前必须用介词 at"
         },
         {
           "id": "G72B-03",
+          "type": "SPOT",
+          "tier": "A",
+          "skill": "差 5 分到 11 点用 to 不用 past",
+          "topic": "Past vs To",
+          "stem": "Find the 1 wrong word on the chart, then fix it.",
+          "words": ["It", "is", "10:55,", "so", "it's", "five", "past", "eleven."],
+          "wrongIdx": 6,
+          "choices": ["to", "after", "at"],
+          "answer": "to",
+          "audio": null,
+          "memo": "10:55 是差 5 分到 11 点，用 to 不用 past → five to eleven"
+        },
+        {
+          "id": "G72B-04",
           "type": "CHECK",
           "tier": "A",
           "skill": "12:45 倒读防错",
@@ -58,39 +68,31 @@
           "memo": "12:45 过了 12 点回到 1 点 → a quarter to one"
         },
         {
-          "id": "G72B-04",
-          "type": "CHOOSE",
-          "tier": "A",
-          "skill": "差 5 分到 11 点",
-          "stem": "It is 10:55 now. We can also say it is ＿＿＿.",
-          "answer": "five to eleven",
-          "options": "five past eleven / fifty-five to eleven",
-          "audio": null,
-          "memo": "55 分超过 30 分：60-55=5，小时 10+1=11 → five to eleven"
-        },
-        {
           "id": "G72B-05",
-          "type": "ORDER",
+          "type": "CHECK",
           "tier": "A",
-          "skill": "时刻介词 at + 倒读造句",
-          "stem": "Put the words in the right sentence order.",
-          "answer": "Our class begins at twenty to nine.",
-          "options": "Our class | begins | at | twenty to nine.",
+          "skill": "7:40 倒读 twenty to eight",
+          "stem": "The school bus arrives at ＿＿＿ (7:40).",
+          "shown": "twenty to eight",
+          "isCorrect": true,
+          "answer": "twenty to eight",
+          "options": "twenty past seven / forty to eight",
           "audio": null,
-          "memo": "具体钟点前用介词 at，8:40 = twenty to nine"
+          "memo": "60-40=20，小时 7+1=8 → twenty to eight，完全正确盖 PASS"
         },
         {
           "id": "G72B-06",
-          "type": "CHECK",
+          "type": "SPOT",
           "tier": "B",
           "skill": "[B] a.m. 不与 in the morning 重复",
-          "stem": "I usually wake up ＿＿＿.",
-          "shown": "at six a.m. in the morning",
-          "isCorrect": false,
+          "topic": "Time Boss",
+          "stem": "Find the 1 wrong part on the chart, then fix it.",
+          "words": ["I", "usually", "wake", "up", "at six a.m. in the morning."],
+          "wrongIdx": 4,
+          "choices": ["at six a.m.", "in six a.m.", "on six a.m."],
           "answer": "at six a.m.",
-          "options": "at six a.m. / in six a.m. / on six a.m.",
           "audio": null,
-          "memo": "【B 压轴】a.m. 本身就是上午，不与 in the morning 连用；具体时刻前用 at"
+          "memo": "【B 压轴】a.m. 本身就表示上午，绝不与 in the morning 重复连用"
         }
       ]
     },
@@ -128,54 +130,58 @@
           "choices": ["brush", "brushing", "brushed"],
           "answer": "brush",
           "audio": null,
-          "memo": "划线提问：疑问词 + 一般疑问句，有 does 后实义动词必须还原为 brush"
+          "memo": "特殊疑问句里已有 does，后面实义动词必须还原为原形 brush"
         },
         {
           "id": "G72B-09",
-          "type": "CHOOSE",
+          "type": "SPOT",
           "tier": "A",
-          "skill": "How often 问频率",
-          "stem": "—＿＿＿ do you visit your grandparents? —Once a month.",
-          "answer": "How often",
-          "options": "How long / What time",
+          "skill": "复数主语特殊疑问句用 do",
+          "topic": "Do vs Does",
+          "stem": "Find the 1 wrong word on the chart, then fix it.",
+          "words": ["What", "time", "does", "your", "parents", "get", "home", "every", "day?"],
+          "wrongIdx": 2,
+          "choices": ["do", "are", "is"],
+          "answer": "do",
           "audio": null,
-          "memo": "Once a month 表示频率，必须用 How often 提问"
+          "memo": "主语 your parents 是复数，特殊疑问句助动词用 do 不用 does"
         },
         {
           "id": "G72B-10",
-          "type": "ORDER",
+          "type": "CHECK",
           "tier": "A",
-          "skill": "When 特殊疑问句语序",
+          "skill": "How often 问频率",
+          "stem": "—＿＿＿ do you visit your grandparents? —Once a month.",
+          "shown": "How often",
+          "isCorrect": true,
+          "answer": "How often",
+          "options": "How long / What time",
+          "audio": null,
+          "memo": "Once a month 表示频率，用 How often 提问完全正确，盖 PASS"
+        },
+        {
+          "id": "G72B-11",
+          "type": "CHECK",
+          "tier": "A",
+          "skill": "问日期用 When 不用 What time",
+          "stem": "—＿＿＿ is your school sports day? —On Oct. 15th.",
+          "shown": "What time",
+          "isCorrect": false,
+          "answer": "When",
+          "options": "When / How often / Where",
+          "audio": null,
+          "memo": "答语是具体日期 On Oct. 15th，只能用 When，不能用 What time"
+        },
+        {
+          "id": "G72B-12",
+          "type": "ORDER",
+          "tier": "B",
+          "skill": "[B] When 特殊疑问句完整语序",
           "stem": "Build the question for: \"He goes to the club on Fridays.\"",
           "answer": "When does he go to the club?",
           "options": "When | does | he | go | to the club?",
           "audio": null,
-          "memo": "问星期用 When，助动词 does 后动词还原为 go"
-        },
-        {
-          "id": "G72B-11",
-          "type": "ORDER",
-          "tier": "A",
-          "skill": "What time 复数主语语序",
-          "stem": "Build the question for: \"They get home at six.\"",
-          "answer": "What time do your parents get home?",
-          "options": "What time | do | your parents | get home?",
-          "audio": null,
-          "memo": "主语 your parents 是复数，助动词用 do"
-        },
-        {
-          "id": "G72B-12",
-          "type": "SPOT",
-          "tier": "B",
-          "skill": "[B] When vs What time 问日期区分",
-          "topic": "When vs Time",
-          "stem": "Find the 1 wrong part on the chart, then fix it.",
-          "words": ["What time", "is", "your", "school", "sports", "day?", "—On", "Oct.", "15th."],
-          "wrongIdx": 0,
-          "choices": ["When", "How often", "Where"],
-          "answer": "When",
-          "audio": null,
-          "memo": "【B 压轴】答语是具体日期 On Oct. 15th，只能用 When，不能用 What time"
+          "memo": "【B 压轴】问星期用 When + 助动词 does + 主语 he + 动词原形 go"
         }
       ]
     },
@@ -217,6 +223,20 @@
         },
         {
           "id": "G72B-15",
+          "type": "SPOT",
+          "tier": "A",
+          "skill": "频率副词位于实义动词之前",
+          "topic": "Word Order",
+          "stem": "Find the 1 wrong part on the chart, then fix it.",
+          "words": ["They", "watch seldom", "TV", "on", "school", "nights."],
+          "wrongIdx": 1,
+          "choices": ["seldom watch", "watch never", "are seldom watch"],
+          "answer": "seldom watch",
+          "audio": null,
+          "memo": "频率副词 seldom 必须放在实义动词 watch 之前 → seldom watch"
+        },
+        {
+          "id": "G72B-16",
           "type": "CHECK",
           "tier": "A",
           "skill": "never 本身否定不再加 doesn't",
@@ -229,39 +249,28 @@
           "memo": "never 本身含否定，不再加 doesn't，且三单 He 让动词变 eats"
         },
         {
-          "id": "G72B-16",
-          "type": "CHOOSE",
-          "tier": "A",
-          "skill": "be + never 语序",
-          "stem": "David ＿＿＿ late for class, so all teachers trust him.",
-          "answer": "is never",
-          "options": "never is / doesn't never",
-          "audio": null,
-          "memo": "频率副词 never 放在 be 动词 is 之后"
-        },
-        {
           "id": "G72B-17",
-          "type": "ORDER",
-          "tier": "A",
-          "skill": "频率副词位于实义动词前",
-          "stem": "Put the words in the right sentence order.",
-          "answer": "They seldom watch TV after school.",
-          "options": "They | seldom | watch TV | after school.",
-          "audio": null,
-          "memo": "频率副词 seldom 放在实义动词 watch 之前"
-        },
-        {
-          "id": "G72B-18",
           "type": "CHECK",
-          "tier": "B",
-          "skill": "[B] 频率副词位于情态动词之后",
+          "tier": "A",
+          "skill": "频率副词位于情态动词之后",
           "stem": "You ＿＿＿ ask me for help when you need it.",
           "shown": "can always",
           "isCorrect": true,
           "answer": "can always",
           "options": "always can / can to always",
           "audio": null,
-          "memo": "【B 压轴】频率副词位于情态动词 / 助动词之后、实义动词之前 → can always，盖 PASS"
+          "memo": "频率副词位于情态动词 can 之后、实义动词之前 → can always，盖 PASS"
+        },
+        {
+          "id": "G72B-18",
+          "type": "ORDER",
+          "tier": "B",
+          "skill": "[B] be + never + 因果句综合语序",
+          "stem": "Put the words in the right sentence order.",
+          "answer": "David is never late for class, so teachers trust him.",
+          "options": "David | is never | late for class, | so | teachers trust him.",
+          "audio": null,
+          "memo": "【B 压轴】be 动词 is + 频率副词 never，再由 so 引出结果"
         }
       ]
     },
@@ -303,6 +312,20 @@
         },
         {
           "id": "G72B-21",
+          "type": "SPOT",
+          "tier": "A",
+          "skill": "twelfth 拼写 ve 变 f",
+          "topic": "Ordinals",
+          "stem": "Find the 1 wrong word on the chart, then fix it.",
+          "words": ["December", "is", "the", "twelveth", "month", "of", "the", "year."],
+          "wrongIdx": 3,
+          "choices": ["twelfth", "twelve", "twelvth"],
+          "answer": "twelfth",
+          "audio": null,
+          "memo": "twelve 去 ve 变 f 再加 th → twelfth"
+        },
+        {
+          "id": "G72B-22",
           "type": "CHECK",
           "tier": "A",
           "skill": "具体日期 on + 序数缩写",
@@ -315,39 +338,31 @@
           "memo": "12 的序数词是 twelfth（缩写 12th），具体某天用 on，盖 PASS"
         },
         {
-          "id": "G72B-22",
-          "type": "DRAG",
-          "tier": "A",
-          "skill": "拼写 twelfth（ve 变 f）",
-          "stem": "December is the ＿＿＿＿＿＿＿ month of the year. (12th)",
-          "answer": "twelfth",
-          "options": "t · w · e · l · f · t · h · v",
-          "audio": null,
-          "memo": "twelve 去 ve 变 f 再加 th → twelfth"
-        },
-        {
           "id": "G72B-23",
-          "type": "DRAG",
+          "type": "CHECK",
           "tier": "A",
-          "skill": "拼写 twentieth（y 变 ie 加 th）",
-          "stem": "Today is my cousin's ＿＿＿＿＿＿＿＿＿ birthday. (20th)",
+          "skill": "整十序数词 y 变 ie 加 th",
+          "stem": "Today is my cousin's ＿＿＿ birthday. (20th)",
+          "shown": "twentyth",
+          "isCorrect": false,
           "answer": "twentieth",
-          "options": "t · w · e · n · t · i · e · t · h · y",
+          "options": "twentieth / twenty / twentith",
           "audio": null,
           "memo": "整十序数词把 y 变 ie 再加 th → twentieth"
         },
         {
           "id": "G72B-24",
-          "type": "CHECK",
+          "type": "SPOT",
           "tier": "B",
           "skill": "[B] 物主代词后去 the + ninth 拼写",
-          "stem": "Welcome to ＿＿＿ birthday party!",
-          "shown": "my the ninth",
-          "isCorrect": false,
+          "topic": "Ordinal Boss",
+          "stem": "Find the 1 wrong part on the chart, then fix it.",
+          "words": ["Welcome", "to", "my the ninth", "birthday", "party!"],
+          "wrongIdx": 2,
+          "choices": ["my ninth", "my nineth", "the my ninth"],
           "answer": "my ninth",
-          "options": "my ninth / my nineth / the my ninth",
           "audio": null,
-          "memo": "【B 压轴】序数词前有物主代词 my 时不再加 the，且 nine 去 e 加 th → my ninth"
+          "memo": "【B 压轴】序数词前有物主代词 my 时绝不再加 the，且 nine 去 e 加 th → my ninth"
         }
       ]
     },
@@ -375,47 +390,57 @@
         },
         {
           "id": "G72B-26",
-          "type": "CHOOSE",
+          "type": "SPOT",
           "tier": "A",
-          "skill": "分子大于 1 分母加 s",
-          "stem": "＿＿＿ of the books in this room are storybooks. (2/3)",
-          "answer": "Two thirds",
-          "options": "Two third / Second thirds",
+          "skill": "四十 forty 没有 u",
+          "topic": "Spelling Trap",
+          "stem": "Find the 1 wrong word on the chart, then fix it.",
+          "words": ["There", "are", "fourty", "students", "in", "our", "class."],
+          "wrongIdx": 2,
+          "choices": ["forty", "fourteen", "fortieth"],
+          "answer": "forty",
           "audio": null,
-          "memo": "三分之二分子为 2（大于 1），分母序数词加 s → Two thirds"
+          "memo": "四十 forty 中间没有 u，千万别受 four 干扰写成 fourty"
         },
         {
           "id": "G72B-27",
-          "type": "CHOOSE",
+          "type": "SPOT",
           "tier": "A",
-          "skill": "概数 thousands of",
-          "stem": "＿＿＿ tourists visit this ancient town every summer.",
-          "answer": "Thousands of",
-          "options": "Two thousands / Thousand of",
+          "skill": "分数分子大于 1 分母加 s",
+          "topic": "Fractions",
+          "stem": "Find the 1 wrong part on the chart, then fix it.",
+          "words": ["Two third", "of", "the", "books", "here", "are", "storybooks."],
+          "wrongIdx": 0,
+          "choices": ["Two thirds", "Second thirds", "Two three"],
+          "answer": "Two thirds",
           "audio": null,
-          "memo": "表示「成千上万」概数时加 s 加 of → Thousands of"
+          "memo": "三分之二分子为 2（大于 1），分母序数词必须加 s → Two thirds"
         },
         {
           "id": "G72B-28",
-          "type": "TYPE",
+          "type": "CHECK",
           "tier": "A",
-          "skill": "两位数序数词转数字",
-          "stem": "Our classroom is on the thirty-second floor = ＿＿＿ F",
-          "answer": "32",
-          "options": "",
+          "skill": "概数 thousands of",
+          "stem": "＿＿＿ tourists visit this ancient town every summer.",
+          "shown": "Thousands of",
+          "isCorrect": true,
+          "answer": "Thousands of",
+          "options": "Two thousands / Thousand of",
           "audio": null,
-          "memo": "两位数序数词只变个位：thirty-second = 32nd"
+          "memo": "表示「成千上万」概数时加 s 加 of → Thousands of，盖 PASS"
         },
         {
           "id": "G72B-29",
-          "type": "DRAG",
+          "type": "CHECK",
           "tier": "A",
-          "skill": "拼写 forty（没有 u）",
-          "stem": "There are ＿＿＿＿＿ students in our class. (40)",
-          "answer": "forty",
-          "options": "f · o · r · t · y · u · e · n",
+          "skill": "两位数序数词只变个位",
+          "stem": "Our classroom is on the ＿＿＿ floor. (32nd)",
+          "shown": "thirtieth-second",
+          "isCorrect": false,
+          "answer": "thirty-second",
+          "options": "thirty-second / thirty-two / thirtieth-two",
           "audio": null,
-          "memo": "四十 forty 中间没有 u，别和 four 混淆"
+          "memo": "两位数序数词十位保持基数词、只变个位 → thirty-second"
         },
         {
           "id": "G72B-30",

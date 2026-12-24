@@ -1,7 +1,7 @@
 {
   "id": "g7-1b",
   "title": "G7 · 1B Pronouns, Be & Present",
-  "subtitle": "初一第1节下半 · 专题 3 / 4 / 5 / 6 · 30 题 (每卡 5A+1B)",
+  "subtitle": "初一第1节下半 · 专题 3 / 4 / 5 / 6 · 30 题 (固定节奏 5A+1B)",
   "badge": "L1 · PART B",
   "wards": [
     {
@@ -42,6 +42,20 @@
         },
         {
           "id": "G71B-03",
+          "type": "SPOT",
+          "tier": "A",
+          "skill": "teach sb. sth. 动词后用宾格",
+          "topic": "Object Pronoun",
+          "stem": "Find the 1 wrong word on the chart, then fix it.",
+          "words": ["Miss", "Li", "teaches", "our", "English", "every", "Monday."],
+          "wrongIdx": 3,
+          "choices": ["us", "we", "ours"],
+          "answer": "us",
+          "audio": null,
+          "memo": "teach sb. sth. 动词后接人称代词宾格 us，不能用形容词性物主代词 our"
+        },
+        {
+          "id": "G71B-04",
           "type": "CHECK",
           "tier": "A",
           "skill": "电话用语 this 指自己",
@@ -54,37 +68,28 @@
           "memo": "英文电话用语中用 this 指代自己，that 指代对方，盖 PASS"
         },
         {
-          "id": "G71B-04",
-          "type": "CHOOSE",
-          "tier": "A",
-          "skill": "指示代词 that 替代不可数名词",
-          "stem": "The weather in Kunming is much warmer than ＿＿＿ in Harbin.",
-          "answer": "that",
-          "options": "it / those",
-          "audio": null,
-          "memo": "比较句中用 that 替代上文提到的单数或不可数名词 weather"
-        },
-        {
           "id": "G71B-05",
-          "type": "ORDER",
+          "type": "CHECK",
           "tier": "A",
-          "skill": "pass sth. to sb.(宾格)",
-          "stem": "Put the words in the right sentence order.",
-          "answer": "Please pass that blue pen to him.",
-          "options": "Please | pass | that blue pen | to | him.",
+          "skill": "比较句中 that 替代不可数名词",
+          "stem": "The weather in Kunming is much warmer than ＿＿＿ in Harbin.",
+          "shown": "it",
+          "isCorrect": false,
+          "answer": "that",
+          "options": "that / those / one",
           "audio": null,
-          "memo": "介词 to 后接人称代词宾格 him"
+          "memo": "比较句中用 that 替代上文提到的同类单数或不可数名词 weather"
         },
         {
           "id": "G71B-06",
-          "type": "CHOOSE",
+          "type": "ORDER",
           "tier": "B",
-          "skill": "[B] 动词后双宾格 + 介词后宾格",
-          "stem": "Miss Li teaches ＿＿＿ English, and we all like listening to ＿＿＿.",
-          "answer": "us; her",
-          "options": "our; her / us; she",
+          "skill": "[B] 双宾语与介词宾格完整语序",
+          "stem": "Put the words in the right sentence order.",
+          "answer": "Please pass that blue pen to him right now.",
+          "options": "Please | pass | that blue pen | to him | right now.",
           "audio": null,
-          "memo": "【B 压轴】teach sb. sth. 用宾格 us（不是 our）；介词 to 后用宾格 her"
+          "memo": "【B 压轴】pass sth. to sb. 介词 to 后必须接宾格 him"
         }
       ]
     },
@@ -126,6 +131,20 @@
         },
         {
           "id": "G71B-09",
+          "type": "SPOT",
+          "tier": "A",
+          "skill": "名物代 yours 替代 your bike",
+          "topic": "Possessive",
+          "stem": "Find the 1 wrong word on the chart, then fix it.",
+          "words": ["My", "bike", "is", "broken.", "May", "I", "borrow", "your?"],
+          "wrongIdx": 7,
+          "choices": ["yours?", "you?", "yourself?"],
+          "answer": "yours?",
+          "audio": null,
+          "memo": "后面没有名词 bike，必须用名词性物主代词 yours"
+        },
+        {
+          "id": "G71B-10",
           "type": "CHECK",
           "tier": "A",
           "skill": "双重所有格 of mine",
@@ -138,26 +157,17 @@
           "memo": "双重所有格 of 后必须用名词性物主代词 mine"
         },
         {
-          "id": "G71B-10",
-          "type": "CHOOSE",
-          "tier": "A",
-          "skill": "名词性物主代词 yours",
-          "stem": "My bike is broken. May I borrow ＿＿＿ for a minute?",
-          "answer": "yours",
-          "options": "your / you",
-          "audio": null,
-          "memo": "空格后没有名词，用名词性物主代词 yours 相当于 your bike"
-        },
-        {
           "id": "G71B-11",
-          "type": "ORDER",
+          "type": "CHECK",
           "tier": "A",
-          "skill": "物主代词综合造句",
-          "stem": "Put the words in the right sentence order.",
-          "answer": "This is my dictionary, and that one is hers.",
-          "options": "This is | my dictionary, | and | that one | is hers.",
+          "skill": "形物代与名物代辨析",
+          "stem": "This dictionary is not mine; it is ＿＿＿.",
+          "shown": "hers",
+          "isCorrect": true,
+          "answer": "hers",
+          "options": "her / she",
           "audio": null,
-          "memo": "前面有名词用 my，后面无名词用 hers"
+          "memo": "空格后无名词，用名词性物主代词 hers（= her dictionary），盖 PASS"
         },
         {
           "id": "G71B-12",
@@ -213,6 +223,20 @@
         },
         {
           "id": "G71B-15",
+          "type": "SPOT",
+          "tier": "A",
+          "skill": "复数主语 your parents 用 Are",
+          "topic": "Be Question",
+          "stem": "Find the 1 wrong word on the chart, then fix it.",
+          "words": ["Is", "your", "parents", "at", "home", "this", "evening?"],
+          "wrongIdx": 0,
+          "choices": ["Are", "Am", "Do"],
+          "answer": "Are",
+          "audio": null,
+          "memo": "主语 your parents 是复数，一般疑问句开头用 Are"
+        },
+        {
+          "id": "G71B-16",
           "type": "CHECK",
           "tier": "A",
           "skill": "肯定简略回答不缩写",
@@ -225,7 +249,7 @@
           "memo": "肯定简略回答绝对不能缩写，必须写 Yes, he is."
         },
         {
-          "id": "G71B-16",
+          "id": "G71B-17",
           "type": "CHECK",
           "tier": "A",
           "skill": "am not 正确写法",
@@ -236,17 +260,6 @@
           "options": "I amn't / I not",
           "audio": null,
           "memo": "am 与 not 不能缩成 amn't，必须写成 I'm not，写对了盖 PASS"
-        },
-        {
-          "id": "G71B-17",
-          "type": "ORDER",
-          "tier": "A",
-          "skill": "be 动词一般疑问句",
-          "stem": "Put the words in the right sentence order.",
-          "answer": "Are your parents at home this evening?",
-          "options": "Are | your parents | at home | this evening?",
-          "audio": null,
-          "memo": "be 动词一般疑问句把 Are 提到句首"
         },
         {
           "id": "G71B-18",
@@ -302,6 +315,20 @@
         },
         {
           "id": "G71B-21",
+          "type": "SPOT",
+          "tier": "A",
+          "skill": "and 连接并列三单谓语",
+          "topic": "Parallel Verb",
+          "stem": "Find the 1 wrong word on the chart, then fix it.",
+          "words": ["Grandpa", "often", "reads", "books", "and", "drink", "tea."],
+          "wrongIdx": 5,
+          "choices": ["drinks", "drinking", "to drink"],
+          "answer": "drinks",
+          "audio": null,
+          "memo": "主语 Grandpa 是三单，and 连接的两个并列谓语都要变三单 → reads ... and drinks"
+        },
+        {
+          "id": "G71B-22",
           "type": "CHECK",
           "tier": "A",
           "skill": "do 兼具助动词与实义动词",
@@ -314,26 +341,17 @@
           "memo": "doesn't 是助动词，do 是实义动词「做」，组合完全正确盖 PASS"
         },
         {
-          "id": "G71B-22",
-          "type": "CHOOSE",
-          "tier": "A",
-          "skill": "and 连接并列三单谓语",
-          "stem": "Grandpa often ＿＿＿ newspapers and ＿＿＿ tea in the morning.",
-          "answer": "reads; drinks",
-          "options": "reads; drink / read; drinks",
-          "audio": null,
-          "memo": "主语 Grandpa 是三单，and 连接的两个并列谓语都要加 s"
-        },
-        {
           "id": "G71B-23",
-          "type": "ORDER",
+          "type": "CHECK",
           "tier": "A",
-          "skill": "辅音+y 变三单造句",
-          "stem": "Put the words in the right sentence order.",
-          "answer": "She studies English before breakfast every day.",
-          "options": "She | studies | English | before breakfast | every day.",
+          "skill": "辅音+y 变三单 studies",
+          "stem": "She ＿＿＿ English before breakfast every day.",
+          "shown": "studys",
+          "isCorrect": false,
+          "answer": "studies",
+          "options": "studies / study / studying",
           "audio": null,
-          "memo": "study 辅音+y 结尾变三单 → studies"
+          "memo": "study 是辅音字母+y 结尾，变三单要改 y 为 i 加 es → studies"
         },
         {
           "id": "G71B-24",
@@ -389,6 +407,20 @@
         },
         {
           "id": "G71B-27",
+          "type": "SPOT",
+          "tier": "A",
+          "skill": "with 伴随结构就远原则",
+          "topic": "Subject Trap",
+          "stem": "Find the 1 wrong word on the chart, then fix it.",
+          "words": ["The", "girl", "with", "two", "dogs", "walk", "here", "every", "night."],
+          "wrongIdx": 5,
+          "choices": ["walks", "walking", "to walk"],
+          "answer": "walks",
+          "audio": null,
+          "memo": "with two dogs 是伴随修饰语，真正主语是单数 The girl → walks"
+        },
+        {
+          "id": "G71B-28",
           "type": "CHECK",
           "tier": "A",
           "skill": "Does 提问简略否定回答",
@@ -401,39 +433,28 @@
           "memo": "Does 提问，否定简略回答用 No, he doesn't. 盖 PASS"
         },
         {
-          "id": "G71B-28",
-          "type": "CHOOSE",
-          "tier": "A",
-          "skill": "否定还原 + 肯定变三单对比",
-          "stem": "My uncle ＿＿＿ work on Sundays. He ＿＿＿ at home.",
-          "answer": "doesn't; stays",
-          "options": "don't; stays / doesn't; stay",
-          "audio": null,
-          "memo": "主语 My uncle 是三单：否定用 doesn't，肯定句动词 stay 变 stays"
-        },
-        {
           "id": "G71B-29",
-          "type": "ORDER",
+          "type": "CHECK",
           "tier": "A",
-          "skill": "Does 一般疑问句语序",
-          "stem": "Put the words in the right sentence order.",
-          "answer": "Does your father go fishing on weekends?",
-          "options": "Does | your father | go fishing | on weekends?",
+          "skill": "三单否定用 doesn't",
+          "stem": "My uncle ＿＿＿ work on Sundays. He stays at home.",
+          "shown": "don't",
+          "isCorrect": false,
+          "answer": "doesn't",
+          "options": "doesn't / isn't / not",
           "audio": null,
-          "memo": "三单一般疑问句：Does + 主语 + 动词原形"
+          "memo": "主语 My uncle 是第三人称单数，实义动词否定必须用 doesn't"
         },
         {
           "id": "G71B-30",
-          "type": "CHECK",
+          "type": "ORDER",
           "tier": "B",
-          "skill": "[B] with 伴随结构就远原则",
-          "stem": "The girl with two big dogs ＿＿＿ in the park every night.",
-          "shown": "walk",
-          "isCorrect": false,
-          "answer": "walks",
-          "options": "walks / walking / to walk",
+          "skill": "[B] Does 一般疑问句完整语序",
+          "stem": "Put the words in the right sentence order.",
+          "answer": "Does your father often go fishing on weekends?",
+          "options": "Does | your father | often | go fishing | on weekends?",
           "audio": null,
-          "memo": "【B 压轴】with two big dogs 是干扰修饰语，真正主语是单数 The girl → walks"
+          "memo": "【B 压轴】三单一般疑问句：Does + 主语 + 频率副词 + 动词原形"
         }
       ]
     }

@@ -2044,7 +2044,8 @@ function allocateCaseForSeat(seat){
         picked.push(q); chosenIds.add(q.id);
       }
     }
-    picked = shuffle(picked);
+    const isStructPool = allQ.some(x => ['PAIR','SPOT','CHECK','ORDER'].includes(x.type));
+    picked = isStructPool ? orderStructuredCard(picked) : shuffle(picked);
   }
 
   picked.forEach(q => { state.qUseCount[q.id] = (state.qUseCount[q.id] || 0) + 1; });
@@ -2524,6 +2525,15 @@ function toggleMute(){
 }
 
 /* ---------------- run ---------------- */
+function orderStructuredCard(qs){
+  const pri = { PAIR: 0, SPOT: 1, CHECK: 2, ORDER: 3, CHOOSE: 4, DRAG: 5, TYPE: 6 };
+  const a = qs.filter(x => x.tier !== 'B');
+  const b = shuffle(qs.filter(x => x.tier === 'B'));
+  const groups = {};
+  a.forEach(x => { const p = pri[x.type] ?? 9; (groups[p] = groups[p] || []).push(x); });
+  const orderedA = Object.keys(groups).sort((x,y)=>+x-+y).flatMap(k => shuffle(groups[k]));
+  return [...orderedA, ...b];
+}
 function pickQuestions(seat, ward){
   const q = ward.q.slice();
   const deckSeen = state.deckPlayed[ward.id] || [];
@@ -2544,7 +2554,7 @@ function pickQuestions(seat, ward){
     const want = Math.min(6, q.length);
     let pool = shuffle(fresh);
     if(pool.length < want) pool = pool.concat(shuffle(q.filter(x=> !pool.includes(x))));
-    chosen = pool.slice(0, want);
+    chosen = orderStructuredCard(pool.slice(0, want));
   }
   state.deckPlayed[ward.id] = [...new Set([...deckSeen, ...chosen.map(x=>x.id)])];
   if(state.deckPlayed[ward.id].length >= q.length) state.deckPlayed[ward.id] = [];
@@ -3907,13 +3917,16 @@ function sStart(i, reuse){
   const ward = DATA.wards.find(x=>x.id === cfg.id);
   if(!ward){ sToast('Ward data missing.'); return; }
 
+  const isStructured = ward.q.some(x => ['PAIR','SPOT','CHECK','ORDER'].includes(x.type));
   if(!reuse || !sSets[cfg.id] || !sSets[cfg.id].length){
     const takeN = Math.min(cfg.n, ward.q.length);
-    sSets[cfg.id] = sShuf(ward.q).slice(0, takeN).map(q=>q.id);   // 本次打开期间锁定同一批题
+    const base = isStructured ? ward.q.slice(0, takeN) : sShuf(ward.q).slice(0, takeN);
+    sSets[cfg.id] = base.map(q=>q.id);   // 本次打开期间锁定同一批题
   }
   const map = {}; ward.q.forEach(q=> map[q.id] = q);
   S.wi = i;
-  S.qs = sShuf(sSets[cfg.id]).map(id=> map[id]).filter(Boolean);  // 每局重排顺序
+  const rawQs = sSets[cfg.id].map(id=> map[id]).filter(Boolean);
+  S.qs = isStructured ? orderStructuredCard(rawQs) : sShuf(rawQs);  // 经典包随机顺序；结构化卡带固定节奏
   S.ans = []; S.wrong = []; S.i = 0; S.hearts = 3; S.elites = 0; S.justStarted = true;
 
   clearTimeout(S.nextT); S.nextT = null;
