@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>夜班医生 · 初一英语语法课堂游戏（教师分享版）</title>
+<style>
+  :root{--bg:#081216;--panel:#102027;--line:rgba(130,224,205,.22);--text:#ebf7f5;--muted:#8eb1ae;--mint:#3ddba7;--amber:#ffc15e;--cyan:#53d8fb;}
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;min-height:100vh;background:radial-gradient(circle at 50% 0%,#12313b 0%,#081216 70%);
+    color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Segoe UI",sans-serif;display:flex;align-items:center;justify-content:center;padding:24px;}
+  .wrap{width:min(880px,100%);display:flex;flex-direction:column;gap:18px;}
+  .hero{background:linear-gradient(180deg,rgba(20,42,50,.92),rgba(11,24,29,.95));border:1.5px solid var(--line);
+    border-radius:22px;padding:28px 30px;box-shadow:0 24px 60px rgba(0,0,0,.5);}
+  .badge-row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;}
+  .pill{padding:4px 11px;border-radius:999px;font-size:11.5px;font-weight:800;border:1px solid rgba(61,219,167,.45);
+    background:rgba(61,219,167,.12);color:#9bf7d8;}
+  .pill.amber{border-color:rgba(255,193,94,.48);background:rgba(255,193,94,.13);color:#ffe09c;}
+  .pill.cyan{border-color:rgba(83,216,251,.48);background:rgba(83,216,251,.13);color:#b8f1ff;}
+  h1{margin:0;font-size:32px;font-weight:900;letter-spacing:.02em;}
+  h1 span{color:var(--mint);}
+  .sub{margin:8px 0 0;font-size:14.5px;line-height:1.6;color:var(--muted);}
+
+  .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:22px;}
+  @media (max-width:680px){.cards{grid-template-columns:1fr;}}
+  .card{display:flex;flex-direction:column;justify-content:space-between;gap:14px;padding:22px;border-radius:18px;
+    text-decoration:none;color:inherit;border:1.5px solid var(--line);background:rgba(255,255,255,.03);
+    transition:transform .16s,border-color .16s,box-shadow .16s,background .16s;}
+  .card:hover{transform:translateY(-4px);border-color:var(--mint);background:rgba(61,219,167,.08);
+    box-shadow:0 16px 34px rgba(0,0,0,.42);}
+  .card.hw:hover{border-color:var(--amber);background:rgba(255,193,94,.08);}
+  .c-ico{font-size:34px;line-height:1;}
+  .c-title{font-size:20px;font-weight:900;margin:8px 0 4px;}
+  .c-desc{font-size:13px;line-height:1.6;color:#b2cfcc;margin:0;}
+  .c-tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px;}
+  .c-tags span{font-size:11px;padding:3px 8px;border-radius:7px;background:rgba(255,255,255,.06);color:#cbe4e1;font-weight:700;}
+  .c-cta{display:inline-flex;align-items:center;justify-content:center;height:44px;border-radius:11px;
+    font-size:14.5px;font-weight:900;background:var(--mint);color:#06231a;}
+  .card.hw .c-cta{background:var(--amber);color:#2b1900;}
+
+  .guide{background:rgba(16,32,39,.85);border:1px solid var(--line);border-radius:16px;padding:18px 22px;}
+  .guide h2{margin:0 0 10px;font-size:15px;font-weight:900;color:#fff;}
+  .g-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;}
+  @media (max-width:680px){.g-grid{grid-template-columns:1fr;}}
+  .g-item{padding:11px 13px;border-radius:11px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.07);}
+  .g-item b{display:block;font-size:13px;color:#dff7f2;margin-bottom:4px;}
+  .g-item p{margin:0;font-size:12px;line-height:1.55;color:var(--muted);}
+  .foot{text-align:center;font-size:12px;color:#6c8b89;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <section class="hero">
+    <div class="badge-row">
+      <span class="pill">初一英语全套 · 570 题</span>
+      <span class="pill amber">ClassIn 纯触屏适配</span>
+      <span class="pill cyan">100% 离线单文件 · 零广告零登录</span>
+    </div>
+    <h1>🏥 夜班医生 <span>Night Shift Hospital</span></h1>
+    <p class="sub">专为初一英语语法课堂与课后刷题设计的互动游戏。内置 <b>4 套期末总复习卡带（120 题）</b> + <b>15 套单专题专场（450 题，含句子成分与五大句型 X 光切片台）</b> + <b>Numbers &amp; Dates 听力原版（60 题）</b>。</p>
+
+    <div class="cards">
+      <a class="card" href="night-shift.html">
+        <div>
+          <div class="c-ico">🏥</div>
+          <div class="c-title">课堂对战版（教师上课用）</div>
+          <p class="c-desc">打开直接进入选座洗牌抽卡大屏，支持 1–20 人动态座位（&lt;6 人个人战，≥6 人自动 2–3 队分组对抗）、24K 幸运金卡、Ask a Friend 8 秒冻钟求助、6/6 烟花颁奖。</p>
+          <div class="c-tags">
+            <span>洗牌抽卡 + 金卡</span><span>药瓶配对</span><span>病历找茬</span><span>审方盖章</span><span>句型 X 光</span>
+          </div>
+        </div>
+        <div class="c-cta">打开课堂对战版 →</div>
+      </a>
+
+      <a class="card hw" href="homework.html">
+        <div>
+          <div class="c-ico">🎒</div>
+          <div class="c-title">课后作业版（发学生独立刷）</div>
+          <p class="c-desc">打开直达单人闯关盘（隐藏团队入口），自带 <b>21 枚搞笑跨专题徽章图鉴 + 终身工牌打卡卡</b>（含 6 枚 ??? 神秘彩蛋，连输 3 次都能拿「救护车 VIP」），本地自动保存、学生之间零串号。</p>
+          <div class="c-tags">
+            <span>21 枚搞笑徽章</span><span>截屏工牌交作业</span><span>双重防丢档</span><span>一键重置</span>
+          </div>
+        </div>
+        <div class="c-cta">打开课后作业版 →</div>
+      </a>
+    </div>
+  </section>
+
+  <section class="guide">
+    <h2>📌 同事 30 秒上手指南</h2>
+    <div class="g-grid">
+      <div class="g-item">
+        <b>1. 一键切换 20 套题包</b>
+        <p>进页面点顶部 <b>📦 题包按钮</b>，可在「期末总复习 (5)」和「初一单专题 01–15」之间随时切换，每套 30 题（5 人轮抽零重复，每卡 5A+1B）。</p>
+      </div>
+      <div class="g-item">
+        <b>2. ClassIn / 电脑直接打开</b>
+        <p>用 Chrome / Edge 双击即可全屏运行，纯点按无需打字。建议把 <b>课后作业版</b> 单独发给学生，让学生截屏「🪪 终身工牌」发群打卡。</p>
+      </div>
+      <div class="g-item">
+        <b>3. 存档与重置</b>
+        <p>每个学生进度保存在各自设备本地，绝不互相混乱；右下角可一键导出/恢复 <code>NS1:</code> 存档码，也可点击「重置全部记录」重新挑战。</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="foot">Night Shift Hospital · Grade 7 Edition (v3.6) · 推荐 Chrome / Edge 打开</div>
+</div>
+</body>
+</html>
