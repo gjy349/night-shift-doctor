@@ -3,8 +3,8 @@
   "group": "topic",
   "mechanic": "SYNTAX",
   "title": "T15 · 句子成分与五大句型",
-  "subtitle": "初一专题 15 · 🔬 句型 X 光切片专场 · 30 题 (每卡 5A+1B)",
-  "badge": "🔬 X-RAY",
+  "subtitle": "初一专题 15 · 🩻 剪赘肉 + 查成分 + 判句型 · 30 题 (每卡 5A+1B)",
+  "badge": "🩻 X-RAY",
   "wards": [
     {
       "id": "W1",
@@ -12,6 +12,41 @@
       "q": [
         {
           "id": "T15-01",
+          "type": "SYNTAX",
+          "kind": "TRIM",
+          "tier": "A",
+          "skill": "剪掉方式+地点状语露 SV 主干",
+          "stem": "✂️ Tap the extra modifiers to reveal the core skeleton!",
+          "sentenceParts": [
+            {"txt": "Birds", "role": "S", "label": "主语 S"},
+            {"txt": "sing", "role": "V", "label": "谓语 V"},
+            {"txt": "happily", "role": "MOD", "label": "方式状语"},
+            {"txt": "in the tall trees.", "role": "MOD", "label": "地点状语"}
+          ],
+          "answer": "Birds sing (S + V)",
+          "audio": null,
+          "memo": "剪掉方式状语 happily 和地点状语 in the tall trees，核心骨架是 Birds(S) + sing(V)！"
+        },
+        {
+          "id": "T15-02",
+          "type": "SYNTAX",
+          "kind": "TRIM",
+          "tier": "A",
+          "skill": "剪掉定语+时间状语露 SVP 主干",
+          "stem": "✂️ Tap the extra modifiers to reveal the core skeleton!",
+          "sentenceParts": [
+            {"txt": "The tall boy", "role": "S", "label": "主语 S"},
+            {"txt": "in blue", "role": "MOD", "label": "后置定语"},
+            {"txt": "looks", "role": "V", "label": "系动词 V"},
+            {"txt": "very tired", "role": "P", "label": "表语 P"},
+            {"txt": "today.", "role": "MOD", "label": "时间状语"}
+          ],
+          "answer": "The tall boy looks very tired (S + V + P)",
+          "audio": null,
+          "memo": "剪掉定语 in blue 和时间状语 today，立刻露出主系表主干：The tall boy looks very tired！"
+        },
+        {
+          "id": "T15-03",
           "type": "SYNTAX",
           "kind": "PART",
           "tier": "A",
@@ -25,16 +60,16 @@
           ],
           "answer": "P",
           "options": [
-            {"val": "P", "main": "表语 · P", "sub": "说明主语特征/状态"},
-            {"val": "O", "main": "宾语 · O", "sub": "动作承受者"},
-            {"val": "OC", "main": "宾补 · OC", "sub": "补充说明宾语"},
-            {"val": "MOD", "main": "状语 · Adv.", "sub": "时间/地点/方式"}
+            {"val": "P", "main": "表语 · P"},
+            {"val": "O", "main": "宾语 · O"},
+            {"val": "OC", "main": "宾补 · OC"},
+            {"val": "MOD", "main": "状语 · Adv."}
           ],
           "audio": null,
           "memo": "smell（闻起来）是感官系动词，后接形容词 delicious 说明主语特征 → 表语 P"
         },
         {
-          "id": "T15-02",
+          "id": "T15-04",
           "type": "SYNTAX",
           "kind": "PART",
           "tier": "A",
@@ -49,55 +84,13 @@
           ],
           "answer": "IO",
           "options": [
-            {"val": "IO", "main": "间宾 · IO", "sub": "动作给谁（人）"},
-            {"val": "DO", "main": "直宾 · DO", "sub": "动作涉及的物"},
-            {"val": "P", "main": "表语 · P", "sub": "系动词之后"},
-            {"val": "OC", "main": "宾补 · OC", "sub": "补充宾语状态"}
+            {"val": "IO", "main": "间宾 · IO"},
+            {"val": "DO", "main": "直宾 · DO"},
+            {"val": "P", "main": "表语 · P"},
+            {"val": "OC", "main": "宾补 · OC"}
           ],
           "audio": null,
           "memo": "buy sb. sth. 中：me（给人）是间接宾语 IO，a new bike（物）是直接宾语 DO"
-        },
-        {
-          "id": "T15-03",
-          "type": "SYNTAX",
-          "kind": "PART",
-          "tier": "A",
-          "skill": "keep + 宾语 + 形容词宾补 OC",
-          "stem": "What part of the sentence is in the white X-ray box?",
-          "sentenceParts": [
-            {"txt": "We", "role": "S", "label": "主语 S"},
-            {"txt": "keep", "role": "V", "label": "谓语 V"},
-            {"txt": "our classroom", "role": "O", "label": "宾语 O"},
-            {"txt": "clean", "role": "OC", "label": "宾补 OC", "focus": true},
-            {"txt": "every day.", "role": "MOD", "label": "时间状语"}
-          ],
-          "answer": "OC",
-          "options": [
-            {"val": "OC", "main": "宾补 · OC", "sub": "补充说明宾语"},
-            {"val": "DO", "main": "直宾 · DO", "sub": "双宾语中的物"},
-            {"val": "P", "main": "表语 · P", "sub": "系动词之后"},
-            {"val": "MOD", "main": "状语 · Adv.", "sub": "时间/地点/方式"}
-          ],
-          "audio": null,
-          "memo": "our classroom is clean 逻辑成立 → clean 补充说明宾语状态，作宾补 OC"
-        },
-        {
-          "id": "T15-04",
-          "type": "SYNTAX",
-          "kind": "PATTERN",
-          "tier": "A",
-          "skill": "主谓 SV（含双状语干扰）",
-          "stem": "Pick the basic sentence pattern. Watch out for modifiers!",
-          "rawText": "Birds sing happily in the tall trees.",
-          "sentenceParts": [
-            {"txt": "Birds", "role": "S", "label": "主语 S"},
-            {"txt": "sing", "role": "V", "label": "谓语 V"},
-            {"txt": "happily", "role": "MOD", "label": "方式状语"},
-            {"txt": "in the tall trees.", "role": "MOD", "label": "地点状语"}
-          ],
-          "answer": "SV",
-          "audio": null,
-          "memo": "happily 和 in the tall trees 都是状语，去掉修饰后主干只有 Birds(S) + sing(V) → S+V"
         },
         {
           "id": "T15-05",
@@ -144,6 +137,41 @@
         {
           "id": "T15-07",
           "type": "SYNTAX",
+          "kind": "TRIM",
+          "tier": "A",
+          "skill": "剪掉频率+时间状语露 SVO 主干",
+          "stem": "✂️ Tap the extra modifiers to reveal the core skeleton!",
+          "sentenceParts": [
+            {"txt": "Ben", "role": "S", "label": "主语 S"},
+            {"txt": "quickly", "role": "MOD", "label": "方式状语"},
+            {"txt": "finished", "role": "V", "label": "谓语 V"},
+            {"txt": "his homework", "role": "O", "label": "宾语 O"},
+            {"txt": "before dinner.", "role": "MOD", "label": "时间状语"}
+          ],
+          "answer": "Ben finished his homework (S + V + O)",
+          "audio": null,
+          "memo": "剪掉方式状语 quickly 和时间状语 before dinner，主干是 Ben(S) + finished(V) + his homework(O)！"
+        },
+        {
+          "id": "T15-08",
+          "type": "SYNTAX",
+          "kind": "TRIM",
+          "tier": "A",
+          "skill": "剪掉地点+时间状语露 SV 主干",
+          "stem": "✂️ Tap the extra modifiers to reveal the core skeleton!",
+          "sentenceParts": [
+            {"txt": "The sun", "role": "S", "label": "主语 S"},
+            {"txt": "rises", "role": "V", "label": "谓语 V"},
+            {"txt": "in the east", "role": "MOD", "label": "地点状语"},
+            {"txt": "every morning.", "role": "MOD", "label": "时间状语"}
+          ],
+          "answer": "The sun rises (S + V)",
+          "audio": null,
+          "memo": "剪掉地点状语 in the east 与时间状语 every morning，核心骨架只有 The sun(S) + rises(V)！"
+        },
+        {
+          "id": "T15-09",
+          "type": "SYNTAX",
           "kind": "PART",
           "tier": "A",
           "skill": "动名词作主语 S",
@@ -156,20 +184,20 @@
           ],
           "answer": "S",
           "options": [
-            {"val": "S", "main": "主语 · S", "sub": "句子谈论的主体"},
-            {"val": "V", "main": "谓语 · V", "sub": "核心动作/状态"},
-            {"val": "O", "main": "宾语 · O", "sub": "动作承受者"},
-            {"val": "MOD", "main": "状语 · Adv.", "sub": "修饰成分"}
+            {"val": "S", "main": "主语 · S"},
+            {"val": "V", "main": "谓语 · V"},
+            {"val": "O", "main": "宾语 · O"},
+            {"val": "MOD", "main": "状语 · Adv."}
           ],
           "audio": null,
           "memo": "Reading English 放在动词 helps 之前作整句话的主体 → 主语 S"
         },
         {
-          "id": "T15-08",
+          "id": "T15-10",
           "type": "SYNTAX",
           "kind": "PART",
           "tier": "A",
-          "skill": "become 系动词后表语 P",
+          "skill": "turn 变化系动词后表语 P",
           "stem": "What part of the sentence is in the white X-ray box?",
           "sentenceParts": [
             {"txt": "The leaves", "role": "S", "label": "主语 S"},
@@ -179,43 +207,20 @@
           ],
           "answer": "P",
           "options": [
-            {"val": "P", "main": "表语 · P", "sub": "说明主语变化结果"},
-            {"val": "O", "main": "宾语 · O", "sub": "动作承受者"},
-            {"val": "OC", "main": "宾补 · OC", "sub": "补充说明宾语"},
-            {"val": "MOD", "main": "状语 · Adv.", "sub": "时间/地点/方式"}
+            {"val": "P", "main": "表语 · P"},
+            {"val": "O", "main": "宾语 · O"},
+            {"val": "OC", "main": "宾补 · OC"},
+            {"val": "MOD", "main": "状语 · Adv."}
           ],
           "audio": null,
           "memo": "turn（变得）是变化类系动词，后接形容词 yellow 说明主语颜色 → 表语 P"
         },
         {
-          "id": "T15-09",
-          "type": "SYNTAX",
-          "kind": "PART",
-          "tier": "A",
-          "skill": "地点介词短语作状语",
-          "stem": "What part of the sentence is in the white X-ray box?",
-          "sentenceParts": [
-            {"txt": "The children", "role": "S", "label": "主语 S"},
-            {"txt": "played", "role": "V", "label": "谓语 V"},
-            {"txt": "games", "role": "O", "label": "宾语 O"},
-            {"txt": "in the garden.", "role": "MOD", "label": "地点状语", "focus": true}
-          ],
-          "answer": "MOD",
-          "options": [
-            {"val": "MOD", "main": "状语 · Adv.", "sub": "说明地点/时间"},
-            {"val": "O", "main": "宾语 · O", "sub": "动作承受者"},
-            {"val": "P", "main": "表语 · P", "sub": "系动词之后"},
-            {"val": "OC", "main": "宾补 · OC", "sub": "补充说明宾语"}
-          ],
-          "audio": null,
-          "memo": "in the garden 说明动作发生的地点，是介词短语作【地点状语】"
-        },
-        {
-          "id": "T15-10",
+          "id": "T15-11",
           "type": "SYNTAX",
           "kind": "PATTERN",
           "tier": "A",
-          "skill": "主系表 SVP（感官动词）",
+          "skill": "主系表 SVP（感官动词 sound）",
           "stem": "Pick the basic sentence pattern for this sentence.",
           "rawText": "This piece of music sounds wonderful.",
           "sentenceParts": [
@@ -228,41 +233,23 @@
           "memo": "sound（听起来）是系动词，后面接形容词表语 wonderful → S+V+P 主系表"
         },
         {
-          "id": "T15-11",
-          "type": "SYNTAX",
-          "kind": "PATTERN",
-          "tier": "A",
-          "skill": "主谓宾 SVO（含状语干扰）",
-          "stem": "Pick the basic sentence pattern. Watch out for modifiers!",
-          "rawText": "Ben finished his math homework quickly.",
-          "sentenceParts": [
-            {"txt": "Ben", "role": "S", "label": "主语 S"},
-            {"txt": "finished", "role": "V", "label": "谓语 V"},
-            {"txt": "his math homework", "role": "O", "label": "宾语 O"},
-            {"txt": "quickly.", "role": "MOD", "label": "方式状语"}
-          ],
-          "answer": "SVO",
-          "audio": null,
-          "memo": "quickly 是方式状语，主干为 Ben(S) + finished(V) + his math homework(O) → S+V+O"
-        },
-        {
           "id": "T15-12",
           "type": "SYNTAX",
           "kind": "PATTERN",
           "tier": "B",
-          "skill": "[B] look 作系动词 vs 实义动词陷阱",
-          "stem": "[BOSS] Pick the basic sentence pattern for this sentence.",
-          "rawText": "The tall boy in blue looks very tired today.",
+          "skill": "[B] 含后置定语+状语的 SVP 陷阱",
+          "stem": "[BOSS] Ignore modifiers! Pick the exact basic pattern.",
+          "rawText": "The milk in that blue cup tastes sweet now.",
           "sentenceParts": [
-            {"txt": "The tall boy", "role": "S", "label": "主语 S"},
-            {"txt": "in blue", "role": "MOD", "label": "定语"},
-            {"txt": "looks", "role": "V", "label": "系动词 V"},
-            {"txt": "very tired", "role": "P", "label": "表语 P"},
-            {"txt": "today.", "role": "MOD", "label": "时间状语"}
+            {"txt": "The milk", "role": "S", "label": "主语 S"},
+            {"txt": "in that blue cup", "role": "MOD", "label": "后置定语"},
+            {"txt": "tastes", "role": "V", "label": "系动词 V"},
+            {"txt": "sweet", "role": "P", "label": "表语 P"},
+            {"txt": "now.", "role": "MOD", "label": "时间状语"}
           ],
           "answer": "SVP",
           "audio": null,
-          "memo": "【B 压轴】in blue 是定语、today 是状语；look 表「看起来」是系动词 + 表语 tired → S+V+P"
+          "memo": "【B 压轴】in that blue cup 是定语、now 是状语；taste（尝起来）是系动词 + sweet 表语 → S+V+P"
         }
       ]
     },
@@ -272,6 +259,42 @@
       "q": [
         {
           "id": "T15-13",
+          "type": "SYNTAX",
+          "kind": "TRIM",
+          "tier": "A",
+          "skill": "剪掉后置定语+地点状语露 SVP 主干",
+          "stem": "✂️ Tap the extra modifiers to reveal the core skeleton!",
+          "sentenceParts": [
+            {"txt": "The girl", "role": "S", "label": "主语 S"},
+            {"txt": "with long hair", "role": "MOD", "label": "后置定语"},
+            {"txt": "is", "role": "V", "label": "系动词 V"},
+            {"txt": "my cousin", "role": "P", "label": "表语 P"},
+            {"txt": "from Nanjing.", "role": "MOD", "label": "后置定语"}
+          ],
+          "answer": "The girl is my cousin (S + V + P)",
+          "audio": null,
+          "memo": "剪掉 with long hair 和 from Nanjing 两个修饰定语，核心主干是 The girl is my cousin！"
+        },
+        {
+          "id": "T15-14",
+          "type": "SYNTAX",
+          "kind": "TRIM",
+          "tier": "A",
+          "skill": "剪掉地点+时间状语露 SVO 主干",
+          "stem": "✂️ Tap the extra modifiers to reveal the core skeleton!",
+          "sentenceParts": [
+            {"txt": "The kids", "role": "S", "label": "主语 S"},
+            {"txt": "played", "role": "V", "label": "谓语 V"},
+            {"txt": "chess", "role": "O", "label": "宾语 O"},
+            {"txt": "in the yard", "role": "MOD", "label": "地点状语"},
+            {"txt": "after lunch.", "role": "MOD", "label": "时间状语"}
+          ],
+          "answer": "The kids played chess (S + V + O)",
+          "audio": null,
+          "memo": "剪掉地点状语 in the yard 和时间状语 after lunch，主干为 The kids played chess！"
+        },
+        {
+          "id": "T15-15",
           "type": "SYNTAX",
           "kind": "PART",
           "tier": "A",
@@ -286,16 +309,16 @@
           ],
           "answer": "DO",
           "options": [
-            {"val": "DO", "main": "直宾 · DO", "sub": "教授的内容（物）"},
-            {"val": "IO", "main": "间宾 · IO", "sub": "接受者（人）"},
-            {"val": "OC", "main": "宾补 · OC", "sub": "补充说明宾语"},
-            {"val": "P", "main": "表语 · P", "sub": "系动词之后"}
+            {"val": "DO", "main": "直宾 · DO"},
+            {"val": "IO", "main": "间宾 · IO"},
+            {"val": "OC", "main": "宾补 · OC"},
+            {"val": "P", "main": "表语 · P"}
           ],
           "audio": null,
           "memo": "teach sb. sth. 中，us 是人（间宾 IO），English 是教授的学科（直宾 DO）"
         },
         {
-          "id": "T15-14",
+          "id": "T15-16",
           "type": "SYNTAX",
           "kind": "PART",
           "tier": "A",
@@ -309,39 +332,16 @@
           ],
           "answer": "V",
           "options": [
-            {"val": "V", "main": "谓语 · V", "sub": "核心动作"},
-            {"val": "S", "main": "主语 · S", "sub": "发出动作的人/物"},
-            {"val": "O", "main": "宾语 · O", "sub": "动作承受者"},
-            {"val": "P", "main": "表语 · P", "sub": "系动词之后"}
+            {"val": "V", "main": "谓语 · V"},
+            {"val": "S", "main": "主语 · S"},
+            {"val": "O", "main": "宾语 · O"},
+            {"val": "P", "main": "表语 · P"}
           ],
           "audio": null,
           "memo": "arrives（到达）是不及物动词，担任整句话的核心谓语 V"
         },
         {
-          "id": "T15-15",
-          "type": "SYNTAX",
-          "kind": "PART",
-          "tier": "A",
-          "skill": "后置定语识别",
-          "stem": "What part of the sentence is in the white X-ray box?",
-          "sentenceParts": [
-            {"txt": "The girl", "role": "S", "label": "主语 S"},
-            {"txt": "with long hair", "role": "MOD", "label": "后置定语", "focus": true},
-            {"txt": "is", "role": "V", "label": "系动词 V"},
-            {"txt": "my cousin.", "role": "P", "label": "表语 P"}
-          ],
-          "answer": "MOD",
-          "options": [
-            {"val": "MOD", "main": "定语 · Attr.", "sub": "修饰限定名词"},
-            {"val": "O", "main": "宾语 · O", "sub": "动作承受者"},
-            {"val": "P", "main": "表语 · P", "sub": "系动词之后"},
-            {"val": "V", "main": "谓语 · V", "sub": "核心动作"}
-          ],
-          "audio": null,
-          "memo": "with long hair 修饰限定 The girl（长头发的那个女孩），作后置定语"
-        },
-        {
-          "id": "T15-16",
+          "id": "T15-17",
           "type": "SYNTAX",
           "kind": "PATTERN",
           "tier": "A",
@@ -357,24 +357,6 @@
           "answer": "SVOO",
           "audio": null,
           "memo": "show sb. sth. 给某人看某物，us(人) ≠ photos(物) → S+V+IO+DO 主谓双宾"
-        },
-        {
-          "id": "T15-17",
-          "type": "SYNTAX",
-          "kind": "PATTERN",
-          "tier": "A",
-          "skill": "主谓 SV（不及物动词 + 状语）",
-          "stem": "Pick the basic sentence pattern. Watch out for modifiers!",
-          "rawText": "The sun rises in the east every morning.",
-          "sentenceParts": [
-            {"txt": "The sun", "role": "S", "label": "主语 S"},
-            {"txt": "rises", "role": "V", "label": "谓语 V"},
-            {"txt": "in the east", "role": "MOD", "label": "地点状语"},
-            {"txt": "every morning.", "role": "MOD", "label": "时间状语"}
-          ],
-          "answer": "SV",
-          "audio": null,
-          "memo": "in the east 与 every morning 都是状语，主干只有 The sun(S) + rises(V) → S+V"
         },
         {
           "id": "T15-18",
@@ -403,6 +385,43 @@
         {
           "id": "T15-19",
           "type": "SYNTAX",
+          "kind": "TRIM",
+          "tier": "A",
+          "skill": "剪掉频率+时间状语露 SVOC 主干",
+          "stem": "✂️ Tap the extra modifiers to reveal the core skeleton!",
+          "sentenceParts": [
+            {"txt": "We", "role": "S", "label": "主语 S"},
+            {"txt": "always", "role": "MOD", "label": "频率状语"},
+            {"txt": "keep", "role": "V", "label": "谓语 V"},
+            {"txt": "our room", "role": "O", "label": "宾语 O"},
+            {"txt": "clean", "role": "OC", "label": "宾补 OC"},
+            {"txt": "on Sundays.", "role": "MOD", "label": "时间状语"}
+          ],
+          "answer": "We keep our room clean (S + V + O + OC)",
+          "audio": null,
+          "memo": "剪掉 always 和 on Sundays 后，核心是 We keep our room clean（宾补结构不能剪掉 clean）！"
+        },
+        {
+          "id": "T15-20",
+          "type": "SYNTAX",
+          "kind": "TRIM",
+          "tier": "A",
+          "skill": "剪掉地点+时间状语露 SVO 主干",
+          "stem": "✂️ Tap the extra modifiers to reveal the core skeleton!",
+          "sentenceParts": [
+            {"txt": "The students", "role": "S", "label": "主语 S"},
+            {"txt": "planted", "role": "V", "label": "谓语 V"},
+            {"txt": "fifty trees", "role": "O", "label": "宾语 O"},
+            {"txt": "on the hill", "role": "MOD", "label": "地点状语"},
+            {"txt": "last spring.", "role": "MOD", "label": "时间状语"}
+          ],
+          "answer": "The students planted fifty trees (S + V + O)",
+          "audio": null,
+          "memo": "剪掉地点状语 on the hill 和时间状语 last spring，核心是 The students planted fifty trees！"
+        },
+        {
+          "id": "T15-21",
+          "type": "SYNTAX",
           "kind": "PART",
           "tier": "A",
           "skill": "ask sb. to do 中的不定式宾补 OC",
@@ -415,16 +434,16 @@
           ],
           "answer": "OC",
           "options": [
-            {"val": "OC", "main": "宾补 · OC", "sub": "补充说明宾语动作"},
-            {"val": "DO", "main": "直宾 · DO", "sub": "双宾语中的物"},
-            {"val": "P", "main": "表语 · P", "sub": "系动词之后"},
-            {"val": "MOD", "main": "状语 · Adv.", "sub": "时间/地点/方式"}
+            {"val": "OC", "main": "宾补 · OC"},
+            {"val": "DO", "main": "直宾 · DO"},
+            {"val": "P", "main": "表语 · P"},
+            {"val": "MOD", "main": "状语 · Adv."}
           ],
           "audio": null,
           "memo": "ask sb. to do sth. 中，to read aloud 是宾语 us 要做的动作 → 宾语补足语 OC"
         },
         {
-          "id": "T15-20",
+          "id": "T15-22",
           "type": "SYNTAX",
           "kind": "PART",
           "tier": "A",
@@ -438,39 +457,16 @@
           ],
           "answer": "P",
           "options": [
-            {"val": "P", "main": "表语 · P", "sub": "说明主语身份"},
-            {"val": "O", "main": "宾语 · O", "sub": "动作承受者"},
-            {"val": "S", "main": "主语 · S", "sub": "句子主体"},
-            {"val": "OC", "main": "宾补 · OC", "sub": "补充说明宾语"}
+            {"val": "P", "main": "表语 · P"},
+            {"val": "O", "main": "宾语 · O"},
+            {"val": "S", "main": "主语 · S"},
+            {"val": "OC", "main": "宾补 · OC"}
           ],
           "audio": null,
           "memo": "be 动词 is 后面的名词短语 a clever doctor 说明主语身份 → 表语 P"
         },
         {
-          "id": "T15-21",
-          "type": "SYNTAX",
-          "kind": "PART",
-          "tier": "A",
-          "skill": "let sb. do 中的原形宾补 OC",
-          "stem": "What part of the sentence is in the white X-ray box?",
-          "sentenceParts": [
-            {"txt": "Please", "role": "MOD", "label": "礼貌副词"},
-            {"txt": "let", "role": "V", "label": "谓语 V"},
-            {"txt": "him", "role": "O", "label": "宾语 O"},
-            {"txt": "go first.", "role": "OC", "label": "宾补 OC", "focus": true}
-          ],
-          "answer": "OC",
-          "options": [
-            {"val": "OC", "main": "宾补 · OC", "sub": "补充宾语动作"},
-            {"val": "DO", "main": "直宾 · DO", "sub": "双宾语中的物"},
-            {"val": "V", "main": "谓语 · V", "sub": "全句核心谓语"},
-            {"val": "P", "main": "表语 · P", "sub": "系动词之后"}
-          ],
-          "audio": null,
-          "memo": "let sb. do sth. 中，go first 是宾语 him 发出的动作 → 省 to 不定式作宾补 OC"
-        },
-        {
-          "id": "T15-22",
+          "id": "T15-23",
           "type": "SYNTAX",
           "kind": "PATTERN",
           "tier": "A",
@@ -486,23 +482,6 @@
           "answer": "SVOC",
           "audio": null,
           "memo": "the little cat = Mimi（加 is 成立！），名词 Mimi 补充说明宾语名字 → S+V+O+OC"
-        },
-        {
-          "id": "T15-23",
-          "type": "SYNTAX",
-          "kind": "PATTERN",
-          "tier": "A",
-          "skill": "主谓宾 SVO（不定式作宾语）",
-          "stem": "Pick the basic sentence pattern for this sentence.",
-          "rawText": "My brother wants to learn swimming.",
-          "sentenceParts": [
-            {"txt": "My brother", "role": "S", "label": "主语 S"},
-            {"txt": "wants", "role": "V", "label": "谓语 V"},
-            {"txt": "to learn swimming.", "role": "O", "label": "宾语 O"}
-          ],
-          "answer": "SVO",
-          "audio": null,
-          "memo": "want 后接 to learn swimming 作想要做的事（整体作宾语 O）→ S+V+O 主谓宾"
         },
         {
           "id": "T15-24",
@@ -531,28 +510,40 @@
         {
           "id": "T15-25",
           "type": "SYNTAX",
-          "kind": "PART",
+          "kind": "TRIM",
           "tier": "A",
-          "skill": "动词宾语 O 识别",
-          "stem": "What part of the sentence is in the white X-ray box?",
+          "skill": "剪掉频率+地点状语露 SVO 主干",
+          "stem": "✂️ Tap the extra modifiers to reveal the core skeleton!",
           "sentenceParts": [
-            {"txt": "The students", "role": "S", "label": "主语 S"},
-            {"txt": "planted", "role": "V", "label": "谓语 V"},
-            {"txt": "fifty young trees", "role": "O", "label": "宾语 O", "focus": true},
-            {"txt": "last spring.", "role": "MOD", "label": "时间状语"}
+            {"txt": "Tim", "role": "S", "label": "主语 S"},
+            {"txt": "often", "role": "MOD", "label": "频率状语"},
+            {"txt": "helps", "role": "V", "label": "谓语 V"},
+            {"txt": "his classmates", "role": "O", "label": "宾语 O"},
+            {"txt": "at school.", "role": "MOD", "label": "地点状语"}
           ],
-          "answer": "O",
-          "options": [
-            {"val": "O", "main": "宾语 · O", "sub": "动作承受者"},
-            {"val": "P", "main": "表语 · P", "sub": "系动词之后"},
-            {"val": "S", "main": "主语 · S", "sub": "发出动作的人"},
-            {"val": "MOD", "main": "状语 · Adv.", "sub": "时间/地点"}
-          ],
+          "answer": "Tim helps his classmates (S + V + O)",
           "audio": null,
-          "memo": "planted（种植）是及物动词，fifty young trees 是被种植的对象 → 宾语 O"
+          "memo": "剪掉频率状语 often 和地点状语 at school，露出主谓宾主干：Tim helps his classmates！"
         },
         {
           "id": "T15-26",
+          "type": "SYNTAX",
+          "kind": "TRIM",
+          "tier": "A",
+          "skill": "剪掉时间状语+程度状语露 SV 主干",
+          "stem": "✂️ Tap the extra modifiers to reveal the core skeleton!",
+          "sentenceParts": [
+            {"txt": "The rain", "role": "S", "label": "主语 S"},
+            {"txt": "stopped", "role": "V", "label": "谓语 V"},
+            {"txt": "suddenly", "role": "MOD", "label": "方式状语"},
+            {"txt": "at nine o'clock.", "role": "MOD", "label": "时间状语"}
+          ],
+          "answer": "The rain stopped (S + V)",
+          "audio": null,
+          "memo": "剪掉方式状语 suddenly 和时间状语 at nine o'clock，核心只有 The rain stopped！"
+        },
+        {
+          "id": "T15-27",
           "type": "SYNTAX",
           "kind": "PART",
           "tier": "A",
@@ -567,53 +558,36 @@
           ],
           "answer": "OC",
           "options": [
-            {"val": "OC", "main": "宾补 · OC", "sub": "说明宾语正在做的事"},
-            {"val": "V", "main": "谓语 · V", "sub": "全句核心谓语"},
-            {"val": "P", "main": "表语 · P", "sub": "系动词之后"},
-            {"val": "DO", "main": "直宾 · DO", "sub": "双宾语中的物"}
+            {"val": "OC", "main": "宾补 · OC"},
+            {"val": "V", "main": "谓语 · V"},
+            {"val": "P", "main": "表语 · P"},
+            {"val": "DO", "main": "直宾 · DO"}
           ],
           "audio": null,
           "memo": "see sb. doing sth. 中，swimming 补充说明宾语 two ducks 正在进行的动作 → 宾补 OC"
         },
         {
-          "id": "T15-27",
+          "id": "T15-28",
           "type": "SYNTAX",
           "kind": "PART",
           "tier": "A",
-          "skill": "频率副词作状语",
+          "skill": "let sb. do 中的原形宾补 OC",
           "stem": "What part of the sentence is in the white X-ray box?",
           "sentenceParts": [
-            {"txt": "Tim", "role": "S", "label": "主语 S"},
-            {"txt": "always", "role": "MOD", "label": "频率状语", "focus": true},
-            {"txt": "helps", "role": "V", "label": "谓语 V"},
-            {"txt": "his classmates.", "role": "O", "label": "宾语 O"}
+            {"txt": "Please", "role": "MOD", "label": "礼貌副词"},
+            {"txt": "let", "role": "V", "label": "谓语 V"},
+            {"txt": "him", "role": "O", "label": "宾语 O"},
+            {"txt": "go first.", "role": "OC", "label": "宾补 OC", "focus": true}
           ],
-          "answer": "MOD",
+          "answer": "OC",
           "options": [
-            {"val": "MOD", "main": "状语 · Adv.", "sub": "修饰动作频率"},
-            {"val": "V", "main": "谓语 · V", "sub": "核心动作"},
-            {"val": "P", "main": "表语 · P", "sub": "系动词之后"},
-            {"val": "IO", "main": "间宾 · IO", "sub": "接受者"}
+            {"val": "OC", "main": "宾补 · OC"},
+            {"val": "DO", "main": "直宾 · DO"},
+            {"val": "V", "main": "谓语 · V"},
+            {"val": "P", "main": "表语 · P"}
           ],
           "audio": null,
-          "memo": "always 是频率副词，修饰动词 helps 的发生频率 → 状语"
-        },
-        {
-          "id": "T15-28",
-          "type": "SYNTAX",
-          "kind": "PATTERN",
-          "tier": "A",
-          "skill": "主系表 SVP（介词短语作表语）",
-          "stem": "Pick the basic sentence pattern for this sentence.",
-          "rawText": "All the dictionaries are on the top shelf.",
-          "sentenceParts": [
-            {"txt": "All the dictionaries", "role": "S", "label": "主语 S"},
-            {"txt": "are", "role": "V", "label": "系动词 V"},
-            {"txt": "on the top shelf.", "role": "P", "label": "表语 P"}
-          ],
-          "answer": "SVP",
-          "audio": null,
-          "memo": "be 动词 are 后接地点介词短语说明主语所在位置 → S+V+P 主系表"
+          "memo": "let sb. do sth. 中，go first 是宾语 him 发出的动作 → 省 to 不定式作宾补 OC"
         },
         {
           "id": "T15-29",
@@ -638,7 +612,7 @@
           "type": "SYNTAX",
           "kind": "PATTERN",
           "tier": "B",
-          "skill": "[B] make + 宾语 + 名词宾补 SVOC",
+          "skill": "[B] choose + 宾语 + 名词宾补 SVOC",
           "stem": "[BOSS] Contrast SVOO vs SVOC! Pick the exact pattern.",
           "rawText": "We chose Jenny our class monitor.",
           "sentenceParts": [

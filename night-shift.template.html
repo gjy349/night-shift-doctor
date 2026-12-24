@@ -841,6 +841,25 @@
   .xray-vmark .xv-tag{position:absolute;top:-16px;left:50%;transform:translateX(-50%);
     font-size:9px;font-weight:900;padding:0 5px;border-radius:999px;
     background:#ff6b6b;color:#2b0707;letter-spacing:.04em;line-height:1.4;}
+  .snip-row{position:relative;z-index:2;display:flex;flex-wrap:wrap;gap:10px 8px;justify-content:center;align-items:center;padding-top:12px;}
+  .snip-tile{position:relative;padding:9px 13px;border-radius:11px;border:1.5px solid rgba(255,255,255,.28);
+    background:rgba(255,255,255,.08);color:#f2fbff;font-size:20px;font-weight:800;cursor:pointer;font-family:inherit;
+    transition:all .18s cubic-bezier(.2,.9,.3,1);}
+  .snip-tile:hover:not(:disabled):not(.cut){border-color:var(--amber);background:rgba(255,193,94,.16);transform:translateY(-2px);}
+  .snip-tile.is-v{border-color:rgba(255,107,107,.75);background:rgba(255,107,107,.16);color:#ffd2d2;cursor:default;}
+  .snip-tile .sv-tag{position:absolute;top:-11px;left:50%;transform:translateX(-50%);font-size:9px;font-weight:900;
+    padding:1px 6px;border-radius:999px;background:#ff6b6b;color:#2b0707;white-space:nowrap;}
+  .snip-tile.cut{opacity:.38;border:1.5px dashed rgba(155,180,185,.5);background:rgba(255,255,255,.02);
+    color:#8da6aa;text-decoration:line-through;transform:scale(.92);cursor:default;}
+  .snip-tile.cut::after{content:"✂️ 已剪";position:absolute;top:-11px;left:50%;transform:translateX(-50%);
+    font-size:8.5px;font-weight:900;padding:1px 6px;border-radius:999px;background:#264047;color:#9cc2c7;white-space:nowrap;}
+  .snip-tile.bad-cut{border-color:var(--red)!important;background:rgba(240,93,94,.28)!important;animation:shake .34s ease;}
+  .snip-tile.gold-core{border-color:var(--mint)!important;background:rgba(61,219,167,.22)!important;
+    color:#e9fff6!important;box-shadow:0 0 16px rgba(61,219,167,.42);}
+  .snip-tile .sc-tag{position:absolute;top:-12px;left:50%;transform:translateX(-50%);font-size:9.5px;font-weight:900;
+    padding:1px 6px;border-radius:999px;background:var(--mint);color:#05261c;white-space:nowrap;}
+  .snip-meta{display:flex;justify-content:space-between;align-items:center;font-size:12px;font-weight:800;color:var(--muted);padding:0 4px;}
+  .snip-meta b{color:var(--amber);}
   .xray-chunks{position:relative;z-index:2;display:flex;flex-wrap:wrap;gap:8px 7px;
     justify-content:center;align-items:flex-end;padding-top:10px;}
   .xr-ch{display:flex;flex-direction:column;align-items:center;gap:3px;opacity:0;
@@ -2683,7 +2702,7 @@ function orderStructuredCard(qs){
   const groups = {};
   a.forEach(x => {
     const base = pri[x.type] ?? 9;
-    const sub = x.type === 'SYNTAX' ? (x.kind === 'PATTERN' ? 0.5 : 0) : 0;
+    const sub = x.type === 'SYNTAX' ? (x.kind === 'TRIM' ? 0 : (x.kind === 'PART' ? 0.3 : 0.6)) : 0;
     const key = String(base + sub);
     (groups[key] = groups[key] || []).push(x);
   });
@@ -2881,7 +2900,7 @@ function renderQ(){
     if(isListen) setTimeout(()=>playClip(q.id), 260);
   }
   if(q.type === 'SYNTAX'){
-    $('w-title').textContent = q.kind === 'PATTERN' ? 'X-RAY · 5 PATTERNS' : 'X-RAY · SENTENCE PART';
+    $('w-title').textContent = q.kind === 'TRIM' ? 'X-RAY · CUT MODIFIERS' : (q.kind === 'PATTERN' ? 'X-RAY · 5 PATTERNS' : 'X-RAY · SENTENCE PART');
     $('p-note').innerHTML = '';
     renderSyntaxStation(q, 'workBody', 'p-stem', ()=> lock || !!paused, ok => judge(ok, true));
   }
@@ -2901,9 +2920,76 @@ function sfxXraySweep(){
 }
 function renderSyntaxStation(q, bodyId, stemId, isBlocked, onJudge){
   const body = $(bodyId), stemEl = $(stemId);
+  const isTrim = q.kind === 'TRIM';
   const isPat = q.kind === 'PATTERN';
-  stemEl.innerHTML = q.stem || (isPat ? 'Which sentence pattern is this?' : 'What part is in the white box?');
   const parts = q.sentenceParts || [];
+
+  if(isTrim){
+    stemEl.innerHTML = q.stem || 'Tap to cut the extra modifiers and reveal the core!';
+    const modsTotal = parts.filter(p => p.role === 'MOD').length;
+    let cutN = 0, slips = 0, done = false;
+    body.innerHTML = `<div class="xray-wrap">
+      <div class="xray-film" id="${bodyId}-film">
+        <span class="xray-c tl"></span><span class="xray-c tr"></span>
+        <span class="xray-c bl"></span><span class="xray-c br"></span>
+        <div class="xray-beam"></div>
+        <div class="snip-row" id="${bodyId}-srow">${parts.map((p,i)=>`
+          <button class="snip-tile${p.role==='V'?' is-v':''}" data-si="${i}" ${p.role==='V'?'disabled':''}>
+            ${p.role==='V'?'<span class="sv-tag">V 动词</span>':''}${p.txt}
+          </button>`).join('')}
+        </div>
+      </div>
+      <div class="snip-meta">
+        <span id="${bodyId}-scnt">✂️ 剪掉修饰赘肉：<b>0 / ${modsTotal}</b></span>
+        <span id="${bodyId}-sslip">最多错 2 次</span>
+      </div>
+    </div>`;
+    const row = $(bodyId + '-srow');
+    row.addEventListener('click', e=>{
+      const b = e.target.closest('.snip-tile');
+      if(!b || done || b.disabled || b.classList.contains('cut') || isBlocked()) return;
+      const p = parts[+b.dataset.si];
+      if(p.role === 'MOD'){
+        b.classList.add('cut');
+        cutN++;
+        if(!state.muted) playTone(880, 0.11, 'triangle', 0.06, 0, 420);
+        const sc = $(bodyId + '-scnt');
+        if(sc) sc.innerHTML = `✂️ 剪掉修饰赘肉：<b>${cutN} / ${modsTotal}</b>`;
+        if(cutN >= modsTotal){
+          done = true;
+          sfxXraySweep();
+          const film = $(bodyId + '-film');
+          if(film){ film.classList.remove('scanning'); void film.offsetWidth; film.classList.add('scanning'); }
+          [...row.querySelectorAll('.snip-tile:not(.cut)')].forEach(el=>{
+            const pp = parts[+el.dataset.si];
+            el.classList.add('gold-core');
+            el.disabled = true;
+            el.innerHTML = `<span class="sc-tag">${pp.label}</span>${pp.txt}`;
+          });
+          onJudge(true);
+        }
+      } else {
+        slips++;
+        b.classList.remove('bad-cut'); void b.offsetWidth; b.classList.add('bad-cut');
+        if(!state.muted) playTone(185, 0.16, 'sawtooth', 0.06, 0, 120);
+        const ss = $(bodyId + '-sslip');
+        if(ss) ss.innerHTML = `<span style="color:var(--red);">那是核心主干！已错 ${slips} / 2 次</span>`;
+        if(slips >= 2){
+          done = true;
+          [...row.querySelectorAll('.snip-tile')].forEach(el=>{
+            const pp = parts[+el.dataset.si];
+            el.disabled = true;
+            if(pp.role === 'MOD') el.classList.add('cut');
+            else { el.classList.add('gold-core'); el.innerHTML = `<span class="sc-tag">${pp.label}</span>${pp.txt}`; }
+          });
+          onJudge(false);
+        }
+      }
+    });
+    return;
+  }
+
+  stemEl.innerHTML = q.stem || (isPat ? 'Which sentence pattern is this?' : 'What part is in the white box?');
   let rawHTML = '';
   if(isPat){
     rawHTML = `<div class="xray-raw">${parts.map((p,i)=>{
@@ -3981,7 +4067,7 @@ const TOPIC_BADGES = [
   { id:'g7-t12', code:'T12 · 时刻',    ico:'⏰', name:'踩点狂魔',         en:'5-To-Bell',        rule:'通关 T12 任意1关', goldRule:'T12 累计 9★ 升金', desc:'12:45 是 a quarter to one！上课铃响前最后一秒精准冲进教室！' },
   { id:'g7-t13', code:'T13 · 疑问词',  ico:'❓', name:'十万个How Often',  en:'100K Whys',        rule:'通关 T13 任意1关', goldRule:'T13 累计 9★ 升金', desc:'疑问句语序丝滑顺畅，频率副词 be 后实动前绝不站错队！' },
   { id:'g7-t14', code:'T14 · 数词',    ico:'🔢', name:'四十绝不写U狂魔',  en:'Forty No-U',       rule:'通关 T14 任意1关', goldRule:'T14 累计 9★ 升金', desc:'forty 去 u、ninth 去 e、twelfth 变 f，分数主谓全拿捏！' },
-  { id:'g7-t15', code:'T15 · 句型X光', ico:'🔬', name:'人间透视眼',       en:'X-Ray Eyes',       rule:'通关 T15 任意1关', goldRule:'T15 累计 9★ 升金', desc:'一眼看穿状语定语伪装，SVOO 和 SVOC 在你眼里全是透明骨架！' }
+  { id:'g7-t15', code:'T15 · 句型X光', ico:'🩻', name:'医院拍片狂魔',       en:'X-Ray Freak',      rule:'通关 T15 任意1关', goldRule:'T15 累计 9★ 升金', desc:'咔嚓剪掉状语定语，一眼看穿句子骨架，SVOO 和 SVOC 在你 X 光机下无所遁形！' }
 ];
 const SECRET_BADGES = [
   { id:'AMB_VIP',   code:'神秘彩蛋 #1', ico:'🚑', name:'救护车 VIP',       en:'Ambulance VIP',   hint:'??? 神秘触发条件', desc:'累计被救护车拉走 3 次！医院已为你开通担架永久年卡，擦干眼泪继续干！', secret:true },
@@ -4311,7 +4397,7 @@ function sAsk(){
     $('sp-note').innerHTML = 'Step 1: Tap the wrong word on the chart.<br>Step 2: Stick the right word over it!';
     renderSpotStation(q, 'sp-body', 'sp-stem', ()=> S.judged || !!paused, ok => sJudge(ok));
   } else if(q.type === 'SYNTAX'){
-    $('sp-wtitle').textContent = q.kind === 'PATTERN' ? 'X-RAY · 5 PATTERNS' : 'X-RAY · SENTENCE PART';
+    $('sp-wtitle').textContent = q.kind === 'TRIM' ? 'X-RAY · CUT MODIFIERS' : (q.kind === 'PATTERN' ? 'X-RAY · 5 PATTERNS' : 'X-RAY · SENTENCE PART');
     $('sp-note').innerHTML = '';
     renderSyntaxStation(q, 'sp-body', 'sp-stem', ()=> S.judged || !!paused, ok => sJudge(ok));
   } else {
