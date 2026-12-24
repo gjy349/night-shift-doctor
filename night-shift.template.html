@@ -836,6 +836,11 @@
   .xray-reticle .xr-q{position:absolute;top:-17px;left:50%;transform:translateX(-50%);
     font-size:9px;font-weight:900;letter-spacing:.06em;padding:1px 6px;border-radius:999px;
     background:#fff;color:#082028;white-space:nowrap;}
+  .xray-vmark{display:inline-block;position:relative;color:#ffb8b8;
+    border-bottom:2.5px solid #ff6b6b;padding:0 3px 1px;margin:0 1px;}
+  .xray-vmark .xv-tag{position:absolute;top:-16px;left:50%;transform:translateX(-50%);
+    font-size:9px;font-weight:900;padding:0 5px;border-radius:999px;
+    background:#ff6b6b;color:#2b0707;letter-spacing:.04em;line-height:1.4;}
   .xray-chunks{position:relative;z-index:2;display:flex;flex-wrap:wrap;gap:8px 7px;
     justify-content:center;align-items:flex-end;padding-top:10px;}
   .xr-ch{display:flex;flex-direction:column;align-items:center;gap:3px;opacity:0;
@@ -991,24 +996,49 @@
   #badgeCaseOverlay{position:absolute;inset:0;z-index:56;background:rgba(5,11,14,.88);backdrop-filter:blur(5px);
     display:none;align-items:center;justify-content:center;padding:28px;}
   #badgeCaseOverlay.on{display:flex;}
-  .bc-box{width:860px;background:linear-gradient(180deg,#162b33 0%,#0d1c22 100%);border:2.5px solid #8a6c3a;
-    border-radius:20px;padding:20px 24px;box-shadow:0 24px 60px rgba(0,0,0,.65);}
-  .bc-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-bottom:14px;
+  .bc-box{width:min(920px,94%);background:linear-gradient(180deg,#162b33 0%,#0d1c22 100%);border:2.5px solid #8a6c3a;
+    border-radius:20px;padding:16px 20px;box-shadow:0 24px 60px rgba(0,0,0,.65);display:flex;flex-direction:column;gap:10px;}
+  .bc-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-bottom:10px;
     border-bottom:1px solid rgba(219,178,98,.28);}
-  .bc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:16px;}
-  .bc-item{position:relative;border-radius:14px;border:1.5px solid rgba(219,178,98,.22);
-    background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(0,0,0,.22));padding:13px 10px;
+  .bc-idcard{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px 14px;border-radius:13px;
+    background:linear-gradient(90deg,rgba(255,212,102,.14),rgba(61,219,167,.10));border:1.5px solid rgba(255,212,102,.42);}
+  .bc-id-l{display:flex;align-items:center;gap:12px;}
+  .bc-id-av{width:44px;height:44px;border-radius:12px;background:rgba(12,28,34,.85);border:1.5px solid #f4c453;
+    display:grid;place-items:center;font-size:24px;flex:none;}
+  .bc-id-title{font-size:17px;font-weight:900;color:#fff5d6;}
+  .bc-id-sub{font-size:11px;color:#b8d4d0;margin-top:2px;}
+  .bc-id-r{display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:flex-end;}
+  .bc-stat{padding:4px 10px;border-radius:9px;background:rgba(7,16,20,.65);border:1px solid rgba(255,255,255,.12);
+    font-size:11.5px;color:#cfe4e1;font-weight:800;}
+  .bc-stat b{color:#ffd873;}
+  .bc-tabs{display:flex;gap:8px;align-items:center;}
+  .bc-tab{padding:6px 13px;border-radius:9px;border:1px solid rgba(219,178,98,.26);background:rgba(255,255,255,.03);
+    color:#a8c1c5;font-size:12px;font-weight:800;cursor:pointer;font-family:inherit;transition:all .14s;}
+  .bc-tab.on{background:rgba(255,209,94,.18);border-color:#f5c54f;color:#fff4d2;}
+  .bc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-height:360px;overflow-y:auto;padding-right:4px;}
+  .bc-grid.g-topics{grid-template-columns:repeat(5,1fr);gap:8px;}
+  .bc-item{position:relative;border-radius:13px;border:1.5px solid rgba(219,178,98,.22);
+    background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(0,0,0,.22));padding:11px 8px;
     display:flex;flex-direction:column;align-items:center;text-align:center;cursor:pointer;transition:transform .16s,border-color .16s;}
-  .bc-item:hover{transform:translateY(-3px);border-color:rgba(255,214,118,.58);}
-  .bc-item.locked .bc-svg{filter:grayscale(1) brightness(.4);opacity:.6;}
-  .bc-item.unlocked{border-color:rgba(245,200,102,.58);background:radial-gradient(circle at 50% 35%,rgba(255,219,128,.16),transparent 65%),rgba(12,26,31,.55);}
-  .bc-item.unlocked.secret{border-color:#ffd970;box-shadow:0 0 20px rgba(255,202,66,.26);}
-  .bc-ward{font-size:9.5px;font-weight:800;letter-spacing:.1em;color:#9cb4bc;margin-bottom:5px;}
-  .bc-item.unlocked .bc-ward{color:#e8c982;}
-  .bc-svg{width:88px;height:88px;margin-bottom:6px;}
-  .bc-svg svg{width:88px;height:88px;filter:drop-shadow(0 6px 8px rgba(0,0,0,.45));}
-  .bc-name{font-size:15px;font-weight:900;color:#fdf5e4;}
-  .bc-rule{font-size:11px;color:#9eb6bd;margin-top:2px;}
+  .bc-grid.g-topics .bc-item{padding:8px 6px;}
+  .bc-item:hover{transform:translateY(-2px);border-color:rgba(255,214,118,.58);}
+  .bc-item.locked .bc-ic{filter:grayscale(1) brightness(.38);opacity:.55;}
+  .bc-item.unlocked{border-color:rgba(130,224,205,.55);background:radial-gradient(circle at 50% 35%,rgba(61,219,167,.16),transparent 65%),rgba(12,26,31,.65);}
+  .bc-item.gold{border-color:#ffd970!important;background:radial-gradient(circle at 50% 30%,rgba(255,215,95,.26),transparent 68%),rgba(22,26,18,.72)!important;
+    box-shadow:0 0 18px rgba(255,202,66,.26);}
+  .bc-item.unlocked.secret{border-color:#ff9fd1;box-shadow:0 0 18px rgba(255,140,205,.25);}
+  .bc-ward{font-size:9px;font-weight:800;letter-spacing:.08em;color:#9cb4bc;margin-bottom:4px;}
+  .bc-item.unlocked .bc-ward{color:#8ff2d2;}
+  .bc-item.gold .bc-ward{color:#ffe082;}
+  .bc-ic{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;font-size:26px;margin-bottom:5px;
+    background:rgba(255,255,255,.06);border:1.5px solid rgba(255,255,255,.12);}
+  .bc-item.gold .bc-ic{background:linear-gradient(135deg,#fff3b0,#e09f24);border-color:#fff6cc;box-shadow:0 0 14px rgba(255,209,92,.45);}
+  .bc-item.unlocked.secret .bc-ic{background:linear-gradient(135deg,rgba(255,133,179,.28),rgba(182,140,255,.28));border-color:#ffb3d9;}
+  .bc-name{font-size:12.5px;font-weight:900;color:#fdf5e4;line-height:1.25;}
+  .bc-sub{font-size:10px;color:#9eb6bd;margin-top:2px;line-height:1.2;}
+  .bc-tier{position:absolute;top:5px;right:6px;font-size:9px;font-weight:900;padding:1px 5px;border-radius:999px;
+    background:rgba(61,219,167,.22);color:#9fffdf;}
+  .bc-item.gold .bc-tier{background:#ffd766;color:#3d2400;}
   #badgeDropOverlay{position:absolute;inset:0;z-index:64;background:rgba(6,14,18,.88);backdrop-filter:blur(5px);
     display:none;align-items:center;justify-content:center;overflow:hidden;}
   #badgeDropOverlay.on{display:flex;}
@@ -1523,16 +1553,33 @@
     <div class="bc-box">
       <div class="bc-head">
         <div>
-          <div style="font-size:20px;font-weight:900;color:#fdf5e4;">🏅 SOLO BADGE CASE</div>
-          <div style="font-size:11px;letter-spacing:.14em;color:#9eb9c0;margin-top:2px;">NIGHT SHIFT HOSPITAL · DOCTOR MEDALS</div>
+          <div style="font-size:19px;font-weight:900;color:#fdf5e4;">🪪 夜班摸鱼医院 · 终身工牌与梗王图鉴</div>
+          <div style="font-size:11px;letter-spacing:.08em;color:#9eb9c0;margin-top:2px;">跨全 15 专题永久累积 · 截屏即可当课后作业打卡！</div>
         </div>
-        <div style="display:flex;align-items:center;gap:12px;">
-          <div class="pill amber">Rank: <b id="bcRank">New Student</b></div>
-          <div class="pill mint"><b id="bcCount">0 / 6</b> badges</div>
-          <button class="btn ghost" id="bcCloseBtn" style="height:36px;padding:0 16px;">Close</button>
+        <div style="display:flex;align-items:center;gap:10px;">
+          <div class="pill mint"><b id="bcCount">0 / 21</b> 徽章</div>
+          <button class="btn ghost" id="bcCloseBtn" style="height:34px;padding:0 15px;">Close</button>
         </div>
       </div>
-      <div class="bc-grid" id="bcGrid"></div>
+      <div class="bc-idcard">
+        <div class="bc-id-l">
+          <div class="bc-id-av" id="bcRankIco">🥤</div>
+          <div>
+            <div class="bc-id-title"><span id="bcRank">实习端水工</span> <span style="font-size:11.5px;font-weight:700;color:#ffd873;margin-left:4px;" id="bcRankEn">Intern Water Boy</span></div>
+            <div class="bc-id-sub" id="bcNextRank">再通关 1 个专题即可升职 → 急诊室显眼包</div>
+          </div>
+        </div>
+        <div class="bc-id-r">
+          <div class="bc-stat">已通专题 <b id="bcTopicsN">0 / 15</b></div>
+          <div class="bc-stat">总星数 <b id="bcTotalStars">0 ★</b></div>
+          <div class="bc-stat" id="bcDate">2026-12-24</div>
+        </div>
+      </div>
+      <div class="bc-tabs" id="bcTabs">
+        <button class="bc-tab on" data-bctab="topics">🏆 15 专题梗王章 (<span id="bcTabTopN">0/15</span>)</button>
+        <button class="bc-tab" data-bctab="secrets">🃏 ??? 神秘彩蛋 (<span id="bcTabSecN">0/6</span>)</button>
+      </div>
+      <div class="bc-grid g-topics" id="bcGrid"></div>
     </div>
   </div>
 
@@ -2859,14 +2906,20 @@ function renderSyntaxStation(q, bodyId, stemId, isBlocked, onJudge){
   const parts = q.sentenceParts || [];
   let rawHTML = '';
   if(isPat){
-    rawHTML = `<div class="xray-raw">${q.rawText || parts.map(p=>p.txt).join(' ')}</div>`;
+    rawHTML = `<div class="xray-raw">${parts.map((p,i)=>{
+      if(p.role === 'PUNCT') return p.txt;
+      const sp = i > 0 ? ' ' : '';
+      return p.role === 'V'
+        ? `${sp}<span class="xray-vmark"><span class="xv-tag">V</span>${p.txt}</span>`
+        : `${sp}${p.txt}`;
+    }).join('')}</div>`;
   } else {
     rawHTML = `<div class="xray-raw">${parts.map((p,i)=>{
       if(p.role === 'PUNCT') return p.txt;
       const sp = i > 0 ? ' ' : '';
-      return p.focus
-        ? `${sp}<span class="xray-reticle"><span class="xr-q">?</span>${p.txt}</span>`
-        : `${sp}${p.txt}`;
+      if(p.focus) return `${sp}<span class="xray-reticle"><span class="xr-q">?</span>${p.txt}</span>`;
+      if(p.role === 'V') return `${sp}<span class="xray-vmark"><span class="xv-tag">V</span>${p.txt}</span>`;
+      return `${sp}${p.txt}`;
     }).join('')}</div>`;
   }
   const opts = isPat ? SYNTAX_PATTERN_OPTS : shuffle((q.options || []).slice());
@@ -3913,73 +3966,148 @@ const SOLO = {
 };
 const SKEY = 'nightshift.solo.v1';
 
-const SOLO_BADGES = [
-  { id:'W1', ward:'WARD 1 · CHECK-IN', name:'Quick Ear', rule:'Clear Ward 1',
-    desc:'Great listening at the front desk! Your first Night Shift badge is pinned.', secret:false,
-    svg:`<svg viewBox="0 0 120 120"><defs><linearGradient id="sbR1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ffe7a3"/><stop offset="45%" stop-color="#c98e32"/><stop offset="100%" stop-color="#7c4f11"/></linearGradient><linearGradient id="sbB1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#22998e"/><stop offset="100%" stop-color="#0f5752"/></linearGradient></defs><path d="M60 8 L104 24 L104 60 C104 88 84 105 60 113 C36 105 16 88 16 60 L16 24 Z" fill="url(#sbR1)"/><path d="M60 14 L98 28 L98 60 C98 83 81 98 60 106 C39 98 22 83 22 60 L22 28 Z" fill="url(#sbB1)" stroke="#f8e09e" stroke-width="1.5"/><path d="M40 34 L40 54 C40 66 50 73 60 73 C70 73 80 66 80 54 L80 34" fill="none" stroke="#fff6de" stroke-width="5.5" stroke-linecap="round"/><circle cx="40" cy="34" r="4.5" fill="#ffd466"/><circle cx="80" cy="34" r="4.5" fill="#ffd466"/><path d="M60 73 L60 86 C60 91 66 93 71 91" fill="none" stroke="#fff6de" stroke-width="4.5" stroke-linecap="round"/><circle cx="76" cy="87" r="7.5" fill="#ffd466" stroke="#fff9e8" stroke-width="2"/><path d="M51 44 Q60 36 69 44" fill="none" stroke="#8ff7e6" stroke-width="3" stroke-linecap="round"/><path d="M55 52 Q60 47 65 52" fill="none" stroke="#8ff7e6" stroke-width="3" stroke-linecap="round"/></svg>` },
-  { id:'W2', ward:'WARD 2 · PHARMACY', name:'Word Master', rule:'Clear Ward 2',
-    desc:'Fast spelling and bottle matching — zero mix-ups on the shelf!', secret:false,
-    svg:`<svg viewBox="0 0 120 120"><defs><linearGradient id="sbR2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f7fbff"/><stop offset="50%" stop-color="#9fb3bd"/><stop offset="100%" stop-color="#5a6d77"/></linearGradient><linearGradient id="sbB2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#c96b21"/><stop offset="100%" stop-color="#7c3708"/></linearGradient></defs><polygon points="60,7 107,33 107,87 60,113 13,87 13,33" fill="url(#sbR2)"/><polygon points="60,14 100,37 100,83 60,106 20,83 20,37" fill="url(#sbB2)" stroke="#e4eef2" stroke-width="1.6"/><rect x="44" y="29" width="26" height="9" rx="3" fill="#fff7e6"/><path d="M48 38 L66 38 L66 44 C66 48 75 50 75 57 L75 84 C75 88 72 90 67 90 L47 90 C42 90 39 88 39 84 L39 57 C39 50 48 48 48 44 Z" fill="#ffd17a" stroke="#fff6e0" stroke-width="2"/><rect x="41" y="59" width="32" height="20" rx="2.5" fill="#fffdf6"/><text x="57" y="74" text-anchor="middle" font-size="14" font-weight="900" font-family="Georgia,serif" fill="#9c3b14">Rx</text><g transform="translate(76 74) rotate(-32)"><rect x="-12" y="-6" width="24" height="12" rx="6" fill="#fff"/><path d="M0 -6 L6 -6 A6 6 0 0 1 6 6 L0 6 Z" fill="#e04a3d"/></g></svg>` },
-  { id:'W3', ward:'WARD 3 · CHECK ROOM', name:'Sharp Eye', rule:'Clear Ward 3',
-    desc:'Nothing gets past your red pen — every chart mistake caught!', secret:false,
-    svg:`<svg viewBox="0 0 120 120"><defs><linearGradient id="sbR3" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ffe79e"/><stop offset="50%" stop-color="#d49c2f"/><stop offset="100%" stop-color="#875810"/></linearGradient><linearGradient id="sbB3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1d8560"/><stop offset="100%" stop-color="#0d4a36"/></linearGradient></defs><polygon points="39,10 81,10 110,39 110,81 81,110 39,110 10,81 10,39" fill="url(#sbR3)"/><polygon points="42,16 78,16 104,42 104,78 78,104 42,104 16,78 16,42" fill="url(#sbB3)" stroke="#ffe8a6" stroke-width="1.5"/><rect x="33" y="31" width="40" height="52" rx="5" fill="#fbf3df" stroke="#d8c39b" stroke-width="1.5"/><rect x="44" y="26" width="18" height="8" rx="3" fill="#c5d2d6"/><line x1="40" y1="45" x2="65" y2="45" stroke="#7c9399" stroke-width="3" stroke-linecap="round"/><line x1="40" y1="55" x2="62" y2="55" stroke="#d94b3e" stroke-width="3" stroke-linecap="round"/><line x1="40" y1="65" x2="58" y2="65" stroke="#7c9399" stroke-width="3" stroke-linecap="round"/><circle cx="71" cy="68" r="16" fill="rgba(180,255,235,0.32)" stroke="#ffe282" stroke-width="4.5"/><path d="M64 68 L69 73 L79 62" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><line x1="83" y1="80" x2="94" y2="91" stroke="#ffe282" stroke-width="6.5" stroke-linecap="round"/></svg>` },
-  { id:'W4', ward:'WARD 4 · NIGHT WATCH', name:'Fast Hands', rule:'Clear Ward 4',
-    desc:'Calm under pressure in the midnight ward with a steady heartbeat!', secret:false,
-    svg:`<svg viewBox="0 0 120 120"><defs><linearGradient id="sbR4" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#fff0ba"/><stop offset="50%" stop-color="#c99330"/><stop offset="100%" stop-color="#6e4a0c"/></linearGradient><linearGradient id="sbB4" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#224a78"/><stop offset="100%" stop-color="#0f223b"/></linearGradient></defs><circle cx="60" cy="60" r="52" fill="url(#sbR4)"/><circle cx="60" cy="60" r="45" fill="url(#sbB4)" stroke="#ffe69c" stroke-width="1.6"/><path d="M68 25 A21 21 0 1 0 88 53 A16 16 0 1 1 68 25 Z" fill="#ffe17a"/><circle cx="82" cy="33" r="3" fill="#fff6cc"/><circle cx="34" cy="36" r="2.2" fill="#fff6cc"/><polyline points="20,74 39,74 46,56 54,88 63,63 70,74 100,74" fill="none" stroke="#64f5c8" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>` },
-  { id:'W5', ward:'WARD 5 · ER CHIEF', name:'Night Hero', rule:'Clear Ward 5',
-    desc:'You saved every emergency case in Ward 5 — true ER hero!', secret:false,
-    svg:`<svg viewBox="0 0 120 120"><defs><linearGradient id="sbR5" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#fff2bd"/><stop offset="48%" stop-color="#e0a42b"/><stop offset="100%" stop-color="#87550a"/></linearGradient><linearGradient id="sbB5" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#d43d33"/><stop offset="100%" stop-color="#7c1913"/></linearGradient></defs><path d="M12 52 Q26 42 40 48 L36 68 Q20 68 12 52 Z" fill="url(#sbR5)"/><path d="M108 52 Q94 42 80 48 L84 68 Q100 68 108 52 Z" fill="url(#sbR5)"/><circle cx="60" cy="60" r="44" fill="url(#sbR5)"/><circle cx="60" cy="60" r="37" fill="url(#sbB5)" stroke="#ffeaad" stroke-width="1.8"/><rect x="51" y="34" width="18" height="52" rx="4" fill="#fffaf0"/><rect x="34" y="51" width="52" height="18" rx="4" fill="#fffaf0"/><polygon points="60,48 63.2,55.5 71,56.2 65,61.3 66.8,69 60,64.8 53.2,69 55,61.3 49,56.2 56.8,55.5" fill="#e5a01e"/></svg>` },
-  { id:'CHIEF', ward:'SECRET · 24K GOLD', name:'Chief Doctor', rule:'Get 3★ on all 5 wards',
-    desc:'LEGENDARY! All 5 wards mastered with 3 stars — you run Night Shift Hospital!', secret:true,
-    svg:`<svg viewBox="0 0 120 120"><defs><linearGradient id="sbG1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#fff8d6"/><stop offset="35%" stop-color="#ffd559"/><stop offset="70%" stop-color="#d99316"/><stop offset="100%" stop-color="#8f5806"/></linearGradient><linearGradient id="sbG2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#fff1b0"/><stop offset="55%" stop-color="#e3a022"/><stop offset="100%" stop-color="#9e6208"/></linearGradient></defs><polygon points="40,86 54,86 48,116 34,108" fill="#c9362b"/><polygon points="80,86 66,86 72,116 86,108" fill="#a8281e"/><circle cx="60" cy="54" r="46" fill="url(#sbG1)" stroke="#fff7d1" stroke-width="2"/><circle cx="60" cy="54" r="37" fill="url(#sbG2)" stroke="#7c4a04" stroke-width="1.5"/><path d="M40 43 L44 26 L53 35 L60 22 L67 35 L76 26 L80 43 Z" fill="#fff9db" stroke="#a6690a" stroke-width="1.6" stroke-linejoin="round"/><rect x="55" y="48" width="10" height="26" rx="2.5" fill="#fffdf2"/><rect x="47" y="56" width="26" height="10" rx="2.5" fill="#fffdf2"/><circle cx="37" cy="58" r="3.5" fill="#fff7cc"/><circle cx="83" cy="58" r="3.5" fill="#fff7cc"/></svg>` }
+const TOPIC_BADGES = [
+  { id:'g7-t01', code:'T01 · 名词',    ico:'🐑', name:'数羊不加S大师',   en:'No Sheeps!',       rule:'通关 T01 任意1关', goldRule:'T01 累计 9★ 升金', desc:'two sheeps？不存在的！你已掌握名词复数与量词的终极奥义。' },
+  { id:'g7-t02', code:'T02 · 冠词',    ico:'📢', name:'读音纠察队长',     en:'Sound Police',     rule:'通关 T02 任意1关', goldRule:'T02 累计 9★ 升金', desc:'a university、an hour 一秒抓包，耳朵自带音标扫描仪！' },
+  { id:'g7-t03', code:'T03 · 代词',    ico:'👉', name:'别拿主格糊弄我',   en:'Me Not I!',        rule:'通关 T03 任意1关', goldRule:'T03 累计 9★ 升金', desc:'between you and me！谁敢在介词后面写 I，你当场开罚单。' },
+  { id:'g7-t04', code:'T04 · 物主',    ico:'💼', name:'你的我的全是我的', en:'All Mine!',        rule:'通关 T04 任意1关', goldRule:'T04 累计 9★ 升金', desc:'形物代、名物代分得清清楚楚，连尾巴都不带拿错的。' },
+  { id:'g7-t05', code:'T05 · be动词',  ico:'✂️', name:'拒缩He\'s纪检委',  en:'No He\'s!',        rule:'通关 T05 任意1关', goldRule:'T05 累计 9★ 升金', desc:'Yes, he is! 简略回答绝不乱缩写，everyone 单数稳如泰山。' },
+  { id:'g7-t06', code:'T06 · 三单',    ico:'🔍', name:'动词尾巴猎人',     en:'S-Tail Hunter',    rule:'通关 T06 任意1关', goldRule:'T06 累计 9★ 升金', desc:'he/she 加尾巴，does/doesn\'t 砍尾巴，三单陷阱全被你识破！' },
+  { id:'g7-t07', code:'T07 · 所有格',  ico:'✍️', name:'撇号强迫症晚期',   en:'\'s Freak',        rule:'通关 T07 任意1关', goldRule:'T07 累计 9★ 升金', desc:'Lucy and Lily\'s 还是 Lucy\'s and Lily\'s？一间房两间房全归你管！' },
+  { id:'g7-t08', code:'T08 · There be',ico:'🛡️', name:'反There Have卫士', en:'No There Have',    rule:'通关 T08 任意1关', goldRule:'T08 累计 9★ 升金', desc:'就近原则焊进大脑，中式英语 there have 见你就绕道走！' },
+  { id:'g7-t09', code:'T09 · 介词',    ico:'🧭', name:'人体活地图',       en:'Human GPS',        rule:'通关 T09 任意1关', goldRule:'T09 累计 9★ 升金', desc:'车前车内、过桥穿林分毫不差，迷路是不可能迷路的。' },
+  { id:'g7-t10', code:'T10 · 连词',    ico:'🚫', name:'绝不Because…So侠', en:'No Double Link',   rule:'通关 T10 任意1关', goldRule:'T10 累计 9★ 升金', desc:'because 和 so 水火不容，因果转折全在你掌控之中！' },
+  { id:'g7-t11', code:'T11 · can',     ico:'💪', name:'啥都Can显眼包',    en:'Yes I Can!',       rule:'通关 T11 任意1关', goldRule:'T11 累计 9★ 升金', desc:'can 后动词永远原形，否定句 and 秒变 or，绝不翻车！' },
+  { id:'g7-t12', code:'T12 · 时刻',    ico:'⏰', name:'踩点狂魔',         en:'5-To-Bell',        rule:'通关 T12 任意1关', goldRule:'T12 累计 9★ 升金', desc:'12:45 是 a quarter to one！上课铃响前最后一秒精准冲进教室！' },
+  { id:'g7-t13', code:'T13 · 疑问词',  ico:'❓', name:'十万个How Often',  en:'100K Whys',        rule:'通关 T13 任意1关', goldRule:'T13 累计 9★ 升金', desc:'疑问句语序丝滑顺畅，频率副词 be 后实动前绝不站错队！' },
+  { id:'g7-t14', code:'T14 · 数词',    ico:'🔢', name:'四十绝不写U狂魔',  en:'Forty No-U',       rule:'通关 T14 任意1关', goldRule:'T14 累计 9★ 升金', desc:'forty 去 u、ninth 去 e、twelfth 变 f，分数主谓全拿捏！' },
+  { id:'g7-t15', code:'T15 · 句型X光', ico:'🔬', name:'人间透视眼',       en:'X-Ray Eyes',       rule:'通关 T15 任意1关', goldRule:'T15 累计 9★ 升金', desc:'一眼看穿状语定语伪装，SVOO 和 SVOC 在你眼里全是透明骨架！' }
 ];
+const SECRET_BADGES = [
+  { id:'AMB_VIP',   code:'神秘彩蛋 #1', ico:'🚑', name:'救护车 VIP',       en:'Ambulance VIP',   hint:'??? 神秘触发条件', desc:'累计被救护车拉走 3 次！医院已为你开通担架永久年卡，擦干眼泪继续干！', secret:true },
+  { id:'ONE_HP',    code:'神秘彩蛋 #2', ico:'💓', name:'丝血医学奇迹',     en:'1-HP Miracle',    hint:'??? 神秘触发条件', desc:'只剩最后 1 颗心居然硬生生通关了！心电图都拉平了又被你拽了回来！', secret:true },
+  { id:'BOUNCE',    code:'神秘彩蛋 #3', ico:'🔥', name:'打不死的小强',     en:'Bounce Back',     hint:'??? 神秘触发条件', desc:'上一把刚进急诊室，立刻点重来并成功逆袭通关！这心态无敌了！', secret:true },
+  { id:'SPEED',     code:'神秘彩蛋 #4', ico:'⚡', name:'光速下班狂魔',     en:'Speedrun Home',   hint:'??? 神秘触发条件', desc:'零失误 + 超快速度刷完一关！急诊室还没反应过来你就打卡下班了！', secret:true },
+  { id:'NIGHT_OWL', code:'神秘彩蛋 #5', ico:'🦉', name:'深夜肝作业猫头鹰', en:'Night Owl',       hint:'??? 神秘触发条件', desc:'晚上 21:00 后或周末抓包你还在刷题！卷王就是你本人吧！', secret:true },
+  { id:'GOLD_3',    code:'神秘彩蛋 #6', ico:'👑', name:'24K 纯金强迫症',   en:'Gold Collector',  hint:'??? 神秘触发条件', desc:'任意 3 个专题拿下 24K 金闪徽章！全班最亮的崽非你莫属！', secret:true }
+];
+const ALL_HALL_BADGES = [...TOPIC_BADGES, ...SECRET_BADGES];
+const CAREER_RANKS = [
+  { min:0,  ico:'🥤', zh:'实习端水工',     en:'Intern Water Boy' },
+  { min:1,  ico:'🌟', zh:'急诊室显眼包',   en:'ER Drama Star' },
+  { min:3,  ico:'☕', zh:'摸鱼主治医师',   en:'Chill Doctor' },
+  { min:6,  ico:'🧤', zh:'全科手滑克星',   en:'No-Slip Pro' },
+  { min:10, ico:'⚔️', zh:'语法手术台战神', en:'Grammar Boss' },
+  { min:15, ico:'👑', zh:'甩手摸鱼院长',   en:'Secret Hospital CEO' }
+];
+const SOLO_BADGES = TOPIC_BADGES; // compat alias
 
 const S = { wi:-1, qs:[], ans:[], cur:null, i:0, left:0, total:1, timer:null, t0:0,
             hearts:3, replay:0, wrong:[], elites:0, grace:0, lastTickSec:-1, justStarted:false };
 
 let sStars = {}, sBest = {}, sBadges = {}, sSets = {}, sPackStore = {}, sAud = new Audio(), sToastT = null, srBadgeId = null;
+let sMeta = { ambCount:0, lastFailed:false, globalBadges:{} };
+let bcTab = 'topics';
 
-function soloRankName(n){
-  return ['New Student','Ward Intern','Junior Doctor','Night Doctor','Senior Doctor','ER Hero','🏆 Chief Doctor'][Math.min(6, n)] || 'New Student';
+function hallBadgeSVG(b, isGold){
+  const bg = isGold ? 'linear-gradient(135deg,#fff3b0,#d99316)' : (b.secret ? 'linear-gradient(135deg,#ff85b3,#9b6bff)' : 'linear-gradient(135deg,#2bb98f,#14695c)');
+  return `<div style="width:100%;height:100%;border-radius:50%;background:${bg};border:3px solid ${isGold?'#fff7cc':'#d6f7ee'};display:grid;place-items:center;font-size:60px;box-shadow:0 10px 24px rgba(0,0,0,.45);">${b.ico}</div>`;
+}
+function getClearedTopicsCount(){
+  return TOPIC_BADGES.filter(b => !!sMeta.globalBadges[b.id]).length;
+}
+function getGoldTopicsCount(){
+  return TOPIC_BADGES.filter(b => sMeta.globalBadges[b.id] === 'gold').length;
+}
+function getTotalAllStars(){
+  return Object.values(sPackStore).reduce((sum, pk)=> sum + Object.values((pk && pk.stars) || {}).reduce((a,b)=>a+(+b||0), 0), 0);
+}
+function getCareerRank(clearedN){
+  let cur = CAREER_RANKS[0], next = CAREER_RANKS[1] || null;
+  for(let i=0;i<CAREER_RANKS.length;i++){
+    if(clearedN >= CAREER_RANKS[i].min){ cur = CAREER_RANKS[i]; next = CAREER_RANKS[i+1] || null; }
+  }
+  return { cur, next };
 }
 function updateSoloBadgesUI(){
-  const n = SOLO_BADGES.filter(b => !!sBadges[b.id]).length;
-  if($('s-badgeCount')) $('s-badgeCount').textContent = `${n}/${SOLO_BADGES.length}`;
-  if($('bcCount')) $('bcCount').textContent = `${n} / ${SOLO_BADGES.length}`;
-  if($('bcRank')) $('bcRank').textContent = soloRankName(n);
+  const tN = getClearedTopicsCount();
+  const sN = SECRET_BADGES.filter(b => !!sMeta.globalBadges[b.id]).length;
+  const totalOn = tN + sN;
+  const totalAll = ALL_HALL_BADGES.length;
+  if($('s-badgeCount')) $('s-badgeCount').textContent = `${totalOn}/${totalAll}`;
+  if($('bcCount')) $('bcCount').textContent = `${totalOn} / ${totalAll}`;
+  if($('bcTabTopN')) $('bcTabTopN').textContent = `${tN}/${TOPIC_BADGES.length}`;
+  if($('bcTabSecN')) $('bcTabSecN').textContent = `${sN}/${SECRET_BADGES.length}`;
+  const { cur, next } = getCareerRank(tN);
+  if($('bcRankIco')) $('bcRankIco').textContent = cur.ico;
+  if($('bcRank')) $('bcRank').textContent = cur.zh;
+  if($('bcRankEn')) $('bcRankEn').textContent = cur.en;
+  if($('bcNextRank')) $('bcNextRank').textContent = next
+    ? `再通关 ${next.min - tN} 个专题即可升职 → ${next.zh}`
+    : '🎉 恭喜登顶！你已是夜班医院传说级甩手院长！';
+  if($('bcTopicsN')) $('bcTopicsN').textContent = `${tN} / 15`;
+  if($('bcTotalStars')) $('bcTotalStars').textContent = `${getTotalAllStars()} ★`;
+  if($('bcDate')){
+    const d = new Date();
+    $('bcDate').textContent = `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+  }
 }
-function openBadgeCase(){
+function renderBadgeCaseGrid(){
   updateSoloBadgesUI();
+  if($('bcTabs')) [...$('bcTabs').querySelectorAll('.bc-tab')].forEach(b=> b.classList.toggle('on', b.dataset.bctab === bcTab));
   const grid = $('bcGrid');
-  if(grid){
-    grid.innerHTML = SOLO_BADGES.map(b=>{
-      const on = !!sBadges[b.id];
-      return `<div class="bc-item ${on?'unlocked':'locked'} ${b.secret?'secret':''}" data-bid="${b.id}">
-        <div class="bc-ward">${b.ward}</div>
-        <div class="bc-svg">${b.svg}</div>
+  if(!grid) return;
+  if(bcTab === 'topics'){
+    grid.className = 'bc-grid g-topics';
+    grid.innerHTML = TOPIC_BADGES.map(b=>{
+      const st = sMeta.globalBadges[b.id];
+      const on = !!st, isGold = st === 'gold';
+      const pkStars = Object.values((sPackStore[b.id] && sPackStore[b.id].stars) || {}).reduce((a,x)=>a+(+x||0), 0);
+      return `<div class="bc-item ${on?'unlocked':'locked'} ${isGold?'gold':''}" data-bid="${b.id}">
+        ${on ? `<span class="bc-tier">${isGold ? '24K金' : '银章'}</span>` : ''}
+        <div class="bc-ward">${b.code}</div>
+        <div class="bc-ic">${b.ico}</div>
         <div class="bc-name">${b.name}</div>
-        <div class="bc-rule">${on ? '✓ Earned · Tap to view' : b.rule}</div>
+        <div class="bc-sub">${on ? (isGold ? '★ 24K 金闪毕业' : `${pkStars}/9★ 升金`) : b.rule}</div>
+      </div>`;
+    }).join('');
+  } else {
+    grid.className = 'bc-grid';
+    grid.innerHTML = SECRET_BADGES.map(b=>{
+      const on = !!sMeta.globalBadges[b.id];
+      return `<div class="bc-item ${on?'unlocked':'locked'} secret" data-bid="${b.id}">
+        ${on ? '<span class="bc-tier" style="background:#ff9fd1;color:#2b081b;">彩蛋</span>' : ''}
+        <div class="bc-ward">${b.code}</div>
+        <div class="bc-ic">${on ? b.ico : '❓'}</div>
+        <div class="bc-name">${on ? b.name : '??? 神秘奇葩奖'}</div>
+        <div class="bc-sub">${on ? b.en + ' · 点看详情' : b.hint}</div>
       </div>`;
     }).join('');
   }
+}
+function openBadgeCase(){
+  renderBadgeCaseGrid();
   $('badgeCaseOverlay').classList.add('on');
 }
 function openBadgeDrop(bid){
-  const b = SOLO_BADGES.find(x=>x.id === bid); if(!b) return;
-  $('bdKicker').textContent = b.secret ? '🏆 SECRET 24K GOLD MEDAL!' : '✨ NEW HOSPITAL BADGE!';
-  $('bdHero').innerHTML = b.svg;
+  const b = ALL_HALL_BADGES.find(x=>x.id === bid); if(!b) return;
+  const isGold = sMeta.globalBadges[b.id] === 'gold';
+  $('bdKicker').textContent = b.secret ? '🃏 奇葩神秘彩蛋解锁！' : (isGold ? '👑 24K 纯金专题毕业章！' : '🏅 解锁搞笑专题梗王章！');
+  $('bdHero').innerHTML = hallBadgeSVG(b, isGold);
   $('bdTitle').textContent = b.name;
-  $('bdWard').textContent = b.ward;
+  $('bdWard').textContent = `${b.code} · ${b.en}`;
   $('bdDesc').textContent = b.desc;
   $('badgeDropOverlay').classList.add('on');
-  (b.secret ? sfxBonusJackpot : sfxVictory)();
+  (b.secret || isGold ? sfxBonusJackpot : sfxVictory)();
 }
 if($('s-badgesBtn')) $('s-badgesBtn').addEventListener('click', openBadgeCase);
 if($('bcCloseBtn')) $('bcCloseBtn').addEventListener('click', ()=> $('badgeCaseOverlay').classList.remove('on'));
 if($('badgeCaseOverlay')) $('badgeCaseOverlay').addEventListener('click', e=>{
   if(e.target === $('badgeCaseOverlay')) return $('badgeCaseOverlay').classList.remove('on');
+  const tab = e.target.closest('[data-bctab]');
+  if(tab){ bcTab = tab.dataset.bctab; renderBadgeCaseGrid(); blip(620,.04,'triangle'); return; }
   const it = e.target.closest('[data-bid]');
-  if(it && sBadges[it.dataset.bid]) openBadgeDrop(it.dataset.bid);
+  if(it && sMeta.globalBadges[it.dataset.bid]) openBadgeDrop(it.dataset.bid);
 });
 if($('bdOkBtn')) $('bdOkBtn').addEventListener('click', ()=> $('badgeDropOverlay').classList.remove('on'));
 if($('sr-badgeBanner')) $('sr-badgeBanner').addEventListener('click', ()=>{ if(srBadgeId) openBadgeDrop(srBadgeId); });
@@ -4006,6 +4134,10 @@ function sLoad(){
     if(raw){
       const o = JSON.parse(raw);
       if(o && o.packs && typeof o.packs === 'object') sPackStore = o.packs;
+      if(o && o.meta && typeof o.meta === 'object'){
+        sMeta = Object.assign({ ambCount:0, lastFailed:false, globalBadges:{} }, o.meta);
+        if(!sMeta.globalBadges || typeof sMeta.globalBadges !== 'object') sMeta.globalBadges = {};
+      }
       const defId = PACKS[0].id;
       if(!sPackStore[defId]) sPackStore[defId] = { stars:{}, best:{}, badges:{} };
       if(o && o.stars && typeof o.stars === 'object') sPackStore[defId].stars = Object.assign(sPackStore[defId].stars, o.stars);
@@ -4020,7 +4152,7 @@ function sSave(){
     const pid = activePack().id;
     sPackStore[pid] = { stars: sStars, best: sBest, badges: sBadges };
     const def = sPackStore[PACKS[0].id] || { stars:{}, best:{}, badges:{} };
-    localStorage.setItem(SKEY, JSON.stringify({ stars: def.stars, best: def.best, badges: def.badges, packs: sPackStore }));
+    localStorage.setItem(SKEY, JSON.stringify({ stars: def.stars, best: def.best, badges: def.badges, packs: sPackStore, meta: sMeta }));
   }catch(e){}
   updateSoloBadgesUI();
 }
@@ -4431,23 +4563,46 @@ function sFinish(failed){
 
   if(g.st > (sStars[wid] || 0)) sStars[wid] = g.st;
   if(g.st > 0 && (!sBest[wid] || used < sBest[wid])) sBest[wid] = used;
+  const pid = activePack().id;
   let newBadgeId = null;
-  if(g.st >= 1 && !sBadges[wid]){ sBadges[wid] = true; newBadgeId = wid; }
-  const allThree = SOLO.wards.every(w => (sStars[w.id] || 0) >= 3);
-  if(allThree && !sBadges['CHIEF']){ sBadges['CHIEF'] = true; newBadgeId = 'CHIEF'; }
+  if(failed){
+    sMeta.ambCount = (sMeta.ambCount || 0) + 1;
+    sMeta.lastFailed = true;
+    if(sMeta.ambCount >= 3 && !sMeta.globalBadges['AMB_VIP']){
+      sMeta.globalBadges['AMB_VIP'] = true; newBadgeId = 'AMB_VIP';
+    }
+  } else if(g.st >= 1){
+    if(!sBadges[wid]) sBadges[wid] = true;
+    // Topic meme badge unlock / 24K gold upgrade
+    const isTopic = TOPIC_BADGES.some(x => x.id === pid);
+    if(isTopic){
+      const packTotalStars = SOLO.wards.reduce((n,w)=> n + (sStars[w.id] || 0), 0);
+      if(!sMeta.globalBadges[pid]){ sMeta.globalBadges[pid] = 'silver'; newBadgeId = pid; }
+      if(packTotalStars >= 9 && sMeta.globalBadges[pid] !== 'gold'){ sMeta.globalBadges[pid] = 'gold'; newBadgeId = pid; }
+    }
+    // Secret mystery badges!
+    if(S.hearts === 1 && !sMeta.globalBadges['ONE_HP']){ sMeta.globalBadges['ONE_HP'] = true; newBadgeId = 'ONE_HP'; }
+    if(sMeta.lastFailed && !sMeta.globalBadges['BOUNCE']){ sMeta.globalBadges['BOUNCE'] = true; newBadgeId = 'BOUNCE'; }
+    if(g.wrong === 0 && g.par > 0 && g.used <= g.par * 0.6 && !sMeta.globalBadges['SPEED']){ sMeta.globalBadges['SPEED'] = true; newBadgeId = 'SPEED'; }
+    const nowD = new Date(), hr = nowD.getHours(), dy = nowD.getDay();
+    if((hr >= 21 || hr < 5 || dy === 0 || dy === 6) && !sMeta.globalBadges['NIGHT_OWL']){ sMeta.globalBadges['NIGHT_OWL'] = true; newBadgeId = 'NIGHT_OWL'; }
+    if(getGoldTopicsCount() >= 3 && !sMeta.globalBadges['GOLD_3']){ sMeta.globalBadges['GOLD_3'] = true; newBadgeId = 'GOLD_3'; }
+    sMeta.lastFailed = false;
+  }
   sSave();
   renderSoloGrid();
 
   const bBan = $('sr-badgeBanner');
   if(bBan){
-    const showId = newBadgeId || (g.st >= 1 && sBadges[wid] ? wid : null);
+    const showId = newBadgeId || (g.st >= 1 && sMeta.globalBadges[pid] ? pid : null);
     srBadgeId = showId;
     if(showId){
-      const bd = SOLO_BADGES.find(x=>x.id === showId);
-      $('sr-bbIc').innerHTML = bd.svg;
+      const bd = ALL_HALL_BADGES.find(x=>x.id === showId);
+      const isGold = sMeta.globalBadges[showId] === 'gold';
+      $('sr-bbIc').innerHTML = `<div style="width:46px;height:46px;border-radius:12px;display:grid;place-items:center;font-size:26px;background:${isGold?'linear-gradient(135deg,#fff3b0,#d99316)':'rgba(255,255,255,.1)'};border:1.5px solid ${isGold?'#ffe680':'rgba(255,215,102,.5)'};">${bd.ico}</div>`;
       $('sr-bbTitle').textContent = newBadgeId
-        ? `🏅 NEW BADGE UNLOCKED: ${bd.name}!`
-        : `🏅 WARD BADGE EARNED: ${bd.name}`;
+        ? (bd.secret ? `🃏 解锁隐藏奇葩彩蛋：${bd.name}！` : (isGold ? `👑 升金！24K 纯金章：${bd.name}！` : `🏅 解锁搞笑专题章：${bd.name}！`))
+        : `🏅 已持有专题章：${bd.name}（点开看图鉴）`;
       $('sr-bbSub').textContent = bd.desc;
       bBan.classList.add('on');
     } else {
