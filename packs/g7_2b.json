@@ -13,14 +13,26 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "数字时刻与 past / to 倒读",
-          "stem": "Match each digital clock with its English time.",
-          "topLabel": "CLOCK",
-          "botLabel": "ENGLISH",
+          "stem": "把每个电子钟时间和对应的英语读法配对。",
+          "topLabel": "电子钟",
+          "botLabel": "英语读法",
           "pairs": [
-            ["6:15", "a quarter past six"],
-            ["12:45", "a quarter to one"],
-            ["3:30", "half past three"],
-            ["9:50", "ten to ten"]
+            [
+              "6:15",
+              "a quarter past six"
+            ],
+            [
+              "12:45",
+              "a quarter to one"
+            ],
+            [
+              "3:30",
+              "half past three"
+            ],
+            [
+              "9:50",
+              "ten to ten"
+            ]
           ],
           "answer": "6:15→a quarter past six · 12:45→a quarter to one · 3:30→half past three · 9:50→ten to ten",
           "audio": null,
@@ -33,9 +45,22 @@
           "skill": "具体时刻介词用 at",
           "topic": "Time Prep",
           "stem": "Find the 1 wrong word on the chart, then fix it.",
-          "words": ["Our", "first", "class", "starts", "in", "twenty", "to", "nine."],
+          "words": [
+            "Our",
+            "first",
+            "class",
+            "starts",
+            "in",
+            "twenty",
+            "to",
+            "nine."
+          ],
           "wrongIdx": 4,
-          "choices": ["at", "on", "for"],
+          "choices": [
+            "at",
+            "on",
+            "for"
+          ],
           "answer": "at",
           "audio": null,
           "memo": "具体钟点（8:40 = twenty to nine）前必须用介词 at"
@@ -47,9 +72,22 @@
           "skill": "差 5 分到 11 点用 to 不用 past",
           "topic": "Past vs To",
           "stem": "Find the 1 wrong word on the chart, then fix it.",
-          "words": ["It", "is", "10:55,", "so", "it's", "five", "past", "eleven."],
+          "words": [
+            "It",
+            "is",
+            "10:55,",
+            "so",
+            "it's",
+            "five",
+            "past",
+            "eleven."
+          ],
           "wrongIdx": 6,
-          "choices": ["to", "after", "at"],
+          "choices": [
+            "to",
+            "after",
+            "at"
+          ],
           "answer": "to",
           "audio": null,
           "memo": "10:55 是差 5 分到 11 点，用 to 不用 past → five to eleven"
@@ -87,9 +125,19 @@
           "skill": "[B] a.m. 不与 in the morning 重复",
           "topic": "Time Boss",
           "stem": "Find the 1 wrong part on the chart, then fix it.",
-          "words": ["I", "usually", "wake", "up", "at six a.m. in the morning."],
+          "words": [
+            "I",
+            "usually",
+            "wake",
+            "up",
+            "at six a.m. in the morning."
+          ],
           "wrongIdx": 4,
-          "choices": ["at six a.m.", "in six a.m.", "on six a.m."],
+          "choices": [
+            "at six a.m.",
+            "in six a.m.",
+            "on six a.m."
+          ],
           "answer": "at six a.m.",
           "audio": null,
           "memo": "【B 压轴】a.m. 本身就表示上午，绝不与 in the morning 重复连用"
@@ -105,16 +153,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "疑问词与典型答语配对",
-          "stem": "Match each question word with the right answer.",
-          "topLabel": "QUESTION",
-          "botLabel": "ANSWER",
+          "stem": "把每个特殊疑问词和对应的回答配对。",
+          "topLabel": "疑问词",
+          "botLabel": "回答",
           "pairs": [
-            ["What time", "At 7:20 a.m."],
-            ["When", "On Saturday"],
-            ["How often", "Three times a week"],
-            ["How", "By subway"]
+            [
+              "What time",
+              "At 7:20 a.m."
+            ],
+            [
+              "When",
+              "On Saturday"
+            ],
+            [
+              "How often",
+              "Three times a week"
+            ],
+            [
+              "How",
+              "By subway"
+            ]
           ],
-          "answer": "What time→At 7:20 · When→On Saturday · How often→Three times a week · How→By subway",
+          "answer": "What time→At 7:20 a.m. · When→On Saturday · How often→Three times a week · How→By subway",
           "audio": null,
           "memo": "What time 只问具体钟点；When 可问日期/星期；How often 问频率"
         },
@@ -125,9 +185,22 @@
           "skill": "特殊疑问句 does 后动词还原",
           "topic": "Wh- Question",
           "stem": "Find the 1 wrong word on the chart, then fix it.",
-          "words": ["What", "time", "does", "your", "brother", "brushes", "his", "teeth?"],
+          "words": [
+            "What",
+            "time",
+            "does",
+            "your",
+            "brother",
+            "brushes",
+            "his",
+            "teeth?"
+          ],
           "wrongIdx": 5,
-          "choices": ["brush", "brushing", "brushed"],
+          "choices": [
+            "brush",
+            "brushing",
+            "brushed"
+          ],
           "answer": "brush",
           "audio": null,
           "memo": "特殊疑问句里已有 does，后面实义动词必须还原为原形 brush"
@@ -139,9 +212,23 @@
           "skill": "复数主语特殊疑问句用 do",
           "topic": "Do vs Does",
           "stem": "Find the 1 wrong word on the chart, then fix it.",
-          "words": ["What", "time", "does", "your", "parents", "get", "home", "every", "day?"],
+          "words": [
+            "What",
+            "time",
+            "does",
+            "your",
+            "parents",
+            "get",
+            "home",
+            "every",
+            "day?"
+          ],
           "wrongIdx": 2,
-          "choices": ["do", "are", "is"],
+          "choices": [
+            "do",
+            "are",
+            "is"
+          ],
           "answer": "do",
           "audio": null,
           "memo": "主语 your parents 是复数，特殊疑问句助动词用 do 不用 does"
@@ -194,14 +281,26 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "频率副词程度配对",
-          "stem": "Match each percent with the right frequency word.",
-          "topLabel": "LEVEL",
-          "botLabel": "ADVERB",
+          "stem": "把每个频率百分比和对应的频度副词配对。",
+          "topLabel": "频率比例",
+          "botLabel": "频度副词",
           "pairs": [
-            ["100%", "always"],
-            ["80%", "usually"],
-            ["10%", "seldom"],
-            ["0%", "never"]
+            [
+              "100%",
+              "always"
+            ],
+            [
+              "80%",
+              "usually"
+            ],
+            [
+              "10%",
+              "seldom"
+            ],
+            [
+              "0%",
+              "never"
+            ]
           ],
           "answer": "100%→always · 80%→usually · 10%→seldom · 0%→never",
           "audio": null,
@@ -214,9 +313,20 @@
           "skill": "频率副词位于 be 动词之后",
           "topic": "Word Order",
           "stem": "Find the 1 wrong part on the chart, then fix it.",
-          "words": ["Jenny", "always is", "friendly", "to", "her", "classmates."],
+          "words": [
+            "Jenny",
+            "always is",
+            "friendly",
+            "to",
+            "her",
+            "classmates."
+          ],
           "wrongIdx": 1,
-          "choices": ["is always", "be always", "are always"],
+          "choices": [
+            "is always",
+            "be always",
+            "are always"
+          ],
           "answer": "is always",
           "audio": null,
           "memo": "频率副词位置铁律：be 动词之后，实义动词之前 → is always"
@@ -228,9 +338,20 @@
           "skill": "频率副词位于实义动词之前",
           "topic": "Word Order",
           "stem": "Find the 1 wrong part on the chart, then fix it.",
-          "words": ["They", "watch seldom", "TV", "on", "school", "nights."],
+          "words": [
+            "They",
+            "watch seldom",
+            "TV",
+            "on",
+            "school",
+            "nights."
+          ],
           "wrongIdx": 1,
-          "choices": ["seldom watch", "watch never", "are seldom watch"],
+          "choices": [
+            "seldom watch",
+            "watch never",
+            "are seldom watch"
+          ],
           "answer": "seldom watch",
           "audio": null,
           "memo": "频率副词 seldom 必须放在实义动词 watch 之前 → seldom watch"
@@ -283,16 +404,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "四大必背特殊序数词",
-          "stem": "Match each clue bottle with the next ordinal word.",
-          "topLabel": "CLUE",
-          "botLabel": "ORDINAL",
+          "stem": "把每个顺序提示和对应的序数词配对。",
+          "topLabel": "顺序提示",
+          "botLabel": "序数词",
           "pairs": [
-            ["after 4th", "fifth"],
-            ["after 8th", "ninth"],
-            ["after 11th", "twelfth"],
-            ["after 19th", "twentieth"]
+            [
+              "第 4 后面",
+              "fifth"
+            ],
+            [
+              "第 8 后面",
+              "ninth"
+            ],
+            [
+              "第 11 后面",
+              "twelfth"
+            ],
+            [
+              "第 19 后面",
+              "twentieth"
+            ]
           ],
-          "answer": "after 4th→fifth · after 8th→ninth · after 11th→twelfth · after 19th→twentieth",
+          "answer": "第 4 后面→fifth · 第 8 后面→ninth · 第 11 后面→twelfth · 第 19 后面→twentieth",
           "audio": null,
           "memo": "第 5/9/12/20 必背特殊序数词：fifth / ninth / twelfth / twentieth"
         },
@@ -303,9 +436,21 @@
           "skill": "确数 hundred 不加 s",
           "topic": "Numbers",
           "stem": "Find the 1 wrong word on the chart, then fix it.",
-          "words": ["Over", "five", "hundreds", "people", "watched", "the", "match."],
+          "words": [
+            "Over",
+            "five",
+            "hundreds",
+            "people",
+            "watched",
+            "the",
+            "match."
+          ],
           "wrongIdx": 2,
-          "choices": ["hundred", "hundred of", "hundreds of"],
+          "choices": [
+            "hundred",
+            "hundred of",
+            "hundreds of"
+          ],
           "answer": "hundred",
           "audio": null,
           "memo": "hundred 前有具体数字 five 时绝不加 s → five hundred"
@@ -317,9 +462,22 @@
           "skill": "twelfth 拼写 ve 变 f",
           "topic": "Ordinals",
           "stem": "Find the 1 wrong word on the chart, then fix it.",
-          "words": ["December", "is", "the", "twelveth", "month", "of", "the", "year."],
+          "words": [
+            "December",
+            "is",
+            "the",
+            "twelveth",
+            "month",
+            "of",
+            "the",
+            "year."
+          ],
           "wrongIdx": 3,
-          "choices": ["twelfth", "twelve", "twelvth"],
+          "choices": [
+            "twelfth",
+            "twelve",
+            "twelvth"
+          ],
           "answer": "twelfth",
           "audio": null,
           "memo": "twelve 去 ve 变 f 再加 th → twelfth"
@@ -357,9 +515,19 @@
           "skill": "[B] 物主代词后去 the + ninth 拼写",
           "topic": "Ordinal Boss",
           "stem": "Find the 1 wrong part on the chart, then fix it.",
-          "words": ["Welcome", "to", "my the ninth", "birthday", "party!"],
+          "words": [
+            "Welcome",
+            "to",
+            "my the ninth",
+            "birthday",
+            "party!"
+          ],
           "wrongIdx": 2,
-          "choices": ["my ninth", "my nineth", "the my ninth"],
+          "choices": [
+            "my ninth",
+            "my nineth",
+            "the my ninth"
+          ],
           "answer": "my ninth",
           "audio": null,
           "memo": "【B 压轴】序数词前有物主代词 my 时绝不再加 the，且 nine 去 e 加 th → my ninth"
@@ -375,14 +543,26 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "分数表达（子基母序）",
-          "stem": "Match each fraction with its English name.",
-          "topLabel": "FRACTION",
-          "botLabel": "ENGLISH",
+          "stem": "把每个分数和对应的英语读法配对。",
+          "topLabel": "分数",
+          "botLabel": "英语读法",
           "pairs": [
-            ["1/3", "one third"],
-            ["2/3", "two thirds"],
-            ["1/4", "one fourth"],
-            ["3/5", "three fifths"]
+            [
+              "1/3",
+              "one third"
+            ],
+            [
+              "2/3",
+              "two thirds"
+            ],
+            [
+              "1/4",
+              "one fourth"
+            ],
+            [
+              "3/5",
+              "three fifths"
+            ]
           ],
           "answer": "1/3→one third · 2/3→two thirds · 1/4→one fourth · 3/5→three fifths",
           "audio": null,
@@ -395,9 +575,21 @@
           "skill": "四十 forty 没有 u",
           "topic": "Spelling Trap",
           "stem": "Find the 1 wrong word on the chart, then fix it.",
-          "words": ["There", "are", "fourty", "students", "in", "our", "class."],
+          "words": [
+            "There",
+            "are",
+            "fourty",
+            "students",
+            "in",
+            "our",
+            "class."
+          ],
           "wrongIdx": 2,
-          "choices": ["forty", "fourteen", "fortieth"],
+          "choices": [
+            "forty",
+            "fourteen",
+            "fortieth"
+          ],
           "answer": "forty",
           "audio": null,
           "memo": "四十 forty 中间没有 u，千万别受 four 干扰写成 fourty"
@@ -409,9 +601,21 @@
           "skill": "分数分子大于 1 分母加 s",
           "topic": "Fractions",
           "stem": "Find the 1 wrong part on the chart, then fix it.",
-          "words": ["Two third", "of", "the", "books", "here", "are", "storybooks."],
+          "words": [
+            "Two third",
+            "of",
+            "the",
+            "books",
+            "here",
+            "are",
+            "storybooks."
+          ],
           "wrongIdx": 0,
-          "choices": ["Two thirds", "Second thirds", "Two three"],
+          "choices": [
+            "Two thirds",
+            "Second thirds",
+            "Two three"
+          ],
           "answer": "Two thirds",
           "audio": null,
           "memo": "三分之二分子为 2（大于 1），分母序数词必须加 s → Two thirds"
@@ -449,9 +653,24 @@
           "skill": "[B] 分数+不可数名词作主语用单数",
           "topic": "Fraction Verb",
           "stem": "Find the 1 wrong word on the chart, then fix it.",
-          "words": ["Two", "thirds", "of", "the", "water", "in", "the", "cup", "are", "cold."],
+          "words": [
+            "Two",
+            "thirds",
+            "of",
+            "the",
+            "water",
+            "in",
+            "the",
+            "cup",
+            "are",
+            "cold."
+          ],
           "wrongIdx": 8,
-          "choices": ["is", "am", "be"],
+          "choices": [
+            "is",
+            "am",
+            "be"
+          ],
           "answer": "is",
           "audio": null,
           "memo": "【B 压轴】分数 + of + 名词作主语，谓语看 of 后面的名词：water 不可数，用 is"

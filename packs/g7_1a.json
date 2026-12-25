@@ -13,16 +13,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "名词复数四大变化规则",
-          "stem": "Match each plural rule with the right noun.",
-          "topLabel": "PLURAL RULE",
-          "botLabel": "NOUN",
+          "stem": "把每条复数变化规则和对应的名词配对。",
+          "topLabel": "复数规则",
+          "botLabel": "名词",
           "pairs": [
-            ["+ es", "tomato"],
-            ["f / fe → ves", "knife"],
-            ["y → ies", "family"],
-            ["no change", "deer"]
+            [
+              "直接 + es",
+              "tomato"
+            ],
+            [
+              "改 f/fe 为 ves",
+              "knife"
+            ],
+            [
+              "改 y 为 ies",
+              "family"
+            ],
+            [
+              "单复同形",
+              "deer"
+            ]
           ],
-          "answer": "tomato→+es · knife→-ves · family→-ies · deer→no change",
+          "answer": "直接 + es→tomato · 改 f/fe 为 ves→knife · 改 y 为 ies→family · 单复同形→deer",
           "audio": null,
           "memo": "tomato 有生命加 es；knife 改 fe 为 ves；family 辅音+y 改 ies；deer 单复同形"
         },
@@ -33,9 +45,21 @@
           "skill": "不可数名词量词结构",
           "topic": "Uncountable",
           "stem": "Find the 1 wrong word on the chart, then fix it.",
-          "words": ["Please", "give", "me", "three", "pieces", "of", "papers."],
+          "words": [
+            "Please",
+            "give",
+            "me",
+            "three",
+            "pieces",
+            "of",
+            "papers."
+          ],
           "wrongIdx": 6,
-          "choices": ["paper.", "a paper.", "paperes."],
+          "choices": [
+            "paper.",
+            "a paper.",
+            "paperes."
+          ],
           "answer": "paper.",
           "audio": null,
           "memo": "量词 pieces 变复数，不可数名词 paper 绝不加 s"
@@ -47,9 +71,21 @@
           "skill": "f / fe 变 v 加 es",
           "topic": "Plural Nouns",
           "stem": "Find the 1 wrong word on the chart, then fix it.",
-          "words": ["Autumn", "comes,", "and", "the", "leafs", "turn", "yellow."],
+          "words": [
+            "Autumn",
+            "comes,",
+            "and",
+            "the",
+            "leafs",
+            "turn",
+            "yellow."
+          ],
           "wrongIdx": 4,
-          "choices": ["leaves", "leafes", "leaf"],
+          "choices": [
+            "leaves",
+            "leafes",
+            "leaf"
+          ],
           "answer": "leaves",
           "audio": null,
           "memo": "以 f / fe 结尾的名词改 f 为 v 再加 es → leaves"
@@ -87,9 +123,22 @@
           "skill": "[B] woman 作定语前后双复数",
           "topic": "Boss Plural",
           "stem": "Find the 1 wrong word on the chart, then fix it.",
-          "words": ["There", "are", "two", "woman", "workers", "on", "that", "farm."],
+          "words": [
+            "There",
+            "are",
+            "two",
+            "woman",
+            "workers",
+            "on",
+            "that",
+            "farm."
+          ],
           "wrongIdx": 3,
-          "choices": ["women", "womans", "women's"],
+          "choices": [
+            "women",
+            "womans",
+            "women's"
+          ],
           "answer": "women",
           "audio": null,
           "memo": "【B 压轴】man / woman 作定语时前后两个名词都要变复数 → women workers"
@@ -105,16 +154,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "常用量词固定搭配",
-          "stem": "Match each quantifier bottle with the right noun.",
-          "topLabel": "QUANTIFIER",
-          "botLabel": "NOUN",
+          "stem": "把每个量词短语和对应的名词配对。",
+          "topLabel": "量词",
+          "botLabel": "名词",
           "pairs": [
-            ["a pair of", "trousers"],
-            ["a piece of", "paper"],
-            ["a cup of", "tea"],
-            ["a bottle of", "water"]
+            [
+              "a pair of",
+              "trousers"
+            ],
+            [
+              "a piece of",
+              "paper"
+            ],
+            [
+              "a cup of",
+              "tea"
+            ],
+            [
+              "a bottle of",
+              "water"
+            ]
           ],
-          "answer": "a pair of trousers · a piece of paper · a cup of tea · a bottle of water",
+          "answer": "a pair of→trousers · a piece of→paper · a cup of→tea · a bottle of→water",
           "audio": null,
           "memo": "trousers 用 pair；paper 用 piece；tea 用 cup；water 用 bottle"
         },
@@ -125,9 +186,22 @@
           "skill": "sheep 单复同形",
           "topic": "Plural Nouns",
           "stem": "Find the 1 wrong word on the chart, then fix it.",
-          "words": ["Two", "sheeps", "are", "eating", "grass", "on", "the", "hill."],
+          "words": [
+            "Two",
+            "sheeps",
+            "are",
+            "eating",
+            "grass",
+            "on",
+            "the",
+            "hill."
+          ],
           "wrongIdx": 1,
-          "choices": ["sheep", "sheepes", "a sheep"],
+          "choices": [
+            "sheep",
+            "sheepes",
+            "a sheep"
+          ],
           "answer": "sheep",
           "audio": null,
           "memo": "sheep（绵羊）单复同形，前面有 two 也不加 s"
@@ -139,9 +213,22 @@
           "skill": "不规则复数 teeth",
           "topic": "Irregular",
           "stem": "Find the 1 wrong word on the chart, then fix it.",
-          "words": ["Remember", "to", "brush", "your", "tooths", "twice", "a", "day."],
+          "words": [
+            "Remember",
+            "to",
+            "brush",
+            "your",
+            "tooths",
+            "twice",
+            "a",
+            "day."
+          ],
           "wrongIdx": 4,
-          "choices": ["teeth", "tooth", "teethes"],
+          "choices": [
+            "teeth",
+            "tooth",
+            "teethes"
+          ],
           "answer": "teeth",
           "audio": null,
           "memo": "不规则复数：tooth → teeth，foot → feet"
@@ -179,9 +266,22 @@
           "skill": "[B] 量词短语作主语看量词单复数",
           "topic": "Subject-Verb",
           "stem": "Find the 1 wrong word on the chart, then fix it.",
-          "words": ["Three", "pairs", "of", "trousers", "is", "on", "the", "bed."],
+          "words": [
+            "Three",
+            "pairs",
+            "of",
+            "trousers",
+            "is",
+            "on",
+            "the",
+            "bed."
+          ],
           "wrongIdx": 4,
-          "choices": ["are", "am", "be"],
+          "choices": [
+            "are",
+            "am",
+            "be"
+          ],
           "answer": "are",
           "audio": null,
           "memo": "【B 压轴】核心主语是复数 Three pairs（三条），谓语动词用复数 are"
@@ -197,16 +297,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "冠词四大核心辨析",
-          "stem": "Match each article bottle with the right phrase.",
-          "topLabel": "ARTICLE",
-          "botLabel": "PHRASE",
+          "stem": "把每个冠词和对应的短语配对。",
+          "topLabel": "冠词",
+          "botLabel": "短语",
           "pairs": [
-            ["a", "university"],
-            ["an", "hour's walk"],
-            ["the", "sixth floor"],
-            ["no article", "by bus"]
+            [
+              "a",
+              "university"
+            ],
+            [
+              "an",
+              "hour's walk"
+            ],
+            [
+              "the",
+              "sixth floor"
+            ],
+            [
+              "零冠词",
+              "by bus"
+            ]
           ],
-          "answer": "a university · an hour's walk · the sixth floor · by bus",
+          "answer": "a→university · an→hour's walk · the→sixth floor · 零冠词→by bus",
           "audio": null,
           "memo": "a / an 看首音素（university 读 /ju:/ 用 a，hour 不发音 h 用 an）；序数词前用 the；by+交通工具零冠词"
         },
@@ -217,9 +329,22 @@
           "skill": "a university 首音素陷阱",
           "topic": "Articles",
           "stem": "Find the 1 wrong word on the chart, then fix it.",
-          "words": ["My", "cousin", "studies", "at", "an", "university", "in", "Beijing."],
+          "words": [
+            "My",
+            "cousin",
+            "studies",
+            "at",
+            "an",
+            "university",
+            "in",
+            "Beijing."
+          ],
           "wrongIdx": 4,
-          "choices": ["a", "the", "one"],
+          "choices": [
+            "a",
+            "the",
+            "one"
+          ],
           "answer": "a",
           "audio": null,
           "memo": "university 以辅音音素 /j/ 开头，必须用 a 不用 an"
@@ -231,9 +356,23 @@
           "skill": "首次泛指 an umbrella",
           "topic": "Articles",
           "stem": "Find the 1 wrong word on the chart, then fix it.",
-          "words": ["I", "bought", "a", "umbrella", "yesterday.", "The", "umbrella", "is", "blue."],
+          "words": [
+            "I",
+            "bought",
+            "a",
+            "umbrella",
+            "yesterday.",
+            "The",
+            "umbrella",
+            "is",
+            "blue."
+          ],
           "wrongIdx": 2,
-          "choices": ["an", "the", "one"],
+          "choices": [
+            "an",
+            "the",
+            "one"
+          ],
           "answer": "an",
           "audio": null,
           "memo": "umbrella 以元音音素 /ʌ/ 开头，首次泛指必须用 an"
@@ -286,16 +425,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "冠词固定搭配辨析",
-          "stem": "Match each starter bottle with the right noun.",
-          "topLabel": "STARTER",
-          "botLabel": "NOUN",
+          "stem": "把每个动词/介词开头和对应的名词配对。",
+          "topLabel": "开头搭配",
+          "botLabel": "名词",
           "pairs": [
-            ["play the", "violin"],
-            ["play", "basketball"],
-            ["by", "subway"],
-            ["have", "lunch"]
+            [
+              "play the",
+              "violin"
+            ],
+            [
+              "play",
+              "basketball"
+            ],
+            [
+              "by",
+              "subway"
+            ],
+            [
+              "have",
+              "lunch"
+            ]
           ],
-          "answer": "play the violin · play basketball · by subway · have lunch",
+          "answer": "play the→violin · play→basketball · by→subway · have→lunch",
           "audio": null,
           "memo": "西洋乐器加 the；球类、三餐、by+交通工具一律不加冠词"
         },
@@ -306,9 +457,22 @@
           "skill": "西洋乐器前加 the",
           "topic": "Articles",
           "stem": "Find the 1 wrong word on the chart, then fix it.",
-          "words": ["Jack", "plays", "a", "violin", "in", "the", "school", "band."],
+          "words": [
+            "Jack",
+            "plays",
+            "a",
+            "violin",
+            "in",
+            "the",
+            "school",
+            "band."
+          ],
           "wrongIdx": 2,
-          "choices": ["the", "an", "one"],
+          "choices": [
+            "the",
+            "an",
+            "one"
+          ],
           "answer": "the",
           "audio": null,
           "memo": "西洋乐器（violin / piano / guitar）前必须加定冠词 the"
@@ -320,9 +484,21 @@
           "skill": "球类/棋类前零冠词",
           "topic": "Zero Article",
           "stem": "Find the 1 wrong part on the chart, then fix it.",
-          "words": ["My", "brother", "often", "plays", "the chess", "after", "dinner."],
+          "words": [
+            "My",
+            "brother",
+            "often",
+            "plays",
+            "the chess",
+            "after",
+            "dinner."
+          ],
           "wrongIdx": 4,
-          "choices": ["chess", "a chess", "an chess"],
+          "choices": [
+            "chess",
+            "a chess",
+            "an chess"
+          ],
           "answer": "chess",
           "audio": null,
           "memo": "棋类、球类运动前一律不加冠词 → play chess"
@@ -360,9 +536,23 @@
           "skill": "[B] 11（eleven）元音音素 + European 辅音音素",
           "topic": "Sound Trap",
           "stem": "Find the 1 wrong word on the chart, then fix it.",
-          "words": ["He", "is", "a", "11-year-old", "boy", "from", "a", "European", "city."],
+          "words": [
+            "He",
+            "is",
+            "a",
+            "11-year-old",
+            "boy",
+            "from",
+            "a",
+            "European",
+            "city."
+          ],
           "wrongIdx": 2,
-          "choices": ["an", "the", "one"],
+          "choices": [
+            "an",
+            "the",
+            "one"
+          ],
           "answer": "an",
           "audio": null,
           "memo": "【B 压轴】11 读 eleven（元音开头）用 an；European 读 /j/（辅音开头）用 a"
@@ -378,16 +568,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "名词所有格四类形式",
-          "stem": "Match each meaning bottle with the right 's form.",
-          "topLabel": "MEANING",
-          "botLabel": "POSSESSIVE",
+          "stem": "把每个中文意思和对应的名词所有格配对。",
+          "topLabel": "中文意思",
+          "botLabel": "名词所有格",
           "pairs": [
-            ["10 mins", "ten minutes' walk"],
-            ["kids' holiday", "Children's Day"],
-            ["1 shared room", "Lucy and Lily's"],
-            ["2 rooms", "Lucy's and Lily's"]
+            [
+              "步行10分钟",
+              "ten minutes' walk"
+            ],
+            [
+              "儿童节",
+              "Children's Day"
+            ],
+            [
+              "两人合住1间",
+              "Lucy and Lily's"
+            ],
+            [
+              "两人各有1间",
+              "Lucy's and Lily's"
+            ]
           ],
-          "answer": "ten minutes' walk · Children's Day · Lucy and Lily's · Lucy's and Lily's",
+          "answer": "步行10分钟→ten minutes' walk · 儿童节→Children's Day · 两人合住1间→Lucy and Lily's · 两人各有1间→Lucy's and Lily's",
           "audio": null,
           "memo": "s 结尾复数只加 '；不规则复数加 's；共同拥有最后加，各自拥有分别加"
         },
@@ -398,9 +600,21 @@
           "skill": "并列名词各自拥有",
           "topic": "Possessive 's",
           "stem": "Find the 1 wrong word on the chart, then fix it.",
-          "words": ["Look!", "They", "are", "Ben", "and", "Sam's", "desks."],
+          "words": [
+            "Look!",
+            "They",
+            "are",
+            "Ben",
+            "and",
+            "Sam's",
+            "desks."
+          ],
           "wrongIdx": 3,
-          "choices": ["Ben's", "Bens'", "Bens"],
+          "choices": [
+            "Ben's",
+            "Bens'",
+            "Bens"
+          ],
           "answer": "Ben's",
           "audio": null,
           "memo": "后面是复数 desks（两张桌子），说明各自拥有，两人名字后都要加 's"
@@ -412,9 +626,23 @@
           "skill": "双重所有格漏 's",
           "topic": "Double 's",
           "stem": "Find the 1 wrong word on the chart, then fix it.",
-          "words": ["A", "close", "friend", "of", "my", "father", "is", "coming", "tonight."],
+          "words": [
+            "A",
+            "close",
+            "friend",
+            "of",
+            "my",
+            "father",
+            "is",
+            "coming",
+            "tonight."
+          ],
           "wrongIdx": 5,
-          "choices": ["father's", "fathers", "fathers'"],
+          "choices": [
+            "father's",
+            "fathers",
+            "fathers'"
+          ],
           "answer": "father's",
           "audio": null,
           "memo": "双重所有格「a friend of + 名词所有格」→ a close friend of my father's"

@@ -15,9 +15,9 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "人称主语对应形容词性物主代词",
-          "stem": "Match each owner with the right possessive adjective.",
-          "topLabel": "OWNER",
-          "botLabel": "ADJ. POSS.",
+          "stem": "把每个人/动物和对应的形代配对。",
+          "topLabel": "主人",
+          "botLabel": "形代",
           "pairs": [
             [
               "I",
@@ -45,9 +45,9 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "复数与人物组合对应形物代",
-          "stem": "Match each owner group with the right possessive.",
-          "topLabel": "OWNER",
-          "botLabel": "ADJ. POSS.",
+          "stem": "把每个人/动物和对应的形代配对。",
+          "topLabel": "主人",
+          "botLabel": "形代",
           "pairs": [
             [
               "Tom & I",
@@ -75,28 +75,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "归属关系 → 形物代 + 名词",
-          "stem": "Match each owner clue with the right phrase.",
-          "topLabel": "CLUE",
-          "botLabel": "PHRASE",
+          "stem": "把每个归属提示和对应的形代短语配对。",
+          "topLabel": "归属提示",
+          "botLabel": "形代短语",
           "pairs": [
             [
-              "belongs to me",
+              "属于我的",
               "my desk"
             ],
             [
-              "belongs to Leo",
+              "属于里奥的",
               "his key"
             ],
             [
-              "belongs to Lily",
+              "属于莉莉的",
               "her pen"
             ],
             [
-              "belongs to us",
+              "属于我们的",
               "our map"
             ]
           ],
-          "answer": "belongs to me→my desk · belongs to Leo→his key · belongs to Lily→her pen · belongs to us→our map",
+          "answer": "属于我的→my desk · 属于里奥的→his key · 属于莉莉的→her pen · 属于我们的→our map",
           "audio": null,
           "memo": "形容词性物主代词（my/his/her/our）后必须紧跟名词"
         },
@@ -105,28 +105,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "说话对象角色对应形物代",
-          "stem": "Match each role with the right possessive adjective.",
-          "topLabel": "ROLE",
-          "botLabel": "ADJ. POSS.",
+          "stem": "把每个角色提示和对应的形代配对。",
+          "topLabel": "是谁的",
+          "botLabel": "形代",
           "pairs": [
             [
-              "the listener's",
+              "你的",
               "your"
             ],
             [
-              "the speaker's",
+              "我的",
               "my"
             ],
             [
-              "the twins'",
+              "双胞胎的",
               "their"
             ],
             [
-              "Mr. Chen's",
+              "陈先生的",
               "his"
             ]
           ],
-          "answer": "the listener's→your · the speaker's→my · the twins'→their · Mr. Chen's→his",
+          "answer": "你的→your · 我的→my · 双胞胎的→their · 陈先生的→his",
           "audio": null,
           "memo": "听话人的→your；说话人的→my；双胞胎的→their；陈先生的→his"
         },
@@ -135,9 +135,9 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "句中主语与形物代人称一致",
-          "stem": "Match each sentence with the right possessive.",
-          "topLabel": "SENTENCE",
-          "botLabel": "ADJ. POSS.",
+          "stem": "把每个句子填空和正确的形代配对。",
+          "topLabel": "句子填空",
+          "botLabel": "形代",
           "pairs": [
             [
               "Bob loves ___ dog",
@@ -165,28 +165,28 @@
           "type": "PAIR",
           "tier": "B",
           "skill": "[B] 动物/复数/第二人称形物代短语",
-          "stem": "Match each owner clue with the exact noun phrase.",
-          "topLabel": "OWNER CLUE",
-          "botLabel": "NOUN PHRASE",
+          "stem": "把每个中文提示和对应的形代短语配对。",
+          "topLabel": "中文提示",
+          "botLabel": "形代短语",
           "pairs": [
             [
-              "the bird owns it",
+              "小鸟的翅膀",
               "its wing"
             ],
             [
-              "Kate & I share",
+              "凯特和我的帐篷",
               "our tent"
             ],
             [
-              "parents bought it",
+              "父母的车",
               "their car"
             ],
             [
-              "listener wears it",
+              "你的外套",
               "your coat"
             ]
           ],
-          "answer": "the bird owns it→its wing · Kate & I share→our tent · parents bought it→their car · listener wears it→your coat",
+          "answer": "小鸟的翅膀→its wing · 凯特和我的帐篷→our tent · 父母的车→their car · 你的外套→your coat",
           "audio": null,
           "memo": "【B 压轴】the bird→its（绝不加撇号）；Kate & I→our；parents→their；listener→your"
         }
@@ -201,28 +201,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "拥有者 → 独立名词性物主代词",
-          "stem": "Match each owner with the stand-alone pronoun.",
-          "topLabel": "OWNER",
-          "botLabel": "STAND-ALONE",
+          "stem": "把每个中文提示和对应的名代配对。",
+          "topLabel": "是谁的东西",
+          "botLabel": "名代",
           "pairs": [
             [
-              "I own it",
+              "我的东西",
               "mine"
             ],
             [
-              "listener owns it",
+              "你的东西",
               "yours"
             ],
             [
-              "Ken owns it",
+              "肯的东西",
               "his"
             ],
             [
-              "Mei owns it",
+              "小梅的东西",
               "hers"
             ]
           ],
-          "answer": "I own it→mine · listener owns it→yours · Ken owns it→his · Mei owns it→hers",
+          "answer": "我的东西→mine · 你的东西→yours · 肯的东西→his · 小梅的东西→hers",
           "audio": null,
           "memo": "名物代独立使用，后面不再加名词：mine / yours / his / hers"
         },
@@ -231,28 +231,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "所有格短语替换为名物代",
-          "stem": "Match each owner phrase with the stand-alone pronoun.",
-          "topLabel": "OWNER PHRASE",
-          "botLabel": "PRONOUN",
+          "stem": "把每个所有格提示和对应的名代配对。",
+          "topLabel": "所有格提示",
+          "botLabel": "名代",
           "pairs": [
             [
-              "Sam's cap",
+              "山姆的帽子",
               "his"
             ],
             [
-              "the speaker's",
+              "我的东西",
               "mine"
             ],
             [
-              "Bob & I's",
+              "鲍勃和我的东西",
               "ours"
             ],
             [
-              "the girls'",
+              "女孩们的东西",
               "theirs"
             ]
           ],
-          "answer": "Sam's cap→his · the speaker's→mine · Bob & I's→ours · the girls'→theirs",
+          "answer": "山姆的帽子→his · 我的东西→mine · 鲍勃和我的东西→ours · 女孩们的东西→theirs",
           "audio": null,
           "memo": "名物代 = 形物代 + 名词：Sam's cap→his；speaker's→mine；Bob & I's→ours；the girls'→theirs"
         },
@@ -261,28 +261,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "belong to 句型改写为名物代",
-          "stem": "Match each 'belong to' clue with the right reply.",
-          "topLabel": "BELONGS TO",
-          "botLabel": "REPLY",
+          "stem": "把每个归属提示和对应的名代回答配对。",
+          "topLabel": "归属提示",
+          "botLabel": "名代回答",
           "pairs": [
             [
-              "belongs to me",
+              "是我的东西",
               "It's mine."
             ],
             [
-              "belongs to Mia",
+              "是米娅的东西",
               "It's hers."
             ],
             [
-              "belongs to us",
+              "是我们的东西",
               "It's ours."
             ],
             [
-              "belongs to kids",
+              "是孩子们的东西",
               "It's theirs."
             ]
           ],
-          "answer": "belongs to me→It's mine. · belongs to Mia→It's hers. · belongs to us→It's ours. · belongs to kids→It's theirs.",
+          "answer": "是我的东西→It's mine. · 是米娅的东西→It's hers. · 是我们的东西→It's ours. · 是孩子们的东西→It's theirs.",
           "audio": null,
           "memo": "belong to + 宾格 可以等价转换为 be + 名词性物主代词"
         },
@@ -291,28 +291,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "家庭成员物品 → 名物代",
-          "stem": "Match each item owner with the right stand-alone word.",
-          "topLabel": "ITEM OWNER",
-          "botLabel": "NOMINAL",
+          "stem": "把每个物品主人和对应的名代配对。",
+          "topLabel": "物品主人",
+          "botLabel": "名代",
           "pairs": [
             [
-              "Dad's watch",
+              "爸爸的手表",
               "his"
             ],
             [
-              "Mom's scarf",
+              "妈妈的围巾",
               "hers"
             ],
             [
-              "Ann & Tim's",
+              "安和蒂姆的东西",
               "theirs"
             ],
             [
-              "listener's bag",
+              "你的书包",
               "yours"
             ]
           ],
-          "answer": "Dad's watch→his · Mom's scarf→hers · Ann & Tim's→theirs · listener's bag→yours",
+          "answer": "爸爸的手表→his · 妈妈的围巾→hers · 安和蒂姆的东西→theirs · 你的书包→yours",
           "audio": null,
           "memo": "Dad→his；Mom→hers；Ann & Tim（两人）→theirs；听话人的→yours"
         },
@@ -321,28 +321,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "购买者线索速配名物代",
-          "stem": "Match who bought it with the right stand-alone pronoun.",
-          "topLabel": "WHO BOUGHT IT",
-          "botLabel": "NOMINAL",
+          "stem": "根据谁买的提示，配对对应的名代。",
+          "topLabel": "谁买的",
+          "botLabel": "名代",
           "pairs": [
             [
-              "I bought it.",
+              "我买的",
               "mine"
             ],
             [
-              "Dad bought it.",
+              "爸爸买的",
               "his"
             ],
             [
-              "Mom bought it.",
+              "妈妈买的",
               "hers"
             ],
             [
-              "We bought it.",
+              "我们买的",
               "ours"
             ]
           ],
-          "answer": "I bought it.→mine · Dad bought it.→his · Mom bought it.→hers · We bought it.→ours",
+          "answer": "我买的→mine · 爸爸买的→his · 妈妈买的→hers · 我们买的→ours",
           "audio": null,
           "memo": "后面没有名词时必须用名词性物主代词：mine / his / hers / ours"
         },
@@ -351,28 +351,28 @@
           "type": "PAIR",
           "tier": "B",
           "skill": "[B] 形物代 vs 名物代同人称对照",
-          "stem": "Match each blank with the right possessive form.",
-          "topLabel": "BLANK",
-          "botLabel": "PRONOUN",
+          "stem": "形代还是名代？把每个填空和正确的词配对。",
+          "topLabel": "填空题",
+          "botLabel": "形代 / 名代",
           "pairs": [
             [
-              "___ cup (speaker)",
+              "___ cup (我)",
               "my"
             ],
             [
-              "It's ___ (speaker)",
+              "It's ___ (我)",
               "mine"
             ],
             [
-              "___ bag (girl)",
+              "___ bag (女孩)",
               "her"
             ],
             [
-              "It's ___ (girl)",
+              "It's ___ (女孩)",
               "hers"
             ]
           ],
-          "answer": "___ cup (speaker)→my · It's ___ (speaker)→mine · ___ bag (girl)→her · It's ___ (girl)→hers",
+          "answer": "___ cup (我)→my · It's ___ (我)→mine · ___ bag (女孩)→her · It's ___ (女孩)→hers",
           "audio": null,
           "memo": "【B 压轴】口诀「有名则形，无名则名」：后有名词 cup/bag 用 my/her，后无名词独立用 mine/hers"
         }
@@ -387,28 +387,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "复数人称：有名则形，无名则名",
-          "stem": "Match each blank with the right possessive word.",
-          "topLabel": "BLANK",
-          "botLabel": "PRONOUN",
+          "stem": "形代还是名代？把每个填空和正确的词配对。",
+          "topLabel": "填空题",
+          "botLabel": "形代 / 名代",
           "pairs": [
             [
-              "___ coat (we)",
+              "___ coat (我们)",
               "our"
             ],
             [
-              "This is ___ (we)",
+              "This is ___ (我们)",
               "ours"
             ],
             [
-              "___ bike (kids)",
+              "___ bike (孩子们)",
               "their"
             ],
             [
-              "That is ___ (kids)",
+              "That is ___ (孩子们)",
               "theirs"
             ]
           ],
-          "answer": "___ coat (we)→our · This is ___ (we)→ours · ___ bike (kids)→their · That is ___ (kids)→theirs",
+          "answer": "___ coat (我们)→our · This is ___ (我们)→ours · ___ bike (孩子们)→their · That is ___ (孩子们)→theirs",
           "audio": null,
           "memo": "coat/bike 前用形物代 our/their；句尾无名词独立用名物代 ours/theirs"
         },
@@ -417,28 +417,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "第二人称与第三人称单数对照",
-          "stem": "Match each blank with the right possessive word.",
-          "topLabel": "BLANK",
-          "botLabel": "PRONOUN",
+          "stem": "形代还是名代？把每个填空和正确的词配对。",
+          "topLabel": "填空题",
+          "botLabel": "形代 / 名代",
           "pairs": [
             [
-              "___ desk (guest)",
+              "___ desk (你)",
               "your"
             ],
             [
-              "It's ___ (guest)",
+              "It's ___ (你)",
               "yours"
             ],
             [
-              "___ pen (Amy)",
+              "___ pen (艾米)",
               "her"
             ],
             [
-              "It's ___ (Amy)",
+              "It's ___ (艾米)",
               "hers"
             ]
           ],
-          "answer": "___ desk (guest)→your · It's ___ (guest)→yours · ___ pen (Amy)→her · It's ___ (Amy)→hers",
+          "answer": "___ desk (你)→your · It's ___ (你)→yours · ___ pen (艾米)→her · It's ___ (艾米)→hers",
           "audio": null,
           "memo": "desk/pen 前用形物代 your/her；独立作表语用名物代 yours/hers"
         },
@@ -447,28 +447,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "语法位置判定（第一人称单复数）",
-          "stem": "Match each grammar slot with the right pronoun.",
-          "topLabel": "GRAMMAR SLOT",
-          "botLabel": "PRONOUN",
+          "stem": "区分形代和名代！把每个中文提示和对应的代词配对。",
+          "topLabel": "中文提示",
+          "botLabel": "形代 / 名代",
           "pairs": [
             [
-              "before noun (I)",
+              "我的 ___",
               "my"
             ],
             [
-              "stand-alone (I)",
+              "我的东西",
               "mine"
             ],
             [
-              "before noun (we)",
+              "我们的 ___",
               "our"
             ],
             [
-              "stand-alone (we)",
+              "我们的东西",
               "ours"
             ]
           ],
-          "answer": "before noun (I)→my · stand-alone (I)→mine · before noun (we)→our · stand-alone (we)→ours",
+          "answer": "我的 ___→my · 我的东西→mine · 我们的 ___→our · 我们的东西→ours",
           "audio": null,
           "memo": "名词前用形容词性（my/our），独立位置用名词性（mine/ours）"
         },
@@ -477,28 +477,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "语法位置判定（第三人称单复数）",
-          "stem": "Match each grammar slot with the right pronoun.",
-          "topLabel": "GRAMMAR SLOT",
-          "botLabel": "PRONOUN",
+          "stem": "区分形代和名代！把每个中文提示和对应的代词配对。",
+          "topLabel": "中文提示",
+          "botLabel": "形代 / 名代",
           "pairs": [
             [
-              "before noun (Amy)",
+              "艾米的 ___",
               "her"
             ],
             [
-              "stand-alone (Amy)",
+              "艾米的东西",
               "hers"
             ],
             [
-              "before noun (boys)",
+              "男孩们的 ___",
               "their"
             ],
             [
-              "stand-alone (boys)",
+              "男孩们的东西",
               "theirs"
             ]
           ],
-          "answer": "before noun (Amy)→her · stand-alone (Amy)→hers · before noun (boys)→their · stand-alone (boys)→theirs",
+          "answer": "艾米的 ___→her · 艾米的东西→hers · 男孩们的 ___→their · 男孩们的东西→theirs",
           "audio": null,
           "memo": "Amy 名词前 her / 独立 hers；boys 名词前 their / 独立 theirs"
         },
@@ -507,28 +507,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "名词性物主代词作句首主语",
-          "stem": "Match each subject blank with the right pronoun.",
-          "topLabel": "SUBJECT BLANK",
-          "botLabel": "NOMINAL",
+          "stem": "名代作主语！把每个句首填空和正确的名代配对。",
+          "topLabel": "句首填空",
+          "botLabel": "名代",
           "pairs": [
             [
-              "___ is blue (I)",
+              "___ is blue (我)",
               "Mine"
             ],
             [
-              "___ is big (we)",
+              "___ is big (我们)",
               "Ours"
             ],
             [
-              "___ is red (Amy)",
+              "___ is red (艾米)",
               "Hers"
             ],
             [
-              "___ is new (boys)",
+              "___ is new (男孩们)",
               "Theirs"
             ]
           ],
-          "answer": "___ is blue (I)→Mine · ___ is big (we)→Ours · ___ is red (Amy)→Hers · ___ is new (boys)→Theirs",
+          "answer": "___ is blue (我)→Mine · ___ is big (我们)→Ours · ___ is red (艾米)→Hers · ___ is new (男孩们)→Theirs",
           "audio": null,
           "memo": "名物代可直接作主语：Mine is blue = My pen is blue（后面绝不加名词）"
         },
@@ -537,28 +537,28 @@
           "type": "PAIR",
           "tier": "B",
           "skill": "[B] 主格/宾格/形物代/名物代四态辨析",
-          "stem": "Match each grammar role with the right pronoun.",
-          "topLabel": "GRAMMAR ROLE",
-          "botLabel": "PRONOUN",
+          "stem": "终极辨析：主格、宾格、形代、名代四合一配对！",
+          "topLabel": "语法位置",
+          "botLabel": "代词",
           "pairs": [
             [
-              "subject (boy)",
+              "主格 (男孩)",
               "he"
             ],
             [
-              "object (boy)",
+              "宾格 (男孩)",
               "him"
             ],
             [
-              "before noun (girl)",
+              "她的 ___ (形代)",
               "her"
             ],
             [
-              "stand-alone (girl)",
+              "她的东西 (名代)",
               "hers"
             ]
           ],
-          "answer": "subject (boy)→he · object (boy)→him · before noun (girl)→her · stand-alone (girl)→hers",
+          "answer": "主格 (男孩)→he · 宾格 (男孩)→him · 她的 ___ (形代)→her · 她的东西 (名代)→hers",
           "audio": null,
           "memo": "【B 压轴】分清四态：主格 he 作主语，宾格 him 作宾语，形物代 her 修饰名词，名物代 hers 独立使用"
         }
@@ -573,28 +573,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "its（它的）vs it's（它是）情景辨析",
-          "stem": "Match each meaning with the right 'its / it's' phrase.",
-          "topLabel": "MEANING",
-          "botLabel": "PHRASE",
+          "stem": "区分 its 和 it's！把每个中文意思和对应的英语配对。",
+          "topLabel": "中文意思",
+          "botLabel": "英语短语",
           "pairs": [
             [
-              "dog's body part",
+              "小狗的尾巴",
               "its tail"
             ],
             [
-              "bird's tree home",
+              "小鸟的窝",
               "its nest"
             ],
             [
-              "rainy weather",
+              "天气潮湿",
               "It's wet."
             ],
             [
-              "check the clock",
+              "现在中午了",
               "It's noon."
             ]
           ],
-          "answer": "dog's body part→its tail · bird's tree home→its nest · rainy weather→It's wet. · check the clock→It's noon.",
+          "answer": "小狗的尾巴→its tail · 小鸟的窝→its nest · 天气潮湿→It's wet. · 现在中午了→It's noon.",
           "audio": null,
           "memo": "its 无撇号表「它的」；It's = It is 表「它是」，常用于天气和时间"
         },
@@ -603,28 +603,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "四大缩写与物主拼写陷阱",
-          "stem": "Match each meaning with the right word.",
-          "topLabel": "MEANING",
-          "botLabel": "WORD",
+          "stem": "区分形代和缩写！把每个提示和对应的单词配对。",
+          "topLabel": "中文提示",
+          "botLabel": "单词",
           "pairs": [
             [
-              "dog's paw",
+              "小狗的爪子",
               "its"
             ],
             [
-              "the sky is dark",
+              "天黑了 (它是)",
               "it's"
             ],
             [
-              "kids' school",
+              "孩子们的学校",
               "their"
             ],
             [
-              "kids are happy",
+              "孩子们很开心",
               "they're"
             ]
           ],
-          "answer": "dog's paw→its · the sky is dark→it's · kids' school→their · kids are happy→they're",
+          "answer": "小狗的爪子→its · 天黑了 (它是)→it's · 孩子们的学校→their · 孩子们很开心→they're",
           "audio": null,
           "memo": "its（它的）≠ it's（it is）；their（他们的）≠ they're（they are）"
         },
@@ -633,28 +633,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "your / you're / her / hers 易混辨析",
-          "stem": "Match each meaning with the right word.",
-          "topLabel": "MEANING",
-          "botLabel": "WORD",
+          "stem": "区分 your/you're 和 her/hers！配对正确的单词。",
+          "topLabel": "中文提示",
+          "botLabel": "单词",
           "pairs": [
             [
-              "listener's coat",
+              "你的外套",
               "your"
             ],
             [
-              "listener is kind",
+              "你很善良 (你是)",
               "you're"
             ],
             [
-              "Amy's dress",
+              "艾米的裙子",
               "her"
             ],
             [
-              "belongs to Amy",
+              "艾米的东西",
               "hers"
             ]
           ],
-          "answer": "listener's coat→your · listener is kind→you're · Amy's dress→her · belongs to Amy→hers",
+          "answer": "你的外套→your · 你很善良 (你是)→you're · 艾米的裙子→her · 艾米的东西→hers",
           "audio": null,
           "memo": "your（你的）≠ you're（you are）；her 后接名词，hers 独立表「她的（东西）」"
         },
@@ -663,28 +663,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "双重所有格入门（a friend of + 名物代）",
-          "stem": "Match each meaning with the double possessive.",
-          "topLabel": "MEANING",
-          "botLabel": "DOUBLE POSS.",
+          "stem": "双重所有格 (of + 名代)：把中文意思和英语短语配对。",
+          "topLabel": "中文意思",
+          "botLabel": "of + 名代",
           "pairs": [
             [
-              "a pal I have",
+              "我的一个朋友",
               "friend of mine"
             ],
             [
-              "a pal Leo has",
+              "里奥的一个朋友",
               "friend of his"
             ],
             [
-              "a pal Mia has",
+              "米娅的一个朋友",
               "friend of hers"
             ],
             [
-              "a pal we have",
+              "我们的一个朋友",
               "friend of ours"
             ]
           ],
-          "answer": "a pal I have→friend of mine · a pal Leo has→friend of his · a pal Mia has→friend of hers · a pal we have→friend of ours",
+          "answer": "我的一个朋友→friend of mine · 里奥的一个朋友→friend of his · 米娅的一个朋友→friend of hers · 我们的一个朋友→friend of ours",
           "audio": null,
           "memo": "双重所有格结构：a + 名词 + of + 名词性物主代词（of mine / his / hers / ours，绝不用 of me/my）"
         },
@@ -693,28 +693,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "双重所有格进阶（photo/cousin/book/dog）",
-          "stem": "Match each clue with the exact double possessive.",
-          "topLabel": "CLUE",
-          "botLabel": "DOUBLE POSS.",
+          "stem": "双重所有格 (of + 名代)：把中文意思和英语短语配对。",
+          "topLabel": "中文意思",
+          "botLabel": "of + 名代",
           "pairs": [
             [
-              "one snap I took",
+              "我拍的一张照片",
               "a photo of mine"
             ],
             [
-              "kin of the boys",
+              "男孩们的表亲",
               "a cousin of theirs"
             ],
             [
-              "one novel (guest)",
+              "你的一本书",
               "a book of yours"
             ],
             [
-              "one pet of Sue's",
+              "苏的一只狗",
               "a dog of hers"
             ]
           ],
-          "answer": "one snap I took→a photo of mine · kin of the boys→a cousin of theirs · one novel (guest)→a book of yours · one pet of Sue's→a dog of hers",
+          "answer": "我拍的一张照片→a photo of mine · 男孩们的表亲→a cousin of theirs · 你的一本书→a book of yours · 苏的一只狗→a dog of hers",
           "audio": null,
           "memo": "of 后必须用名词性物主代词：a photo of mine / a cousin of theirs / a book of yours / a dog of hers"
         },
@@ -723,28 +723,28 @@
           "type": "PAIR",
           "tier": "B",
           "skill": "[B] 双重所有格 of + 名物代压轴",
-          "stem": "Match each phrase starter with the right ending.",
-          "topLabel": "STARTER",
-          "botLabel": "OF + NOMINAL",
+          "stem": "把每个短语开头和正确的 of + 名代 配对。",
+          "topLabel": "短语开头",
+          "botLabel": "of + 名代",
           "pairs": [
             [
-              "a pal ___ (I)",
+              "a friend ___ (我)",
               "of mine"
             ],
             [
-              "a cousin ___ (Amy)",
+              "a cousin ___ (艾米)",
               "of hers"
             ],
             [
-              "a neighbor (boys)",
+              "a neighbor (男孩们)",
               "of theirs"
             ],
             [
-              "a classmate (we)",
+              "a classmate (我们)",
               "of ours"
             ]
           ],
-          "answer": "a pal ___ (I)→of mine · a cousin ___ (Amy)→of hers · a neighbor (boys)→of theirs · a classmate (we)→of ours",
+          "answer": "a friend ___ (我)→of mine · a cousin ___ (艾米)→of hers · a neighbor (男孩们)→of theirs · a classmate (我们)→of ours",
           "audio": null,
           "memo": "【B 压轴】表示「……中的一个」用 a/an + 名词 + of + 名词性物主代词（mine/hers/theirs/ours）"
         }
@@ -759,28 +759,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "比较句中的名物代省略替换",
-          "stem": "Match each compared item with its shorter pronoun.",
-          "topLabel": "COMPARED ITEM",
-          "botLabel": "IN COMPARISON",
+          "stem": "比较级里用名代！把比较对象和 than + 名代 配对。",
+          "topLabel": "比谁的东西",
+          "botLabel": "than + 名代",
           "pairs": [
             [
-              "speaker's bike",
+              "比我的单车",
               "than mine"
             ],
             [
-              "Amy's bedroom",
+              "比艾米的卧室",
               "than hers"
             ],
             [
-              "Leo's homework",
+              "比里奥的作业",
               "than his"
             ],
             [
-              "the twins' house",
+              "比双胞胎的房子",
               "than theirs"
             ]
           ],
-          "answer": "speaker's bike→than mine · Amy's bedroom→than hers · Leo's homework→than his · the twins' house→than theirs",
+          "answer": "比我的单车→than mine · 比艾米的卧室→than hers · 比里奥的作业→than his · 比双胞胎的房子→than theirs",
           "audio": null,
           "memo": "比较同类事物时，后半句用名物代避免重复：bigger than mine / hers / his / theirs"
         },
@@ -789,28 +789,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "比较句替换进阶（yours/ours/hers/his）",
-          "stem": "Match each compared item with its shorter pronoun.",
-          "topLabel": "COMPARED ITEM",
-          "botLabel": "IN COMPARISON",
+          "stem": "比较级里用名代！把比较对象和 than + 名代 配对。",
+          "topLabel": "比谁的东西",
+          "botLabel": "than + 名代",
           "pairs": [
             [
-              "listener's score",
+              "比你的分数",
               "than yours"
             ],
             [
-              "Kate & I's team",
+              "比我们的队伍",
               "than ours"
             ],
             [
-              "Mom's cooking",
+              "比妈妈做的饭",
               "than hers"
             ],
             [
-              "Dad's car",
+              "比爸爸的车",
               "than his"
             ]
           ],
-          "answer": "listener's score→than yours · Kate & I's team→than ours · Mom's cooking→than hers · Dad's car→than his",
+          "answer": "比你的分数→than yours · 比我们的队伍→than ours · 比妈妈做的饭→than hers · 比爸爸的车→than his",
           "audio": null,
           "memo": "比较对象必须对等：My score is higher than yours（= your score），不能写成 than you"
         },
@@ -819,28 +819,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "同类物品比较补全名物代",
-          "stem": "Match each comparison blank with the right pronoun.",
-          "topLabel": "COMPARISON",
-          "botLabel": "NOMINAL",
+          "stem": "把每个比较填空和对应的名代配对。",
+          "topLabel": "比较填空",
+          "botLabel": "名代",
           "pairs": [
             [
-              "Pen vs ___ (I)",
+              "钢笔 vs ___ (我)",
               "mine"
             ],
             [
-              "Cat vs ___ (Amy)",
+              "小猫 vs ___ (艾米)",
               "hers"
             ],
             [
-              "Car vs ___ (we)",
+              "汽车 vs ___ (我们)",
               "ours"
             ],
             [
-              "Map vs ___ (boys)",
+              "地图 vs ___ (男孩们)",
               "theirs"
             ]
           ],
-          "answer": "Pen vs ___ (I)→mine · Cat vs ___ (Amy)→hers · Car vs ___ (we)→ours · Map vs ___ (boys)→theirs",
+          "answer": "钢笔 vs ___ (我)→mine · 小猫 vs ___ (艾米)→hers · 汽车 vs ___ (我们)→ours · 地图 vs ___ (男孩们)→theirs",
           "audio": null,
           "memo": "物与物比较，空处填名词性物主代词（mine/hers/ours/theirs）代表同类物品"
         },
@@ -849,28 +849,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "one's own（某人自己的）固定搭配",
-          "stem": "Match each owner with the right 'own' phrase.",
-          "topLabel": "OWNER",
-          "botLabel": "OWN PHRASE",
+          "stem": "某人自己的 (形代 + own)：把提示和英语短语配对。",
+          "topLabel": "中文提示",
+          "botLabel": "形代 + own",
           "pairs": [
             [
-              "belongs to me",
+              "我自己的",
               "my own"
             ],
             [
-              "belongs to Amy",
+              "艾米自己的",
               "her own"
             ],
             [
-              "belongs to us",
+              "我们自己的",
               "our own"
             ],
             [
-              "belongs to Leo",
+              "里奥自己的",
               "his own"
             ]
           ],
-          "answer": "belongs to me→my own · belongs to Amy→her own · belongs to us→our own · belongs to Leo→his own",
+          "answer": "我自己的→my own · 艾米自己的→her own · 我们自己的→our own · 里奥自己的→his own",
           "audio": null,
           "memo": "own 前必须用形容词性物主代词：my own / her own / our own / his own"
         },
@@ -879,28 +879,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "Whose 提问与名物代简洁回答",
-          "stem": "Match each 'Whose?' clue with the right short reply.",
-          "topLabel": "WHOSE CLUE",
-          "botLabel": "REPLY",
+          "stem": "回答 Whose 提问！把提示和对应的名代回答配对。",
+          "topLabel": "Whose 提示",
+          "botLabel": "简短回答",
           "pairs": [
             [
-              "Whose? (speaker)",
+              "是谁的？(我)",
               "It's mine."
             ],
             [
-              "Whose? (listener)",
+              "是谁的？(你)",
               "It's yours."
             ],
             [
-              "Whose? (the girls)",
+              "是谁的？(女孩们)",
               "It's theirs."
             ],
             [
-              "Whose? (Tom & I)",
+              "是谁的？(我们)",
               "It's ours."
             ]
           ],
-          "answer": "Whose? (speaker)→It's mine. · Whose? (listener)→It's yours. · Whose? (the girls)→It's theirs. · Whose? (Tom & I)→It's ours.",
+          "answer": "是谁的？(我)→It's mine. · 是谁的？(你)→It's yours. · 是谁的？(女孩们)→It's theirs. · 是谁的？(我们)→It's ours.",
           "audio": null,
           "memo": "回答 Whose 提问时，用 It's + 名词性物主代词（mine/yours/theirs/ours）最简洁地道"
         },
@@ -909,28 +909,28 @@
           "type": "PAIR",
           "tier": "B",
           "skill": "[B] 初一物主代词四大终极压轴",
-          "stem": "Match each exam clue with the exact expression.",
-          "topLabel": "BOSS CLUE",
-          "botLabel": "EXPRESSION",
+          "stem": "终极挑战：形代、名代、缩写与双重所有格混合配对！",
+          "topLabel": "考场提示",
+          "botLabel": "英语表达",
           "pairs": [
             [
-              "cat's food dish",
+              "小猫的饭碗",
               "its bowl"
             ],
             [
-              "so sweet today",
+              "今天真可爱",
               "It's cute."
             ],
             [
-              "a pal of Sue's",
+              "苏的一个朋友",
               "a friend of hers"
             ],
             [
-              "beats the boys'",
+              "超过男孩们的",
               "than theirs"
             ]
           ],
-          "answer": "cat's food dish→its bowl · so sweet today→It's cute. · a pal of Sue's→a friend of hers · beats the boys'→than theirs",
+          "answer": "小猫的饭碗→its bowl · 今天真可爱→It's cute. · 苏的一个朋友→a friend of hers · 超过男孩们的→than theirs",
           "audio": null,
           "memo": "【B 压轴】汇总四大必考：its 表所属、It's=It is、双重所有格 a friend of hers、比较级替换 than theirs"
         }

@@ -15,28 +15,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "四大常见复数变化规则",
-          "stem": "Match each plural rule with the right noun.",
-          "topLabel": "PLURAL RULE",
-          "botLabel": "NOUN",
+          "stem": "把每条复数规则和对应的名词配对。",
+          "topLabel": "复数规则",
+          "botLabel": "名词",
           "pairs": [
             [
-              "+ s (-o)",
+              "直接 + s",
               "photo"
             ],
             [
-              "+ es (-o)",
+              "直接 + es",
               "potato"
             ],
             [
-              "y → ies",
+              "改 y 为 ies",
               "country"
             ],
             [
-              "f / fe → ves",
+              "改 f/fe 为 ves",
               "shelf"
             ]
           ],
-          "answer": "+ s (-o)→photo · + es (-o)→potato · y → ies→country · f / fe → ves→shelf",
+          "answer": "直接 + s→photo · 直接 + es→potato · 改 y 为 ies→country · 改 f/fe 为 ves→shelf",
           "audio": null,
           "memo": "photo 无生命加 s；potato 有生命加 es；country 辅音+y 改 ies；shelf 改 f 为 ves"
         },
@@ -45,28 +45,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "-y 与 -o 结尾复数辨析",
-          "stem": "Match each plural rule with the right noun.",
-          "topLabel": "PLURAL RULE",
-          "botLabel": "NOUN",
+          "stem": "把每条 -y / -o 复数规则和对应的名词配对。",
+          "topLabel": "复数规则",
+          "botLabel": "名词",
           "pairs": [
             [
-              "vowel + y → +s",
+              "元音+y 直接+s",
               "monkey"
             ],
             [
-              "cons. + y → -ies",
+              "辅音+y 改ies",
               "library"
             ],
             [
-              "+ s (music -o)",
+              "o结尾 直接+s",
               "piano"
             ],
             [
-              "+ es (living -o)",
+              "o结尾 加es",
               "hero"
             ]
           ],
-          "answer": "vowel + y → +s→monkey · cons. + y → -ies→library · + s (music -o)→piano · + es (living -o)→hero",
+          "answer": "元音+y 直接+s→monkey · 辅音+y 改ies→library · o结尾 直接+s→piano · o结尾 加es→hero",
           "audio": null,
           "memo": "monkey 元音+y 直接加 s；library 辅音+y 改 ies；piano 加 s；hero（英雄）有生命加 es"
         },
@@ -75,58 +75,58 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "ch/x 结尾与 f 结尾陷阱",
-          "stem": "Match each plural rule with the right noun.",
-          "topLabel": "PLURAL RULE",
-          "botLabel": "NOUN",
+          "stem": "把每条复数规则和对应的名词配对（小心 f 结尾陷阱）。",
+          "topLabel": "复数规则",
+          "botLabel": "名词",
           "pairs": [
             [
-              "+ es (-ch)",
+              "直接 + s",
+              "roof"
+            ],
+            [
+              "直接 + es",
               "watch"
             ],
             [
-              "+ es (-s)",
-              "class"
+              "改 y 为 ies",
+              "candy"
             ],
             [
-              "f → ves",
+              "改 f 为 ves",
               "wolf"
-            ],
-            [
-              "+ s (keep f)",
-              "roof"
             ]
           ],
-          "answer": "+ es (-ch)→watch · + es (-s)→class · f → ves→wolf · + s (keep f)→roof",
+          "answer": "直接 + s→roof · 直接 + es→watch · 改 y 为 ies→candy · 改 f 为 ves→wolf",
           "audio": null,
-          "memo": "watch/class 以 ch/s 结尾加 es；wolf 变 wolves；roof（屋顶）直接加 s 为 roofs"
+          "memo": "roof（屋顶）直接加 s 变 roofs；watch 以 ch 结尾加 es；candy 辅音+y 改 ies；wolf 改 f 为 ves 变 wolves"
         },
         {
           "id": "T01-04",
           "type": "PAIR",
           "tier": "A",
           "skill": "高频名词复数四类变化",
-          "stem": "Match each plural rule with the right noun.",
-          "topLabel": "PLURAL RULE",
-          "botLabel": "NOUN",
+          "stem": "把每条复数规则和对应的名词配对。",
+          "topLabel": "复数规则",
+          "botLabel": "名词",
           "pairs": [
             [
-              "+ s",
+              "直接 + s",
               "radio"
             ],
             [
-              "+ es",
+              "直接 + es",
               "bus"
             ],
             [
-              "y → ies",
+              "改 y 为 ies",
               "story"
             ],
             [
-              "fe → ves",
+              "改 fe 为 ves",
               "wife"
             ]
           ],
-          "answer": "+ s→radio · + es→bus · y → ies→story · fe → ves→wife",
+          "answer": "直接 + s→radio · 直接 + es→bus · 改 y 为 ies→story · 改 fe 为 ves→wife",
           "audio": null,
           "memo": "radio→radios；bus→buses；story→stories；wife→wives"
         },
@@ -135,58 +135,58 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "元音+y、辅音+y 与食果 -o",
-          "stem": "Match each plural rule with the right noun.",
-          "topLabel": "PLURAL RULE",
-          "botLabel": "NOUN",
+          "stem": "把每条 -y / -o 复数规则和对应的名词配对。",
+          "topLabel": "复数规则",
+          "botLabel": "名词",
           "pairs": [
             [
-              "vowel + y → +s",
+              "元音+y 直接+s",
               "holiday"
             ],
             [
-              "cons. + y → -ies",
+              "辅音+y 改ies",
               "factory"
             ],
             [
-              "+ es (-sh)",
-              "dish"
+              "o结尾 直接+s",
+              "zoo"
             ],
             [
-              "+ es (-o food)",
+              "o结尾 加es",
               "mango"
             ]
           ],
-          "answer": "vowel + y → +s→holiday · cons. + y → -ies→factory · + es (-sh)→dish · + es (-o food)→mango",
+          "answer": "元音+y 直接+s→holiday · 辅音+y 改ies→factory · o结尾 直接+s→zoo · o结尾 加es→mango",
           "audio": null,
-          "memo": "holiday→holidays；factory→factories；dish→dishes；mango→mangoes"
+          "memo": "holiday 元音+y 直接加 s；factory 辅音+y 改 ies；zoo 直接加 s；mango（芒果）有生命常加 es"
         },
         {
           "id": "T01-06",
           "type": "PAIR",
           "tier": "B",
           "skill": "[B] 易错 -fe/-o/单复同形综合陷阱",
-          "stem": "Match each tricky plural rule with the right noun.",
-          "topLabel": "BOSS RULE",
-          "botLabel": "NOUN",
+          "stem": "终极挑战：把每条易错复数规则和对应的名词配对。",
+          "topLabel": "易错规则",
+          "botLabel": "名词",
           "pairs": [
             [
-              "+ s (keep fe)",
+              "直接 + s",
               "giraffe"
             ],
             [
-              "+ es (-o)",
+              "直接 + es",
               "tomato"
             ],
             [
-              "f → ves",
+              "改 f 为 ves",
               "thief"
             ],
             [
-              "same sing./pl.",
+              "单复同形",
               "sheep"
             ]
           ],
-          "answer": "+ s (keep fe)→giraffe · + es (-o)→tomato · f → ves→thief · same sing./pl.→sheep",
+          "answer": "直接 + s→giraffe · 直接 + es→tomato · 改 f 为 ves→thief · 单复同形→sheep",
           "audio": null,
           "memo": "【B 压轴】giraffe 直接加 s（giraffes）；tomato→tomatoes；thief→thieves；sheep 单复同形"
         }
@@ -201,28 +201,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "不规则复数四大变形模式",
-          "stem": "Match each irregular pattern with the right noun.",
-          "topLabel": "PATTERN",
-          "botLabel": "SINGULAR",
+          "stem": "把每条不规则变化规律和对应的名词配对。",
+          "topLabel": "变化规律",
+          "botLabel": "单数名词",
           "pairs": [
             [
-              "oo → ee",
+              "oo 变 ee",
               "foot"
             ],
             [
-              "a → e",
+              "a 变 e",
               "policeman"
             ],
             [
-              "+ ren",
+              "词尾 + ren",
               "child"
             ],
             [
-              "no change",
+              "单复同形",
               "fish"
             ]
           ],
-          "answer": "oo → ee→foot · a → e→policeman · + ren→child · no change→fish",
+          "answer": "oo 变 ee→foot · a 变 e→policeman · 词尾 + ren→child · 单复同形→fish",
           "audio": null,
           "memo": "foot→feet；policeman→policemen；child→children；fish 表条数时单复同形"
         },
@@ -231,28 +231,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "按含义速配高频不规则复数",
-          "stem": "Match each clue with the right irregular plural.",
-          "topLabel": "CLUE",
-          "botLabel": "PLURAL",
+          "stem": "把每个中文提示和对应的不规则复数配对。",
+          "topLabel": "中文提示",
+          "botLabel": "不规则复数",
           "pairs": [
             [
-              "for chewing food",
+              "牙齿 (复数)",
               "teeth"
             ],
             [
-              "walk on two...",
+              "双脚 (复数)",
               "feet"
             ],
             [
-              "small rodents",
+              "小老鼠 (复数)",
               "mice"
             ],
             [
-              "young kids",
+              "孩子们",
               "children"
             ]
           ],
-          "answer": "for chewing food→teeth · walk on two...→feet · small rodents→mice · young kids→children",
+          "answer": "牙齿 (复数)→teeth · 双脚 (复数)→feet · 小老鼠 (复数)→mice · 孩子们→children",
           "audio": null,
           "memo": "tooth→teeth；foot→feet；mouse→mice；child→children，四大必背不规则复数"
         },
@@ -261,28 +261,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "单复同形与不规则复数对比",
-          "stem": "Match each rule with the right noun.",
-          "topLabel": "PLURAL RULE",
-          "botLabel": "NOUN",
+          "stem": "把每条复数规则和对应的名词配对。",
+          "topLabel": "复数规则",
+          "botLabel": "名词",
           "pairs": [
             [
-              "same sing./pl.",
+              "单复同形",
               "Chinese"
             ],
             [
-              "oo → ee",
+              "oo 变 ee",
               "goose"
             ],
             [
-              "a → e",
+              "a 变 e",
               "postman"
             ],
             [
-              "f → ves",
+              "改 f 为 ves",
               "leaf"
             ]
           ],
-          "answer": "same sing./pl.→Chinese · oo → ee→goose · a → e→postman · f → ves→leaf",
+          "answer": "单复同形→Chinese · oo 变 ee→goose · a 变 e→postman · 改 f 为 ves→leaf",
           "audio": null,
           "memo": "Chinese 单复同形；goose→geese；postman→postmen；leaf→leaves"
         },
@@ -291,28 +291,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "国籍复数口诀（中日不变英法变）",
-          "stem": "Match each nationality or pair rule with the noun.",
-          "topLabel": "RULE",
-          "botLabel": "NOUN",
+          "stem": "把每条国籍/复数规则和对应的名词配对。",
+          "topLabel": "复数规则",
+          "botLabel": "名词",
           "pairs": [
             [
-              "same sing./pl.",
+              "单复同形",
               "Japanese"
             ],
             [
-              "a → e",
+              "a 变 e",
               "Frenchman"
             ],
             [
-              "+ s (trap!)",
+              "直接 + s (易错)",
               "German"
             ],
             [
-              "always plural",
+              "总用复数",
               "trousers"
             ]
           ],
-          "answer": "same sing./pl.→Japanese · a → e→Frenchman · + s (trap!)→German · always plural→trousers",
+          "answer": "单复同形→Japanese · a 变 e→Frenchman · 直接 + s (易错)→German · 总用复数→trousers",
           "audio": null,
           "memo": "中日不变 Japanese；英法变 Frenchmen；其余 s 加后面 → Germans（绝不是 Germen）；trousers 常用复数"
         },
@@ -321,28 +321,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "成双复数、形复实单与单复同形",
-          "stem": "Match each noun category with the right word.",
-          "topLabel": "CATEGORY",
-          "botLabel": "NOUN",
+          "stem": "把每种名词类别和对应的单词配对。",
+          "topLabel": "名词类别",
+          "botLabel": "名词",
           "pairs": [
             [
-              "pair tool (pl.)",
+              "成双工具(复数)",
               "scissors"
             ],
             [
-              "looks pl. / unc.",
+              "形复意单(不可数)",
               "news"
             ],
             [
-              "same sing./pl.",
+              "单复同形",
               "deer"
             ],
             [
-              "irregular pl.",
+              "不规则复数",
               "women"
             ]
           ],
-          "answer": "pair tool (pl.)→scissors · looks pl. / unc.→news · same sing./pl.→deer · irregular pl.→women",
+          "answer": "成双工具(复数)→scissors · 形复意单(不可数)→news · 单复同形→deer · 不规则复数→women",
           "audio": null,
           "memo": "scissors（剪刀）成双用复数；news 看似复数实为不可数；deer 单复同形；woman→women"
         },
@@ -351,28 +351,28 @@
           "type": "PAIR",
           "tier": "B",
           "skill": "[B] man/woman 作定语前后双复数",
-          "stem": "Match each group meaning with the exact plural form.",
-          "topLabel": "MEANING",
-          "botLabel": "PLURAL FORM",
+          "stem": "把每个中文意思和对应的复合名词复数配对。",
+          "topLabel": "中文意思",
+          "botLabel": "复数形式",
           "pairs": [
             [
-              "2 lady medics",
+              "2位女医生",
               "women doctors"
             ],
             [
-              "2 male tutors",
+              "2位男老师",
               "men teachers"
             ],
             [
-              "2 young scholars",
+              "2位男学生",
               "boy students"
             ],
             [
-              "2 from Berlin",
+              "2位德国人",
               "Germans"
             ]
           ],
-          "answer": "2 lady medics→women doctors · 2 male tutors→men teachers · 2 young scholars→boy students · 2 from Berlin→Germans",
+          "answer": "2位女医生→women doctors · 2位男老师→men teachers · 2位男学生→boy students · 2位德国人→Germans",
           "audio": null,
           "memo": "【B 压轴】man/woman 作定语前后双复数（women doctors / men teachers）；普通名词作定语只变后词（boy students）；German→Germans"
         }
@@ -387,28 +387,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "可数/不可数/成双复数/单复同形",
-          "stem": "Match each grammar type with the right noun.",
-          "topLabel": "NOUN TYPE",
-          "botLabel": "WORD",
+          "stem": "把每种名词属性和对应的单词配对。",
+          "topLabel": "名词属性",
+          "botLabel": "单词",
           "pairs": [
             [
-              "countable (pl.)",
+              "可数复数",
               "pears"
             ],
             [
-              "uncountable",
+              "不可数名词",
               "bread"
             ],
             [
-              "always plural",
+              "总用复数",
               "shorts"
             ],
             [
-              "same sing./pl.",
+              "单复同形",
               "sheep"
             ]
           ],
-          "answer": "countable (pl.)→pears · uncountable→bread · always plural→shorts · same sing./pl.→sheep",
+          "answer": "可数复数→pears · 不可数名词→bread · 总用复数→shorts · 单复同形→sheep",
           "audio": null,
           "memo": "pears 可数复数；bread 不可数；shorts 成双复数；sheep 单复同形"
         },
@@ -417,28 +417,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "高频易错不可数名词 vs 可数名词",
-          "stem": "Match each grammar label with the right noun.",
-          "topLabel": "GRAMMAR TYPE",
-          "botLabel": "NOUN",
+          "stem": "把每种名词属性和对应的单词配对。",
+          "topLabel": "名词属性",
+          "botLabel": "名词",
           "pairs": [
             [
-              "uncountable",
+              "不可数名词",
               "advice"
             ],
             [
-              "countable (sg.)",
+              "可数单数",
               "idea"
             ],
             [
-              "always plural",
+              "总用复数",
               "jeans"
             ],
             [
-              "irregular pl.",
+              "集体复数",
               "people"
             ]
           ],
-          "answer": "uncountable→advice · countable (sg.)→idea · always plural→jeans · irregular pl.→people",
+          "answer": "不可数名词→advice · 可数单数→idea · 总用复数→jeans · 集体复数→people",
           "audio": null,
           "memo": "advice（建议）不可数，不能加 a/s；idea 可数；jeans 成双复数；people 集体复数"
         },
@@ -447,28 +447,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "饮食与餐具可数性分类",
-          "stem": "Match each rule with the right food or item.",
-          "topLabel": "RULE",
-          "botLabel": "ITEM",
+          "stem": "把每条用法特征和对应的物品词配对。",
+          "topLabel": "用法特征",
+          "botLabel": "名词",
           "pairs": [
             [
-              "takes 'an'",
+              "前面用 an",
               "egg"
             ],
             [
-              "uncountable",
+              "不可数名词",
               "milk"
             ],
             [
-              "pair item (pl.)",
+              "成双物品(复数)",
               "chopsticks"
             ],
             [
-              "irregular pl.",
+              "不规则复数",
               "geese"
             ]
           ],
-          "answer": "takes 'an'→egg · uncountable→milk · pair item (pl.)→chopsticks · irregular pl.→geese",
+          "answer": "前面用 an→egg · 不可数名词→milk · 成双物品(复数)→chopsticks · 不规则复数→geese",
           "audio": null,
           "memo": "egg 可数且元音开头用 an；milk 不可数；chopsticks（筷子）成双用复数；goose→geese"
         },
@@ -477,28 +477,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "信息类不可数 vs 可数对比",
-          "stem": "Match each noun type with the right word.",
-          "topLabel": "NOUN TYPE",
-          "botLabel": "WORD",
+          "stem": "把每种名词属性和对应的单词配对。",
+          "topLabel": "名词属性",
+          "botLabel": "单词",
           "pairs": [
             [
-              "uncountable",
+              "不可数名词",
               "information"
             ],
             [
-              "countable (sg.)",
+              "可数单数",
               "message"
             ],
             [
-              "always plural",
+              "总用复数",
               "gloves"
             ],
             [
-              "same sing./pl.",
+              "单复同形",
               "fish"
             ]
           ],
-          "answer": "uncountable→information · countable (sg.)→message · always plural→gloves · same sing./pl.→fish",
+          "answer": "不可数名词→information · 可数单数→message · 总用复数→gloves · 单复同形→fish",
           "audio": null,
           "memo": "information 不可数，message 可数；gloves 成双常用复数；fish 表条数单复同形"
         },
@@ -507,28 +507,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "名词类别与 be 动词单复数一致",
-          "stem": "Match each verb rule with the right subject noun.",
-          "topLabel": "VERB RULE",
-          "botLabel": "SUBJECT",
+          "stem": "把谓语 be 动词规则和对应的主语名词配对。",
+          "topLabel": "be 动词规则",
+          "botLabel": "主语名词",
           "pairs": [
             [
-              "is (uncountable)",
+              "用 is (不可数)",
               "homework"
             ],
             [
-              "are (pair item)",
+              "用 are (成双物)",
               "glasses"
             ],
             [
-              "is (looks pl.)",
+              "用 is (形复意单)",
               "maths"
             ],
             [
-              "are (irr. pl.)",
+              "用 are (复数人)",
               "children"
             ]
           ],
-          "answer": "is (uncountable)→homework · are (pair item)→glasses · is (looks pl.)→maths · are (irr. pl.)→children",
+          "answer": "用 is (不可数)→homework · 用 are (成双物)→glasses · 用 is (形复意单)→maths · 用 are (复数人)→children",
           "audio": null,
           "memo": "homework 不可数用 is；glasses 眼镜复数用 are；maths 学科形复实单用 is；children 复数用 are"
         },
@@ -537,28 +537,28 @@
           "type": "PAIR",
           "tier": "B",
           "skill": "[B] 一词双性：可数与不可数词义巨变",
-          "stem": "Match each meaning with the exact noun phrase.",
-          "topLabel": "MEANING",
-          "botLabel": "EXPRESSION",
+          "stem": "把每个中文意思和对应的一词多义短语配对。",
+          "topLabel": "中文意思",
+          "botLabel": "英语短语",
           "pairs": [
             [
-              "empty space",
+              "几乎没空间",
               "little room"
             ],
             [
-              "window material",
+              "一些玻璃(材料)",
               "some glass"
             ],
             [
-              "for weak eyes",
+              "一副眼镜",
               "a pair of glasses"
             ],
             [
-              "meat for soup",
+              "一些鸡肉",
               "some chicken"
             ]
           ],
-          "answer": "empty space→little room · window material→some glass · for weak eyes→a pair of glasses · meat for soup→some chicken",
+          "answer": "几乎没空间→little room · 一些玻璃(材料)→some glass · 一副眼镜→a pair of glasses · 一些鸡肉→some chicken",
           "audio": null,
           "memo": "【B 压轴】room 作「空间」不可数；glass 作「玻璃」不可数，glasses 为「眼镜」；chicken 作「鸡肉」不可数"
         }
@@ -573,9 +573,9 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "食物与饮品常用量词搭配",
-          "stem": "Match each quantifier bottle with the right noun.",
-          "topLabel": "QUANTIFIER",
-          "botLabel": "NOUN",
+          "stem": "把每个量词短语和对应的食物名词配对。",
+          "topLabel": "量词短语",
+          "botLabel": "名词",
           "pairs": [
             [
               "a loaf of",
@@ -603,9 +603,9 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "抽象/肉类/衣物专属量词",
-          "stem": "Match each quantifier bottle with the right noun.",
-          "topLabel": "QUANTIFIER",
-          "botLabel": "NOUN",
+          "stem": "把每个量词短语和对应的名词配对。",
+          "topLabel": "量词短语",
+          "botLabel": "名词",
           "pairs": [
             [
               "a piece of",
@@ -633,9 +633,9 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "日常高频量词固定搭配",
-          "stem": "Match each quantifier bottle with the right noun.",
-          "topLabel": "QUANTIFIER",
-          "botLabel": "NOUN",
+          "stem": "把每个量词短语和对应的名词配对。",
+          "topLabel": "量词短语",
+          "botLabel": "名词",
           "pairs": [
             [
               "a bottle of",
@@ -663,9 +663,9 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "复数量词变形与不可数名词搭配",
-          "stem": "Match each plural quantifier with the right noun.",
-          "topLabel": "PLURAL QUANT.",
-          "botLabel": "NOUN",
+          "stem": "把每个复数量词短语和对应的名词配对。",
+          "topLabel": "复数量词",
+          "botLabel": "名词",
           "pairs": [
             [
               "two loaves of",
@@ -693,9 +693,9 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "复数量词搭配进阶（肉/汤/靴/茶）",
-          "stem": "Match each plural quantifier with the right noun.",
-          "topLabel": "PLURAL QUANT.",
-          "botLabel": "NOUN",
+          "stem": "把每个复数量词短语和对应的名词配对。",
+          "topLabel": "复数量词",
+          "botLabel": "名词",
           "pairs": [
             [
               "two pairs of",
@@ -723,9 +723,9 @@
           "type": "PAIR",
           "tier": "B",
           "skill": "[B] 量词短语作主语看量词单复数",
-          "stem": "Match each quantifier subject with the right verb.",
-          "topLabel": "SUBJECT",
-          "botLabel": "PREDICATE",
+          "stem": "根据量词单复数，给每个主语配对正确的谓语。",
+          "topLabel": "量词主语",
+          "botLabel": "谓语部分",
           "pairs": [
             [
               "A piece of news",
@@ -759,28 +759,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "how many vs how much 四类提问",
-          "stem": "Match each question frame with the right ending.",
-          "topLabel": "QUESTION",
-          "botLabel": "ENDING",
+          "stem": "把每个疑问开头和对应的后面部分配对。",
+          "topLabel": "疑问开头",
+          "botLabel": "后续部分",
           "pairs": [
             [
-              "How many (reg.)",
+              "How many (规则复数)",
               "strawberries"
             ],
             [
-              "How much (unc.)",
+              "How much (不可数)",
               "sugar"
             ],
             [
-              "How much (price)",
+              "How much (问价格)",
               "is this coat?"
             ],
             [
-              "How many (irr.)",
+              "How many (不规则)",
               "children"
             ]
           ],
-          "answer": "How many (reg.)→strawberries · How much (unc.)→sugar · How much (price)→is this coat? · How many (irr.)→children",
+          "answer": "How many (规则复数)→strawberries · How much (不可数)→sugar · How much (问价格)→is this coat? · How many (不规则)→children",
           "audio": null,
           "memo": "how many 接可数复数（strawberries / children）；how much 接不可数名词（sugar）或问价格"
         },
@@ -789,28 +789,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "a few / few / a little / little 四兄弟",
-          "stem": "Match each meaning with the right quantifier phrase.",
-          "topLabel": "MEANING",
-          "botLabel": "PHRASE",
+          "stem": "把每个中文意思和对应的限定词短语配对。",
+          "topLabel": "中文意思",
+          "botLabel": "英语短语",
           "pairs": [
             [
-              "some (countable)",
+              "一些(可数)",
               "a few friends"
             ],
             [
-              "almost none (c.)",
+              "几乎没有(可数)",
               "few mistakes"
             ],
             [
-              "some (unc.)",
+              "一点(不可数)",
               "a little time"
             ],
             [
-              "almost none (unc.)",
+              "几乎没有(不可数)",
               "little money"
             ]
           ],
-          "answer": "some (countable)→a few friends · almost none (c.)→few mistakes · some (unc.)→a little time · almost none (unc.)→little money",
+          "answer": "一些(可数)→a few friends · 几乎没有(可数)→few mistakes · 一点(不可数)→a little time · 几乎没有(不可数)→little money",
           "audio": null,
           "memo": "有 a 表肯定「有一点」，无 a 表否定「几乎没有」；few 修饰可数复数，little 修饰不可数名词"
         },
@@ -819,28 +819,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "肯定与否定数量短语速配",
-          "stem": "Match each polarity & type with the right phrase.",
-          "topLabel": "POLARITY / TYPE",
-          "botLabel": "PHRASE",
+          "stem": "把肯定/否定提示和对应的数量短语配对。",
+          "topLabel": "句意与可数性",
+          "botLabel": "英语短语",
           "pairs": [
             [
-              "(+) some count.",
+              "有几个(可数肯定)",
               "a few eggs"
             ],
             [
-              "(-) almost 0 (c.)",
+              "没几个(可数否定)",
               "few students"
             ],
             [
-              "(+) some uncount.",
+              "有一点(不可数肯定)",
               "a little milk"
             ],
             [
-              "(-) almost 0 (u.)",
+              "没多少(不可数否定)",
               "little water"
             ]
           ],
-          "answer": "(+) some count.→a few eggs · (-) almost 0 (c.)→few students · (+) some uncount.→a little milk · (-) almost 0 (u.)→little water",
+          "answer": "有几个(可数肯定)→a few eggs · 没几个(可数否定)→few students · 有一点(不可数肯定)→a little milk · 没多少(不可数否定)→little water",
           "audio": null,
           "memo": "a few + 可数复数（一些）；few + 可数复数（几乎没有）；a little + 不可数（一点）；little + 不可数（几乎没有）"
         },
@@ -849,28 +849,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "some / any / many / much 句式配对",
-          "stem": "Match each sentence context with the right phrase.",
-          "topLabel": "CONTEXT",
-          "botLabel": "PHRASE",
+          "stem": "把句式提示和对应的数量短语配对。",
+          "topLabel": "句式提示",
+          "botLabel": "英语短语",
           "pairs": [
             [
-              "affirmative (+)",
+              "肯定句",
               "some juice"
             ],
             [
-              "question (?)",
+              "疑问句",
               "any ideas?"
             ],
             [
-              "neg. countable",
+              "否定·可数",
               "not many books"
             ],
             [
-              "neg. uncountable",
+              "否定·不可数",
               "not much rice"
             ]
           ],
-          "answer": "affirmative (+)→some juice · question (?)→any ideas? · neg. countable→not many books · neg. uncountable→not much rice",
+          "answer": "肯定句→some juice · 疑问句→any ideas? · 否定·可数→not many books · 否定·不可数→not much rice",
           "audio": null,
           "memo": "肯定句多用 some；疑问句用 any；many 修饰可数复数，much 修饰不可数名词"
         },
@@ -879,28 +879,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "数量提问与少量表达情景配对",
-          "stem": "Match each context clue with the right quantifier.",
-          "topLabel": "CONTEXT CLUE",
-          "botLabel": "QUANTIFIER",
+          "stem": "把每个语境提示和对应的数量词配对。",
+          "topLabel": "语境提示",
+          "botLabel": "数量词",
           "pairs": [
             [
-              "ask exact count",
+              "问可数数量",
               "How many"
             ],
             [
-              "ask item price",
+              "问物品价格",
               "How much"
             ],
             [
-              "(+) a bit of tea",
+              "有一点茶(肯定)",
               "a little"
             ],
             [
-              "(+) 2 or 3 pens",
+              "有两三支笔(肯定)",
               "a few"
             ]
           ],
-          "answer": "ask exact count→How many · ask item price→How much · (+) a bit of tea→a little · (+) 2 or 3 pens→a few",
+          "answer": "问可数数量→How many · 问物品价格→How much · 有一点茶(肯定)→a little · 有两三支笔(肯定)→a few",
           "audio": null,
           "memo": "问数量用 How many，问价格用 How much；一点茶（不可数）用 a little，几支笔（可数）用 a few"
         },
@@ -909,28 +909,28 @@
           "type": "PAIR",
           "tier": "B",
           "skill": "[B] 初一名词复数与不可数终极压轴",
-          "stem": "Match each exam trap rule with the right noun.",
-          "topLabel": "EXAM TRAP",
-          "botLabel": "NOUN",
+          "stem": "终极陷阱：把每条考场易错点与对应的名词配对。",
+          "topLabel": "考场陷阱",
+          "botLabel": "名词",
           "pairs": [
             [
-              "both words → pl.",
+              "前后两词都变复数",
               "men drivers"
             ],
             [
-              "unc. (never -s)",
+              "不可数(绝不+s)",
               "furniture"
             ],
             [
-              "looks pl. → sg.",
+              "形复意单(学科)",
               "physics"
             ],
             [
-              "same sing. & pl.",
+              "单复同形",
               "deer"
             ]
           ],
-          "answer": "both words → pl.→men drivers · unc. (never -s)→furniture · looks pl. → sg.→physics · same sing. & pl.→deer",
+          "answer": "前后两词都变复数→men drivers · 不可数(绝不+s)→furniture · 形复意单(学科)→physics · 单复同形→deer",
           "audio": null,
           "memo": "【B 压轴】man 作定语双变复数 men drivers；furniture 不可数绝不加 s；physics 学科作单数；deer 单复同形"
         }

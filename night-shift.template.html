@@ -795,9 +795,10 @@
     align-items:center;justify-content:center;padding:2px 2px;pointer-events:none;text-align:center;}
   .b-rx-tiny{font-size:8px;font-weight:900;letter-spacing:.06em;color:#9b3d33;line-height:1;margin-bottom:2px;}
   .bottle-slot.teal .b-rx-tiny{color:#16766c;}
-  .b-word{font-size:15px;font-weight:900;color:#14262b;line-height:1.1;word-break:break-word;max-width:100%;}
-  .b-word.long{font-size:12px;line-height:1.08;}
-  .b-word.xlong{font-size:10px;line-height:1.05;}
+  .b-word{font-size:15px;font-weight:900;color:#14262b;line-height:1.12;word-break:break-word;max-width:100%;}
+  .b-word.mid{font-size:13px;line-height:1.14;}
+  .b-word.long{font-size:11.5px;line-height:1.14;}
+  .b-word.xlong{font-size:10px;line-height:1.12;}
   .bottle-slot.xlong .b-rx-tiny{font-size:7px;margin-bottom:1px;}
   .bottle-slot.selected{transform:translateY(-9px) rotate(-3deg) scale(1.06);filter:drop-shadow(0 0 12px rgba(255,209,92,.95));}
   .bottle-slot.selected .label-rect{fill:#fff7d6 !important;stroke:#f0ab24 !important;stroke-width:2.6 !important;}
@@ -3329,27 +3330,31 @@ function renderPairStation(q, bodyId, stemId, isBlocked, onJudge){
       const isM = st.matched.has(it.id);
       const isS = st.selSide === side && st.selId === it.id;
       const code = isTeal ? `DOSE-${String.fromCharCode(65+idx)}` : `RX-0${idx+1}`;
-      const isXLong = it.text.length >= 13;
-      const isLong = !isXLong && it.text.length >= 8;
+      const cjkCnt = (it.text.match(/[\u4e00-\u9fff\uff00-\uffef]/g) || []).length;
+      const visLen = (it.text.length - cjkCnt) + cjkCnt * 1.85;
+      const isXLong = visLen >= 13.5;
+      const isLong = !isXLong && visLen >= 8.5;
+      const isMid = !isXLong && !isLong && cjkCnt > 0 && visLen >= 5.2;
+      const sizeCls = isXLong ? ' xlong' : (isLong ? ' long' : (isMid ? ' mid' : ''));
       const cls = `bottle-slot ${isTeal?'teal':'amber'}${isXLong?' xlong':''}${isS?' selected':''}${isM?' matched':''}`;
       return `<button class="${cls}" data-ps="${side}" data-pid="${it.id}" ${isM?'disabled':''}>
         ${buildBottleSVG(isTeal)}
-        <div class="bottle-lbl-ov"><span class="b-rx-tiny">${code}</span><span class="b-word${isXLong?' xlong':(isLong?' long':'')}">${it.text}</span></div>
+        <div class="bottle-lbl-ov"><span class="b-rx-tiny">${code}</span><span class="b-word${sizeCls}">${it.text}</span></div>
         <span class="m-chk">✓</span>
       </button>`;
     };
     body.innerHTML = `<div class="pair-wrap">
       <div class="pair-tier">
-        <div class="pair-lbl">TOP SHELF · ${q.topLabel || 'WORD A'}</div>
+        <div class="pair-lbl">上层药架 · ${q.topLabel || '词条 A'}</div>
         <div class="pair-row">${topItems.map((it,i)=>mk(it,'T',i)).join('')}</div>
         <div class="pair-plank"></div>
       </div>
       <div class="pair-tier">
-        <div class="pair-lbl green">BOTTOM SHELF · ${q.botLabel || 'MATCH'}</div>
+        <div class="pair-lbl green">下层药架 · ${q.botLabel || '配对项'}</div>
         <div class="pair-row">${botItems.map((it,i)=>mk(it,'B',i)).join('')}</div>
         <div class="pair-plank"></div>
       </div>
-      <div class="pair-foot"><span data-pmsg>${st.matched.size} / ${pairs.length} bottles paired</span><span>2 slips max</span></div>
+      <div class="pair-foot"><span data-pmsg>已配对 ${st.matched.size} / ${pairs.length} 组</span><span>最多错 2 次</span></div>
     </div>`;
   }
   paint();
@@ -3383,7 +3388,7 @@ function renderPairStation(q, bodyId, stemId, isBlocked, onJudge){
       if(b1) b1.classList.add('wrong');
       if(b2) b2.classList.add('wrong');
       const msg = body.querySelector('[data-pmsg]');
-      if(msg) msg.textContent = st.misses >= 2 ? '✕ Too many slips!' : '✕ Not a match — 1 try left!';
+      if(msg) msg.textContent = st.misses >= 2 ? '✕ 失误过多！' : '✕ 配对不对，还剩 1 次机会！';
       setTimeout(()=>{
         if(st.misses >= 2){
           st.busy = false;

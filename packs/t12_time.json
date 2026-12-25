@@ -15,9 +15,9 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "整点 o'clock 与半点 half past",
-          "stem": "Match each digital clock with the right English time.",
-          "topLabel": "CLOCK",
-          "botLabel": "ENGLISH",
+          "stem": "把每个电子钟和对应的整点/半点读法配对。",
+          "topLabel": "电子钟",
+          "botLabel": "英语读法",
           "pairs": [
             [
               "7:00",
@@ -45,9 +45,9 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "顺读 past（30 分以内）基础",
-          "stem": "Match each digital clock with the right 'past' time.",
-          "topLabel": "CLOCK",
-          "botLabel": "ENGLISH",
+          "stem": "把每个电子钟和对应的 past 读法配对。",
+          "topLabel": "电子钟",
+          "botLabel": "英语读法",
           "pairs": [
             [
               "2:05",
@@ -75,9 +75,9 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "一刻钟（:15）quarter past 专练",
-          "stem": "Match each :15 clock with the right English time.",
-          "topLabel": "CLOCK",
-          "botLabel": "ENGLISH",
+          "stem": "把每个 :15 电子钟和对应的 quarter past 读法配对。",
+          "topLabel": "电子钟",
+          "botLabel": "英语读法",
           "pairs": [
             [
               "1:15",
@@ -105,9 +105,9 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "整点/半点/一刻/顺读综合",
-          "stem": "Match each digital clock with the right English time.",
-          "topLabel": "CLOCK",
-          "botLabel": "ENGLISH",
+          "stem": "把每个电子钟和对应的英语读法配对。",
+          "topLabel": "电子钟",
+          "botLabel": "英语读法",
           "pairs": [
             [
               "3:00",
@@ -135,9 +135,9 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "顺读 past 易混时刻",
-          "stem": "Match each digital clock with the right English time.",
-          "topLabel": "CLOCK",
-          "botLabel": "ENGLISH",
+          "stem": "把每个电子钟和对应的 past 读法配对。",
+          "topLabel": "电子钟",
+          "botLabel": "英语读法",
           "pairs": [
             [
               "8:05",
@@ -165,9 +165,9 @@
           "type": "PAIR",
           "tier": "B",
           "skill": "[B] 正午 noon / 午夜 midnight 与 12 点顺读",
-          "stem": "Match each 12-hour clock with the right English time.",
-          "topLabel": "CLOCK",
-          "botLabel": "ENGLISH",
+          "stem": "注意中午 12 点和午夜 12 点！配对正确的英语读法。",
+          "topLabel": "电子钟",
+          "botLabel": "英语读法",
           "pairs": [
             [
               "12:00 p.m.",
@@ -201,9 +201,9 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "逆读 to 入门（50/55 分，小时 +1）",
-          "stem": "Match each clock with the right 'to' expression.",
-          "topLabel": "CLOCK",
-          "botLabel": "ENGLISH",
+          "stem": "把每个超过半点的时间和对应的 to 读法配对。",
+          "topLabel": "电子钟",
+          "botLabel": "英语读法",
           "pairs": [
             [
               "6:50",
@@ -231,9 +231,9 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "差一刻（:45）a quarter to 专练",
-          "stem": "Match each :45 clock with the right 'to' time.",
-          "topLabel": "CLOCK",
-          "botLabel": "ENGLISH",
+          "stem": "把每个 :45 时间和对应的 quarter to (下一小时) 配对。",
+          "topLabel": "电子钟",
+          "botLabel": "英语读法",
           "pairs": [
             [
               "1:45",
@@ -261,9 +261,9 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "差 20 分与差 25 分逆读计算",
-          "stem": "Match each clock with the right 'to' calculation.",
-          "topLabel": "CLOCK",
-          "botLabel": "ENGLISH",
+          "stem": "算清“差几分到几点”，配对正确的 to 读法。",
+          "topLabel": "电子钟",
+          "botLabel": "英语读法",
           "pairs": [
             [
               "4:40",
@@ -291,9 +291,9 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "35–55 分综合逆读训练",
-          "stem": "Match each clock with the right 'to' time.",
-          "topLabel": "CLOCK",
-          "botLabel": "ENGLISH",
+          "stem": "把每个电子钟和对应的 to 读法配对。",
+          "topLabel": "电子钟",
+          "botLabel": "英语读法",
           "pairs": [
             [
               "1:35",
@@ -321,9 +321,9 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "同为 :45 的小时进位速算",
-          "stem": "Match each :45 clock with the next-hour time.",
-          "topLabel": "CLOCK",
-          "botLabel": "ENGLISH",
+          "stem": "把每个 :45 时间和对应的英语读法配对。",
+          "topLabel": "电子钟",
+          "botLabel": "英语读法",
           "pairs": [
             [
               "4:45",
@@ -351,9 +351,9 @@
           "type": "PAIR",
           "tier": "B",
           "skill": "[B] 12 点跨点陷阱（12:35~12:55 → to one!）",
-          "stem": "Match each 12:xx clock with the cross-noon 'to one' time.",
-          "topLabel": "12:XX CLOCK",
-          "botLabel": "TO ONE",
+          "stem": "12 点过半要说“差几分到 1 点”！配对正确的英语读法。",
+          "topLabel": "12:xx 时间",
+          "botLabel": "to one 读法",
           "pairs": [
             [
               "12:35",
@@ -387,9 +387,9 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "5 点档顺读与逆读极限区分",
-          "stem": "Match each 5:xx clock carefully (past vs to).",
-          "topLabel": "CLOCK",
-          "botLabel": "ENGLISH",
+          "stem": "小心 5 点多（past 还是 to）！配对正确的英语读法。",
+          "topLabel": "电子钟",
+          "botLabel": "英语读法",
           "pairs": [
             [
               "5:15",
@@ -417,9 +417,9 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "8 点档对称分钟陷阱",
-          "stem": "Match each 8:xx clock carefully (past vs to).",
-          "topLabel": "CLOCK",
-          "botLabel": "ENGLISH",
+          "stem": "小心 8 点多（past 还是 to）！配对正确的英语读法。",
+          "topLabel": "电子钟",
+          "botLabel": "英语读法",
           "pairs": [
             [
               "8:05",
@@ -447,9 +447,9 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "11 点与 12 点跨点大混战",
-          "stem": "Match each 11:xx / 12:xx clock with its English time.",
-          "topLabel": "CLOCK",
-          "botLabel": "ENGLISH",
+          "stem": "小心 11 点和 12 点跨点！配对正确的英语读法。",
+          "topLabel": "电子钟",
+          "botLabel": "英语读法",
           "pairs": [
             [
               "11:10",
@@ -477,9 +477,9 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "反向解码：英文时刻 → 数字时钟",
-          "stem": "Match each English time back to its digital clock.",
-          "topLabel": "ENGLISH",
-          "botLabel": "CLOCK",
+          "stem": "反过来考：把英语读法配回正确的电子钟时间。",
+          "topLabel": "英语读法",
+          "botLabel": "电子钟",
           "pairs": [
             [
               "half past six",
@@ -507,9 +507,9 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "反向解码 2：跨点与整点还原",
-          "stem": "Match each English time back to its digital clock.",
-          "topLabel": "ENGLISH",
-          "botLabel": "CLOCK",
+          "stem": "反过来考：把英语读法配回正确的电子钟时间。",
+          "topLabel": "英语读法",
+          "botLabel": "电子钟",
           "pairs": [
             [
               "a quarter to one",
@@ -537,9 +537,9 @@
           "type": "PAIR",
           "tier": "B",
           "skill": "[B] 6/7 点一刻钟四连混淆压轴",
-          "stem": "Match each tricky :15 / :45 clock with the exact phrase.",
-          "topLabel": "CLOCK",
-          "botLabel": "ENGLISH",
+          "stem": "小心 :15 和 :45 混淆！配对正确的英语读法。",
+          "topLabel": "电子钟",
+          "botLabel": "英语读法",
           "pairs": [
             [
               "6:15",
@@ -573,28 +573,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "时间介词 at / in / on 四大基础",
-          "stem": "Match each preposition rule with the right time phrase.",
-          "topLabel": "PREP. RULE",
-          "botLabel": "TIME PHRASE",
+          "stem": "把每条时间介词规则和对应的时间短语配对。",
+          "topLabel": "介词规则",
+          "botLabel": "时间短语",
           "pairs": [
             [
-              "at (clock)",
+              "at (具体几点)",
               "7:30 a.m."
             ],
             [
-              "in (part of day)",
+              "in (早/午/晚)",
               "the evening"
             ],
             [
-              "on (weekday)",
+              "on (星期几)",
               "Wednesday"
             ],
             [
-              "in (month)",
+              "in (月份)",
               "July"
             ]
           ],
-          "answer": "at (clock)→7:30 a.m. · in (part of day)→the evening · on (weekday)→Wednesday · in (month)→July",
+          "answer": "at (具体几点)→7:30 a.m. · in (早/午/晚)→the evening · on (星期几)→Wednesday · in (月份)→July",
           "audio": null,
           "memo": "具体时刻用 at；早中晚/月份用 in；具体星期用 on"
         },
@@ -603,9 +603,9 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "具体某天上午（on）与 this 零介词",
-          "stem": "Match each preposition with the right time expression.",
-          "topLabel": "PREPOSITION",
-          "botLabel": "TIME",
+          "stem": "把每个时间介词和对应的时间短语配对。",
+          "topLabel": "时间介词",
+          "botLabel": "时间短语",
           "pairs": [
             [
               "at",
@@ -620,11 +620,11 @@
               "Monday morning"
             ],
             [
-              "Ø (no prep.)",
+              "不加介词",
               "this Sunday"
             ]
           ],
-          "answer": "at→half past six · in→the afternoon · on→Monday morning · Ø (no prep.)→this Sunday",
+          "answer": "at→half past six · in→the afternoon · on→Monday morning · 不加介词→this Sunday",
           "audio": null,
           "memo": "具体某天的早中晚改用 on（on Monday morning）；this/next/last/every 前不加介词"
         },
@@ -633,28 +633,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "in the morning vs on a cold morning",
-          "stem": "Match each preposition rule with the right time phrase.",
-          "topLabel": "RULE",
-          "botLabel": "TIME PHRASE",
+          "stem": "把每条时间介词规则和对应的时间短语配对。",
+          "topLabel": "介词规则",
+          "botLabel": "时间短语",
           "pairs": [
             [
-              "in (general)",
+              "in (泛指早午晚)",
               "the morning"
             ],
             [
-              "on (specific)",
+              "on (具体某天早)",
               "a cold morning"
             ],
             [
-              "at (fixed point)",
+              "at (固定时间点)",
               "noon"
             ],
             [
-              "Ø (no prep.)",
+              "不加介词",
               "every Friday"
             ]
           ],
-          "answer": "in (general)→the morning · on (specific)→a cold morning · at (fixed point)→noon · Ø (no prep.)→every Friday",
+          "answer": "in (泛指早午晚)→the morning · on (具体某天早)→a cold morning · at (固定时间点)→noon · 不加介词→every Friday",
           "audio": null,
           "memo": "泛指上午用 in the morning；有形容词修饰特指某天上午用 on a cold morning；正午 at noon；every 前零介词"
         },
@@ -663,9 +663,9 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "夜晚/年份/日期/tomorrow 介词辨析",
-          "stem": "Match each preposition with the right time expression.",
-          "topLabel": "PREPOSITION",
-          "botLabel": "TIME",
+          "stem": "把每个时间介词和对应的时间短语配对。",
+          "topLabel": "时间介词",
+          "botLabel": "时间短语",
           "pairs": [
             [
               "at",
@@ -680,11 +680,11 @@
               "May 1st"
             ],
             [
-              "Ø (no prep.)",
+              "不加介词",
               "tomorrow night"
             ]
           ],
-          "answer": "at→night · in→2026 · on→May 1st · Ø (no prep.)→tomorrow night",
+          "answer": "at→night · in→2026 · on→May 1st · 不加介词→tomorrow night",
           "audio": null,
           "memo": "at night 固定搭配；年份用 in；具体日期用 on；tomorrow 前不加介词"
         },
@@ -693,28 +693,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "时刻、日期、季节与用餐时间介词",
-          "stem": "Match each preposition category with the right phrase.",
-          "topLabel": "CATEGORY",
-          "botLabel": "PHRASE",
+          "stem": "把每条时间介词规则和对应的时间短语配对。",
+          "topLabel": "介词规则",
+          "botLabel": "时间短语",
           "pairs": [
             [
-              "at (clock)",
+              "at (具体几点)",
               "a quarter to ten"
             ],
             [
-              "on (date)",
+              "on (具体日期)",
               "October 10th"
             ],
             [
-              "in (season)",
+              "in (季节)",
               "winter"
             ],
             [
-              "at (meal)",
+              "at (三餐时刻)",
               "lunchtime"
             ]
           ],
-          "answer": "at (clock)→a quarter to ten · on (date)→October 10th · in (season)→winter · at (meal)→lunchtime",
+          "answer": "at (具体几点)→a quarter to ten · on (具体日期)→October 10th · in (季节)→winter · at (三餐时刻)→lunchtime",
           "audio": null,
           "memo": "时刻与 lunchtime 用 at；具体日期用 on；季节用 in"
         },
@@ -723,9 +723,9 @@
           "type": "PAIR",
           "tier": "B",
           "skill": "[B] 时间介词四大压轴（on/at/in/零）",
-          "stem": "Match each blank time phrase with the right preposition.",
-          "topLabel": "TIME BLANK",
-          "botLabel": "PREPOSITION",
+          "stem": "把每个时间填空和正确的介词配对（小心 this/next 不加介词）。",
+          "topLabel": "时间填空",
+          "botLabel": "时间介词",
           "pairs": [
             [
               "___ Sunday night",
@@ -741,10 +741,10 @@
             ],
             [
               "___ next Tuesday",
-              "Ø (no prep.)"
+              "不加介词"
             ]
           ],
-          "answer": "___ Sunday night→on · ___ midnight→at · ___ ten minutes→in · ___ next Tuesday→Ø (no prep.)",
+          "answer": "___ Sunday night→on · ___ midnight→at · ___ ten minutes→in · ___ next Tuesday→不加介词",
           "audio": null,
           "memo": "【B 压轴】具体某晚 on Sunday night；午夜 at midnight；in+时间段表「……之后」；next 前不加介词"
         }
@@ -759,9 +759,9 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "a.m. / p.m. 与昼夜时段对应",
-          "stem": "Match each a.m./p.m. clock with the right time of day.",
-          "topLabel": "CLOCK",
-          "botLabel": "TIME OF DAY",
+          "stem": "把每个上午/下午时间和对应的时段短语配对。",
+          "topLabel": "时间",
+          "botLabel": "时段短语",
           "pairs": [
             [
               "7:00 a.m.",
@@ -789,9 +789,9 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "日常作息与 a.m./p.m. 时刻匹配",
-          "stem": "Match each daily activity with the right a.m./p.m. clock.",
-          "topLabel": "ACTIVITY",
-          "botLabel": "CLOCK",
+          "stem": "把每个日常作息和对应的合理时间配对。",
+          "topLabel": "日常作息",
+          "botLabel": "时间",
           "pairs": [
             [
               "eat breakfast",
@@ -819,9 +819,9 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "24 小时制换算为 past / to 英文时刻",
-          "stem": "Convert each 24-hour clock into past/to English time.",
-          "topLabel": "24H CLOCK",
-          "botLabel": "ENGLISH",
+          "stem": "把 24 小时制时间换算成 past / to 英语读法。",
+          "topLabel": "24小时制",
+          "botLabel": "英语读法",
           "pairs": [
             [
               "13:30",
@@ -849,9 +849,9 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "24 小时制换算进阶（14/16/20/22 时）",
-          "stem": "Convert each 24-hour clock into past/to English time.",
-          "topLabel": "24H CLOCK",
-          "botLabel": "ENGLISH",
+          "stem": "把 24 小时制时间换算成 past / to 英语读法。",
+          "topLabel": "24小时制",
+          "botLabel": "英语读法",
           "pairs": [
             [
               "14:30",
@@ -879,9 +879,9 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "时间加减运算 → 逆读 to 表达",
-          "stem": "Calculate each new time and match its English phrase.",
-          "topLabel": "TIME MATH",
-          "botLabel": "RESULT",
+          "stem": "先算出新时间，再配对正确的英语读法！",
+          "topLabel": "时间计算",
+          "botLabel": "英语读法",
           "pairs": [
             [
               "8:00 + 45 mins",
@@ -909,9 +909,9 @@
           "type": "PAIR",
           "tier": "B",
           "skill": "[B] 24 小时制跨午夜/正午终极压轴",
-          "stem": "Match each tricky 24-hour clock with its English time.",
-          "topLabel": "24H BOSS",
-          "botLabel": "ENGLISH",
+          "stem": "终极挑战：把 24 小时制易错时间配对成英语读法。",
+          "topLabel": "24小时制挑战",
+          "botLabel": "英语读法",
           "pairs": [
             [
               "23:45",

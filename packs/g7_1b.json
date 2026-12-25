@@ -13,14 +13,26 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "人称代词宾格指代",
-          "stem": "Match each person/thing with the right object pronoun.",
-          "topLabel": "WHO / WHAT",
-          "botLabel": "OBJECT",
+          "stem": "把每个人或物和对应的宾格代词配对。",
+          "topLabel": "人或物",
+          "botLabel": "宾格",
           "pairs": [
-            ["Mr. Li", "him"],
-            ["my aunt", "her"],
-            ["Tom & I", "us"],
-            ["the books", "them"]
+            [
+              "Mr. Li",
+              "him"
+            ],
+            [
+              "my aunt",
+              "her"
+            ],
+            [
+              "Tom & I",
+              "us"
+            ],
+            [
+              "the books",
+              "them"
+            ]
           ],
           "answer": "Mr. Li→him · my aunt→her · Tom & I→us · the books→them",
           "audio": null,
@@ -33,9 +45,22 @@
           "skill": "介词 between 后用宾格",
           "topic": "Object Pronoun",
           "stem": "Find the 1 wrong word on the chart, then fix it.",
-          "words": ["Keep", "this", "secret", "just", "between", "you", "and", "I."],
+          "words": [
+            "Keep",
+            "this",
+            "secret",
+            "just",
+            "between",
+            "you",
+            "and",
+            "I."
+          ],
           "wrongIdx": 7,
-          "choices": ["me.", "my.", "mine."],
+          "choices": [
+            "me.",
+            "my.",
+            "mine."
+          ],
           "answer": "me.",
           "audio": null,
           "memo": "between 是介词，介词后面的并列代词必须用宾格 me"
@@ -47,9 +72,21 @@
           "skill": "teach sb. sth. 动词后用宾格",
           "topic": "Object Pronoun",
           "stem": "Find the 1 wrong word on the chart, then fix it.",
-          "words": ["Miss", "Li", "teaches", "our", "English", "every", "Monday."],
+          "words": [
+            "Miss",
+            "Li",
+            "teaches",
+            "our",
+            "English",
+            "every",
+            "Monday."
+          ],
           "wrongIdx": 3,
-          "choices": ["us", "we", "ours"],
+          "choices": [
+            "us",
+            "we",
+            "ours"
+          ],
           "answer": "us",
           "audio": null,
           "memo": "teach sb. sth. 动词后接人称代词宾格 us，不能用形容词性物主代词 our"
@@ -102,16 +139,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "名词性物主代词替换",
-          "stem": "Match each phrase with the right stand-alone pronoun.",
-          "topLabel": "OWNER",
-          "botLabel": "STAND ALONE",
+          "stem": "把每个所属提示和对应的名代配对。",
+          "topLabel": "所属提示",
+          "botLabel": "名代",
           "pairs": [
-            ["Tom's pen", "his"],
-            ["Amy's bag", "hers"],
-            ["we own it", "ours"],
-            ["the boys' bike", "theirs"]
+            [
+              "汤姆的钢笔",
+              "his"
+            ],
+            [
+              "艾米的书包",
+              "hers"
+            ],
+            [
+              "我们的东西",
+              "ours"
+            ],
+            [
+              "男孩们的单车",
+              "theirs"
+            ]
           ],
-          "answer": "Tom's→his · Amy's→hers · we own→ours · boys'→theirs",
+          "answer": "汤姆的钢笔→his · 艾米的书包→hers · 我们的东西→ours · 男孩们的单车→theirs",
           "audio": null,
           "memo": "后面不带名词时用名词性物主代词：his / hers / ours / theirs"
         },
@@ -122,9 +171,23 @@
           "skill": "its vs it's 辨析",
           "topic": "Its vs It's",
           "stem": "Find the 1 wrong word on the chart, then fix it.",
-          "words": ["Look", "at", "that", "cat.", "It's", "tail", "is", "so", "long."],
+          "words": [
+            "Look",
+            "at",
+            "that",
+            "cat.",
+            "It's",
+            "tail",
+            "is",
+            "so",
+            "long."
+          ],
           "wrongIdx": 4,
-          "choices": ["Its", "It", "His"],
+          "choices": [
+            "Its",
+            "It",
+            "His"
+          ],
           "answer": "Its",
           "audio": null,
           "memo": "Its 表示「它的」，It's = It is，修饰名词 tail 用 Its"
@@ -136,9 +199,22 @@
           "skill": "名物代 yours 替代 your bike",
           "topic": "Possessive",
           "stem": "Find the 1 wrong word on the chart, then fix it.",
-          "words": ["My", "bike", "is", "broken.", "May", "I", "borrow", "your?"],
+          "words": [
+            "My",
+            "bike",
+            "is",
+            "broken.",
+            "May",
+            "I",
+            "borrow",
+            "your?"
+          ],
           "wrongIdx": 7,
-          "choices": ["yours?", "you?", "yourself?"],
+          "choices": [
+            "yours?",
+            "you?",
+            "yourself?"
+          ],
           "answer": "yours?",
           "audio": null,
           "memo": "后面没有名词 bike，必须用名词性物主代词 yours"
@@ -176,9 +252,21 @@
           "skill": "[B] 比较句中名物代 theirs",
           "topic": "Pronoun Trap",
           "stem": "Find the 1 wrong word on the chart, then fix it.",
-          "words": ["Our", "classroom", "is", "much", "bigger", "than", "their."],
+          "words": [
+            "Our",
+            "classroom",
+            "is",
+            "much",
+            "bigger",
+            "than",
+            "their."
+          ],
           "wrongIdx": 6,
-          "choices": ["theirs.", "them.", "they."],
+          "choices": [
+            "theirs.",
+            "them.",
+            "they."
+          ],
           "answer": "theirs.",
           "audio": null,
           "memo": "【B 压轴】后面没有名词，不能用形容词性 their，必须用名词性 theirs（= their classroom）"
@@ -194,16 +282,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "主语与 be 动词搭配",
-          "stem": "Match each subject bottle with the right be-verb.",
-          "topLabel": "SUBJECT",
-          "botLabel": "BE VERB",
+          "stem": "把每个主语和对应的 be 动词配对。",
+          "topLabel": "主语",
+          "botLabel": "be 动词",
           "pairs": [
-            ["I", "am"],
-            ["a pair of shoes", "is"],
-            ["the twins", "are"],
-            ["everyone (not)", "isn't"]
+            [
+              "I",
+              "am"
+            ],
+            [
+              "a pair of shoes",
+              "is"
+            ],
+            [
+              "the twins",
+              "are"
+            ],
+            [
+              "everyone (否定)",
+              "isn't"
+            ]
           ],
-          "answer": "I→am · a pair of shoes→is · the twins→are · everyone (not)→isn't",
+          "answer": "I→am · a pair of shoes→is · the twins→are · everyone (否定)→isn't",
           "audio": null,
           "memo": "I 用 am；a pair of 看量词单数用 is；the twins 复数用 are；everyone 单数否定用 isn't"
         },
@@ -214,9 +314,23 @@
           "skill": "This pair of 作主语用单数",
           "topic": "Be Verb",
           "stem": "Find the 1 wrong word on the chart, then fix it.",
-          "words": ["This", "pair", "of", "shoes", "are", "too", "small", "for", "me."],
+          "words": [
+            "This",
+            "pair",
+            "of",
+            "shoes",
+            "are",
+            "too",
+            "small",
+            "for",
+            "me."
+          ],
           "wrongIdx": 4,
-          "choices": ["is", "am", "be"],
+          "choices": [
+            "is",
+            "am",
+            "be"
+          ],
           "answer": "is",
           "audio": null,
           "memo": "主语核心是单数 This pair（这一双），be 动词用 is"
@@ -228,9 +342,21 @@
           "skill": "复数主语 your parents 用 Are",
           "topic": "Be Question",
           "stem": "Find the 1 wrong word on the chart, then fix it.",
-          "words": ["Is", "your", "parents", "at", "home", "this", "evening?"],
+          "words": [
+            "Is",
+            "your",
+            "parents",
+            "at",
+            "home",
+            "this",
+            "evening?"
+          ],
           "wrongIdx": 0,
-          "choices": ["Are", "Am", "Do"],
+          "choices": [
+            "Are",
+            "Am",
+            "Do"
+          ],
           "answer": "Are",
           "audio": null,
           "memo": "主语 your parents 是复数，一般疑问句开头用 Are"
@@ -268,9 +394,22 @@
           "skill": "[B] Everyone 强干扰主谓一致",
           "topic": "Subject Trap",
           "stem": "Find the 1 wrong word on the chart, then fix it.",
-          "words": ["Everyone", "in", "our", "two", "classes", "are", "excited", "today."],
+          "words": [
+            "Everyone",
+            "in",
+            "our",
+            "two",
+            "classes",
+            "are",
+            "excited",
+            "today."
+          ],
           "wrongIdx": 5,
-          "choices": ["is", "am", "be"],
+          "choices": [
+            "is",
+            "am",
+            "be"
+          ],
           "answer": "is",
           "audio": null,
           "memo": "【B 压轴】two classes 是干扰介词短语，真正主语是单数 Everyone，用 is"
@@ -286,16 +425,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "三单动词四大变化规则",
-          "stem": "Match each he / she rule with the right verb.",
-          "topLabel": "HE / SHE RULE",
-          "botLabel": "BASE VERB",
+          "stem": "把每条三单变化规则和对应的动词原形配对。",
+          "topLabel": "三单规则",
+          "botLabel": "动词原形",
           "pairs": [
-            ["+ s", "play"],
-            ["+ es", "wash"],
-            ["y → ies", "study"],
-            ["irregular", "have"]
+            [
+              "直接 + s",
+              "play"
+            ],
+            [
+              "直接 + es",
+              "wash"
+            ],
+            [
+              "改 y 为 ies",
+              "study"
+            ],
+            [
+              "特殊变化",
+              "have"
+            ]
           ],
-          "answer": "play→+s · wash→+es · study→-ies · have→irregular (has)",
+          "answer": "直接 + s→play · 直接 + es→wash · 改 y 为 ies→study · 特殊变化→have",
           "audio": null,
           "memo": "元音+y 直接加 s（plays）；sh 结尾加 es（washes）；辅音+y 改 ies（studies）；have 变 has"
         },
@@ -306,9 +457,21 @@
           "skill": "doesn't 后动词还原",
           "topic": "He / She -s",
           "stem": "Find the 1 wrong word on the chart, then fix it.",
-          "words": ["My", "brother", "doesn't", "washes", "his", "hands", "well."],
+          "words": [
+            "My",
+            "brother",
+            "doesn't",
+            "washes",
+            "his",
+            "hands",
+            "well."
+          ],
           "wrongIdx": 3,
-          "choices": ["wash", "washing", "to wash"],
+          "choices": [
+            "wash",
+            "washing",
+            "to wash"
+          ],
           "answer": "wash",
           "audio": null,
           "memo": "助动词 doesn't 后动词必须打回原形 wash"
@@ -320,9 +483,21 @@
           "skill": "and 连接并列三单谓语",
           "topic": "Parallel Verb",
           "stem": "Find the 1 wrong word on the chart, then fix it.",
-          "words": ["Grandpa", "often", "reads", "books", "and", "drink", "tea."],
+          "words": [
+            "Grandpa",
+            "often",
+            "reads",
+            "books",
+            "and",
+            "drink",
+            "tea."
+          ],
           "wrongIdx": 5,
-          "choices": ["drinks", "drinking", "to drink"],
+          "choices": [
+            "drinks",
+            "drinking",
+            "to drink"
+          ],
           "answer": "drinks",
           "audio": null,
           "memo": "主语 Grandpa 是三单，and 连接的两个并列谓语都要变三单 → reads ... and drinks"
@@ -360,9 +535,20 @@
           "skill": "[B] Who 作主语默认三单",
           "topic": "Who Subject",
           "stem": "Find the 1 wrong word on the chart, then fix it.",
-          "words": ["Who", "teach", "you", "maths", "this", "term?"],
+          "words": [
+            "Who",
+            "teach",
+            "you",
+            "maths",
+            "this",
+            "term?"
+          ],
           "wrongIdx": 1,
-          "choices": ["teaches", "teaching", "to teach"],
+          "choices": [
+            "teaches",
+            "teaching",
+            "to teach"
+          ],
           "answer": "teaches",
           "audio": null,
           "memo": "【B 压轴】疑问词 Who 作主语时默认按第三人称单数处理 → teaches"
@@ -378,16 +564,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "一般疑问句与简略回答",
-          "stem": "Match each question with its right short answer.",
-          "topLabel": "QUESTION",
-          "botLabel": "SHORT ANSWER",
+          "stem": "把每个一般疑问句和正确的简短回答配对。",
+          "topLabel": "一般疑问句",
+          "botLabel": "简短回答",
           "pairs": [
-            ["Does Dad cook?", "Yes, he does."],
-            ["Do kids skate?", "No, they don't."],
-            ["Is the box big?", "Yes, it is."],
-            ["Are you OK?", "No, I'm not."]
+            [
+              "Does Dad cook?",
+              "Yes, he does."
+            ],
+            [
+              "Do kids skate?",
+              "No, they don't."
+            ],
+            [
+              "Is the box big?",
+              "Yes, it is."
+            ],
+            [
+              "Are you OK?",
+              "No, I'm not."
+            ]
           ],
-          "answer": "Does Dad→Yes, he does · Do kids→No, they don't · Is the box→Yes, it is · Are you→No, I'm not",
+          "answer": "Does Dad cook?→Yes, he does. · Do kids skate?→No, they don't. · Is the box big?→Yes, it is. · Are you OK?→No, I'm not.",
           "audio": null,
           "memo": "问什么答什么，同时人称要换对：Dad→he，kids→they，the box→it，you→I"
         },
@@ -398,9 +596,22 @@
           "skill": "Does 疑问句动词还原",
           "topic": "Does + Base",
           "stem": "Find the 1 wrong word on the chart, then fix it.",
-          "words": ["Does", "your", "sister", "often", "plays", "tennis", "after", "school?"],
+          "words": [
+            "Does",
+            "your",
+            "sister",
+            "often",
+            "plays",
+            "tennis",
+            "after",
+            "school?"
+          ],
           "wrongIdx": 4,
-          "choices": ["play", "playing", "played"],
+          "choices": [
+            "play",
+            "playing",
+            "played"
+          ],
           "answer": "play",
           "audio": null,
           "memo": "疑问句开头已有 Does，后面实义动词必须还原成原形 play"
@@ -412,9 +623,23 @@
           "skill": "with 伴随结构就远原则",
           "topic": "Subject Trap",
           "stem": "Find the 1 wrong word on the chart, then fix it.",
-          "words": ["The", "girl", "with", "two", "dogs", "walk", "here", "every", "night."],
+          "words": [
+            "The",
+            "girl",
+            "with",
+            "two",
+            "dogs",
+            "walk",
+            "here",
+            "every",
+            "night."
+          ],
           "wrongIdx": 5,
-          "choices": ["walks", "walking", "to walk"],
+          "choices": [
+            "walks",
+            "walking",
+            "to walk"
+          ],
           "answer": "walks",
           "audio": null,
           "memo": "with two dogs 是伴随修饰语，真正主语是单数 The girl → walks"

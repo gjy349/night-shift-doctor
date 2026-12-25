@@ -13,16 +13,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "there be 就近与单复数配对",
-          "stem": "Match each item group with the right There be start.",
-          "topLabel": "ITEMS",
-          "botLabel": "THERE BE",
+          "stem": "把物品提示和对应的 There be 开头配对。",
+          "topLabel": "物品提示",
+          "botLabel": "There be 开头",
           "pairs": [
-            ["an egg & two pears", "There is"],
-            ["two pens & a ruler", "There are"],
-            ["no milk (neg.)", "There isn't"],
-            ["no chairs (neg.)", "There aren't"]
+            [
+              "an egg & two pears",
+              "There is"
+            ],
+            [
+              "two pens & a ruler",
+              "There are"
+            ],
+            [
+              "no milk (否定)",
+              "There isn't"
+            ],
+            [
+              "no chairs (否定)",
+              "There aren't"
+            ]
           ],
-          "answer": "egg&pears→There is · pens&ruler→There are · no milk→There isn't · no chairs→There aren't",
+          "answer": "an egg & two pears→There is · two pens & a ruler→There are · no milk (否定)→There isn't · no chairs (否定)→There aren't",
           "audio": null,
           "memo": "There be 严格看最近的第一个名词：单数/不可数用 is/isn't，复数用 are/aren't"
         },
@@ -33,9 +45,22 @@
           "skill": "there be 就近原则",
           "topic": "There Be",
           "stem": "Find the 1 wrong word on the chart, then fix it.",
-          "words": ["There", "are", "a", "ruler", "and", "two", "pens", "here."],
+          "words": [
+            "There",
+            "are",
+            "a",
+            "ruler",
+            "and",
+            "two",
+            "pens",
+            "here."
+          ],
           "wrongIdx": 1,
-          "choices": ["is", "have", "has"],
+          "choices": [
+            "is",
+            "have",
+            "has"
+          ],
           "answer": "is",
           "audio": null,
           "memo": "There be 遵循就近原则，最近的名词是单数 a ruler，用 is"
@@ -47,9 +72,22 @@
           "skill": "there be 不与 have 混用",
           "topic": "There Be",
           "stem": "Find the 1 wrong word on the chart, then fix it.",
-          "words": ["There", "has", "a", "new", "bookstore", "near", "our", "school."],
+          "words": [
+            "There",
+            "has",
+            "a",
+            "new",
+            "bookstore",
+            "near",
+            "our",
+            "school."
+          ],
           "wrongIdx": 1,
-          "choices": ["is", "are", "have"],
+          "choices": [
+            "is",
+            "are",
+            "have"
+          ],
           "answer": "is",
           "audio": null,
           "memo": "表示「某地有某物」只能用 there is / are，绝不写 there have / has"
@@ -87,9 +125,23 @@
           "skill": "[B] 疑问句 there be 就近原则",
           "topic": "Boss There Be",
           "stem": "Find the 1 wrong part on the chart, then fix it.",
-          "words": ["Are there", "any", "apple", "juice", "or", "bananas", "in", "the", "fridge?"],
+          "words": [
+            "Are there",
+            "any",
+            "apple",
+            "juice",
+            "or",
+            "bananas",
+            "in",
+            "the",
+            "fridge?"
+          ],
           "wrongIdx": 0,
-          "choices": ["Is there", "Have there", "Do there"],
+          "choices": [
+            "Is there",
+            "Have there",
+            "Do there"
+          ],
           "answer": "Is there",
           "audio": null,
           "memo": "【B 压轴】就近原则看第一个名词 apple juice（不可数），所以用 Is there"
@@ -105,16 +157,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "方位与移动介词核心辨析",
-          "stem": "Match each preposition with its exact meaning.",
-          "topLabel": "PREP",
-          "botLabel": "SCENE",
+          "stem": "把每个方位介词和它的准确位置配对。",
+          "topLabel": "方位介词",
+          "botLabel": "准确位置",
           "pairs": [
-            ["in front of", "outside house"],
-            ["in the front of", "inside bus"],
-            ["across", "over a bridge"],
-            ["through", "inside forest"]
+            [
+              "in front of",
+              "在房子外前面"
+            ],
+            [
+              "in the front of",
+              "在车厢内前部"
+            ],
+            [
+              "across",
+              "表面横穿过桥"
+            ],
+            [
+              "through",
+              "内部穿过森林"
+            ]
           ],
-          "answer": "in front of→outside · in the front of→inside · across→surface · through→inside",
+          "answer": "in front of→在房子外前面 · in the front of→在车厢内前部 · across→表面横穿过桥 · through→内部穿过森林",
           "audio": null,
           "memo": "in front of 外部前面 vs in the front of 内部前部；across 表面穿过 vs through 内部穿过"
         },
@@ -125,9 +189,20 @@
           "skill": "in front of vs in the front of",
           "topic": "Prepositions",
           "stem": "Find the 1 wrong part on the chart, then fix it.",
-          "words": ["The", "driver", "sits", "in front of", "the", "bus."],
+          "words": [
+            "The",
+            "driver",
+            "sits",
+            "in front of",
+            "the",
+            "bus."
+          ],
           "wrongIdx": 3,
-          "choices": ["in the front of", "across from", "next to"],
+          "choices": [
+            "in the front of",
+            "across from",
+            "next to"
+          ],
           "answer": "in the front of",
           "audio": null,
           "memo": "司机坐在公交车「内部的前部」，必须加 the → in the front of"
@@ -139,9 +214,24 @@
           "skill": "between ... and ... 固定搭配",
           "topic": "Prepositions",
           "stem": "Find the 1 wrong part on the chart, then fix it.",
-          "words": ["The", "post", "office", "is", "across from", "the", "bank", "and", "the", "park."],
+          "words": [
+            "The",
+            "post",
+            "office",
+            "is",
+            "across from",
+            "the",
+            "bank",
+            "and",
+            "the",
+            "park."
+          ],
           "wrongIdx": 4,
-          "choices": ["between", "behind", "next to"],
+          "choices": [
+            "between",
+            "behind",
+            "next to"
+          ],
           "answer": "between",
           "audio": null,
           "memo": "后面有 and 连接两个地点，表示「在两者之间」必须用 between ... and ..."
@@ -194,16 +284,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "四大连词逻辑配对",
-          "stem": "Match each logic clue with the right linking word.",
-          "topLabel": "LOGIC",
-          "botLabel": "WORD",
+          "stem": "把每种逻辑关系和对应的连词配对。",
+          "topLabel": "逻辑关系",
+          "botLabel": "连词",
           "pairs": [
-            ["same idea", "and"],
-            ["opposite", "but"],
-            ["reason", "because"],
-            ["result", "so"]
+            [
+              "并列顺承",
+              "and"
+            ],
+            [
+              "转折相反",
+              "but"
+            ],
+            [
+              "引出原因",
+              "because"
+            ],
+            [
+              "引出结果",
+              "so"
+            ]
           ],
-          "answer": "same→and · opposite→but · reason→because · result→so",
+          "answer": "并列顺承→and · 转折相反→but · 引出原因→because · 引出结果→so",
           "audio": null,
           "memo": "同向用 and，转折用 but，原因用 because，结果用 so"
         },
@@ -214,9 +316,23 @@
           "skill": "因果方向辨析 so vs because",
           "topic": "Conjunctions",
           "stem": "Find the 1 wrong word on the chart, then fix it.",
-          "words": ["It", "is", "raining", "hard,", "because", "we", "stay", "at", "home."],
+          "words": [
+            "It",
+            "is",
+            "raining",
+            "hard,",
+            "because",
+            "we",
+            "stay",
+            "at",
+            "home."
+          ],
           "wrongIdx": 4,
-          "choices": ["so", "but", "or"],
+          "choices": [
+            "so",
+            "but",
+            "or"
+          ],
           "answer": "so",
           "audio": null,
           "memo": "前面是原因、后面是结果，引出结果用 so"
@@ -228,9 +344,24 @@
           "skill": "because 与 so 绝不连用",
           "topic": "No Double Link",
           "stem": "Find the 1 wrong word on the chart, then fix it.",
-          "words": ["Because", "he", "got", "up", "late,", "so", "he", "missed", "the", "bus."],
+          "words": [
+            "Because",
+            "he",
+            "got",
+            "up",
+            "late,",
+            "so",
+            "he",
+            "missed",
+            "the",
+            "bus."
+          ],
           "wrongIdx": 5,
-          "choices": ["(delete so)", "but", "and"],
+          "choices": [
+            "(delete so)",
+            "but",
+            "and"
+          ],
           "answer": "(delete so)",
           "audio": null,
           "memo": "英文中 because 与 so 二选一，开头已有 Because，后面的 so 必须删掉"
@@ -283,16 +414,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "Can 疑问句与简略答语",
-          "stem": "Match each Can question with its right short answer.",
-          "topLabel": "QUESTION",
-          "botLabel": "SHORT ANSWER",
+          "stem": "把每个 can 疑问句和正确的简短回答配对。",
+          "topLabel": "疑问句",
+          "botLabel": "简短回答",
           "pairs": [
-            ["Can Leo sing?", "Yes, he can."],
-            ["Can Amy cook?", "No, she can't."],
-            ["Can kids join?", "Yes, they can."],
-            ["Can a pig fly?", "No, it can't."]
+            [
+              "Can Leo sing?",
+              "Yes, he can."
+            ],
+            [
+              "Can Amy cook?",
+              "No, she can't."
+            ],
+            [
+              "Can kids join?",
+              "Yes, they can."
+            ],
+            [
+              "Can a pig fly?",
+              "No, it can't."
+            ]
           ],
-          "answer": "Leo→Yes, he can · Amy→No, she can't · kids→Yes, they can · pig→No, it can't",
+          "answer": "Can Leo sing?→Yes, he can. · Can Amy cook?→No, she can't. · Can kids join?→Yes, they can. · Can a pig fly?→No, it can't.",
           "audio": null,
           "memo": "Can 提问用 can/can't 答，同时主语人称代词要对应准确"
         },
@@ -303,9 +446,22 @@
           "skill": "情态动词 can 后接原形",
           "topic": "Modal Can",
           "stem": "Find the 1 wrong word on the chart, then fix it.",
-          "words": ["Can", "your", "best", "friend", "plays", "chess", "with", "us?"],
+          "words": [
+            "Can",
+            "your",
+            "best",
+            "friend",
+            "plays",
+            "chess",
+            "with",
+            "us?"
+          ],
           "wrongIdx": 4,
-          "choices": ["play", "playing", "to play"],
+          "choices": [
+            "play",
+            "playing",
+            "to play"
+          ],
           "answer": "play",
           "audio": null,
           "memo": "情态动词 can 后永远接动词原形 play"
@@ -317,9 +473,22 @@
           "skill": "否定句中 and 变 or",
           "topic": "And → Or",
           "stem": "Find the 1 wrong word on the chart, then fix it.",
-          "words": ["My", "little", "sister", "can't", "swim", "and", "skate", "yet."],
+          "words": [
+            "My",
+            "little",
+            "sister",
+            "can't",
+            "swim",
+            "and",
+            "skate",
+            "yet."
+          ],
           "wrongIdx": 5,
-          "choices": ["or", "but", "so"],
+          "choices": [
+            "or",
+            "but",
+            "so"
+          ],
           "answer": "or",
           "audio": null,
           "memo": "否定句中的并列连词 and 必须变成 or → can't swim or skate"
@@ -357,9 +526,22 @@
           "skill": "[B] Can 提问用 can't 拒绝（不用 don't）",
           "topic": "Boss Modal",
           "stem": "Find the 1 wrong word on the chart, then fix it.",
-          "words": ["—Can", "you", "carry", "this", "box?", "—Sorry,", "I", "don't."],
+          "words": [
+            "—Can",
+            "you",
+            "carry",
+            "this",
+            "box?",
+            "—Sorry,",
+            "I",
+            "don't."
+          ],
           "wrongIdx": 7,
-          "choices": ["can't.", "isn't.", "not."],
+          "choices": [
+            "can't.",
+            "isn't.",
+            "not."
+          ],
           "answer": "can't.",
           "audio": null,
           "memo": "【B 压轴】Can you 提问必须用情态动词 can't 回应拒绝，不能混用助动词 don't"
@@ -375,16 +557,28 @@
           "type": "PAIR",
           "tier": "A",
           "skill": "方位短语含义速配",
-          "stem": "Match each place phrase with its meaning.",
-          "topLabel": "PHRASE",
-          "botLabel": "MEANING",
+          "stem": "把每个方位短语和它的中文意思配对。",
+          "topLabel": "方位短语",
+          "botLabel": "中文意思",
           "pairs": [
-            ["across from", "facing it"],
-            ["next to", "beside it"],
-            ["in the middle of", "at the center"],
-            ["behind", "at the back"]
+            [
+              "across from",
+              "在……对面"
+            ],
+            [
+              "next to",
+              "紧挨着"
+            ],
+            [
+              "in the middle of",
+              "在……中间"
+            ],
+            [
+              "behind",
+              "在……后面"
+            ]
           ],
-          "answer": "across from→facing · next to→beside · in the middle of→center · behind→back",
+          "answer": "across from→在……对面 · next to→紧挨着 · in the middle of→在……中间 · behind→在……后面",
           "audio": null,
           "memo": "熟记四大高频方位短语：across from / next to / in the middle of / behind"
         },
@@ -395,9 +589,22 @@
           "skill": "there be 复数就近",
           "topic": "There Be",
           "stem": "Find the 1 wrong word on the chart, then fix it.",
-          "words": ["There", "is", "some", "chairs", "and", "a", "table", "inside."],
+          "words": [
+            "There",
+            "is",
+            "some",
+            "chairs",
+            "and",
+            "a",
+            "table",
+            "inside."
+          ],
           "wrongIdx": 1,
-          "choices": ["are", "has", "have"],
+          "choices": [
+            "are",
+            "has",
+            "have"
+          ],
           "answer": "are",
           "audio": null,
           "memo": "最近的名词是复数 some chairs，there be 用 are"
@@ -409,9 +616,21 @@
           "skill": "there be 否定句用 any 不用 some",
           "topic": "Some vs Any",
           "stem": "Find the 1 wrong word on the chart, then fix it.",
-          "words": ["There", "isn't", "some", "bread", "in", "the", "bag."],
+          "words": [
+            "There",
+            "isn't",
+            "some",
+            "bread",
+            "in",
+            "the",
+            "bag."
+          ],
           "wrongIdx": 2,
-          "choices": ["any", "many", "a"],
+          "choices": [
+            "any",
+            "many",
+            "a"
+          ],
           "answer": "any",
           "audio": null,
           "memo": "否定句 there isn't 中必须把 some 变成 any"
@@ -449,9 +668,22 @@
           "skill": "[B] there be 否定句 and 变 or",
           "topic": "Negative Or",
           "stem": "Find the 1 wrong word on the chart, then fix it.",
-          "words": ["There", "isn't", "any", "milk", "and", "eggs", "for", "breakfast."],
+          "words": [
+            "There",
+            "isn't",
+            "any",
+            "milk",
+            "and",
+            "eggs",
+            "for",
+            "breakfast."
+          ],
           "wrongIdx": 4,
-          "choices": ["or", "but", "so"],
+          "choices": [
+            "or",
+            "but",
+            "so"
+          ],
           "answer": "or",
           "audio": null,
           "memo": "【B 压轴】there isn't 否定句中的并列同样要把 and 变成 or"
